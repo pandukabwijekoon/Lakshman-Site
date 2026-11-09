@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { 
   HeartPulse, 
+  HeartHandshake, 
   Briefcase, 
   GraduationCap, 
   Building2, 
@@ -101,19 +102,161 @@ export default function ServicesPage() {
   return (
     <div className="space-y-16 overflow-hidden">
       
-      {/* HEADER */}
-      <section className="bg-gradient-to-r from-[#0B192C] via-[#1E3E62] to-[#0B192C] text-white py-14 sm:py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <ScrollReveal direction="up">
-            <div className="max-w-3xl space-y-4">
-              <h1 className="text-3xl sm:text-5xl font-serif font-black tracking-tight leading-tight">
-                Evidence-Based Counseling & High-Impact Leadership Training
-              </h1>
-              <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                Every workshop and psychological intervention is engineered around behavioral science, emotional intelligence, and rigorous leadership discipline.
-              </p>
+      {/* PAGE HEADER: 4-Quadrant Real Action Showcase Hero (Compact Edition) */}
+      <section className="relative bg-gradient-to-br from-[#060D18] via-[#0A1728] to-[#0F223B] text-white py-10 sm:py-14 border-b border-white/10 overflow-hidden">
+        {/* Ambient atmospheric glows */}
+        <div className="absolute top-0 right-10 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 left-1/3 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute inset-0 bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none opacity-40" />
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            {/* Left Column (lg:col-span-7): Header Narrative & Quick Jump */}
+            <div className="lg:col-span-7 space-y-4">
+              <ScrollReveal direction="up">
+                <div className="inline-flex items-center gap-2 bg-blue-400/10 text-blue-300 border border-blue-400/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                  <Brain className="w-3.5 h-3.5 text-blue-400" />
+                  <span>Clinical & Institutional Programs</span>
+                </div>
+              </ScrollReveal>
+
+              <ScrollReveal direction="up" delay={0.08}>
+                <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-black tracking-tight leading-tight text-white">
+                  Evidence-Based Counseling & <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Leadership Arenas</span>
+                </h1>
+              </ScrollReveal>
+
+              <ScrollReveal direction="up" delay={0.16}>
+                <p className="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-xl">
+                  Every psychological intervention, corporate bootcamp, and school prefects camp is engineered around cognitive science, emotional intelligence, and 28+ years of field-tested leadership.
+                </p>
+              </ScrollReveal>
+
+              {/* Quick Jump Action Pills */}
+              <ScrollReveal direction="up" delay={0.24}>
+                <div className="space-y-2 pt-0.5">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block font-mono">
+                    Direct Areas of Engagement:
+                  </span>
+                  <div className="flex flex-wrap gap-2 text-xs">
+                    <button
+                      onClick={() => setActiveTab('counseling')}
+                      className={`px-3 py-1.5 rounded-lg border transition flex items-center gap-1.5 ${
+                        activeTab === 'counseling' 
+                          ? 'bg-amber-500 text-slate-950 border-amber-400 font-bold' 
+                          : 'bg-white/10 hover:bg-white/15 text-slate-200 border-white/10'
+                      }`}
+                    >
+                      <HeartHandshake className="w-3.5 h-3.5 text-emerald-400" />
+                      <span>Psychological Counseling</span>
+                    </button>
+                    <button
+                      onClick={() => setActiveTab('corporate')}
+                      className={`px-3 py-1.5 rounded-lg border transition flex items-center gap-1.5 ${
+                        activeTab === 'corporate' 
+                          ? 'bg-amber-500 text-slate-950 border-amber-400 font-bold' 
+                          : 'bg-white/10 hover:bg-white/15 text-slate-200 border-white/10'
+                      }`}
+                    >
+                      <Building2 className="w-3.5 h-3.5 text-amber-400" />
+                      <span>Corporate Soft Skills</span>
+                    </button>
+                    <button
+                      onClick={() => setActiveTab('schools')}
+                      className={`px-3 py-1.5 rounded-lg border transition flex items-center gap-1.5 ${
+                        activeTab === 'schools' 
+                          ? 'bg-amber-500 text-slate-950 border-amber-400 font-bold' 
+                          : 'bg-white/10 hover:bg-white/15 text-slate-200 border-white/10'
+                      }`}
+                    >
+                      <GraduationCap className="w-3.5 h-3.5 text-blue-400" />
+                      <span>Student Prefects</span>
+                    </button>
+                    <button
+                      onClick={() => setActiveTab('public_sector')}
+                      className={`px-3 py-1.5 rounded-lg border transition flex items-center gap-1.5 ${
+                        activeTab === 'public_sector' 
+                          ? 'bg-amber-500 text-slate-950 border-amber-400 font-bold' 
+                          : 'bg-white/10 hover:bg-white/15 text-slate-200 border-white/10'
+                      }`}
+                    >
+                      <Compass className="w-3.5 h-3.5 text-purple-400" />
+                      <span>Public Sector SLEAS</span>
+                    </button>
+                  </div>
+                </div>
+              </ScrollReveal>
+
+              {/* Action Buttons */}
+              <ScrollReveal direction="up" delay={0.32}>
+                <div className="pt-1 flex flex-wrap items-center gap-2.5">
+                  <Link
+                    href="/quotation"
+                    className="inline-flex items-center gap-2 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold px-4 py-2.5 rounded-xl shadow-lg transition text-xs"
+                  >
+                    <Calculator className="w-4 h-4" />
+                    <span>Calculate Instant Program Cost</span>
+                  </Link>
+                  <Link
+                    href="/booking"
+                    className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 text-white font-semibold px-4 py-2.5 rounded-xl border border-white/20 transition text-xs"
+                  >
+                    <Calendar className="w-4 h-4 text-amber-400" />
+                    <span>Book Direct Session</span>
+                  </Link>
+                </div>
+              </ScrollReveal>
             </div>
-          </ScrollReveal>
+
+            {/* Right Column (lg:col-span-5): Single Cinematic Executive Masterclass Spotlight */}
+            <div className="lg:col-span-5 flex justify-center lg:justify-end">
+              <ScrollScale delay={0.15}>
+                <div className="relative w-full max-w-md group">
+                  {/* Subtle ambient glowing backdrop */}
+                  <div className="absolute -inset-1.5 bg-gradient-to-r from-blue-600 via-amber-500 to-amber-600 rounded-3xl blur-xl opacity-25 group-hover:opacity-40 transition duration-500" />
+
+                  {/* Main Spotlight Card */}
+                  <div className="relative rounded-2xl overflow-hidden border border-amber-400/35 shadow-2xl bg-slate-900 aspect-[16/11] flex flex-col justify-end">
+                    <img 
+                      src="/images/services-hero-masterclass.jpg" 
+                      alt="Lt. Col. M.D. Lakshman Gunathilaka conducting executive masterclass" 
+                      className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" 
+                    />
+                    
+                    {/* Cinematic Vignette Overlay */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/35 to-transparent" />
+
+                    {/* Top Status Pill */}
+                    <div className="absolute top-2.5 right-2.5 bg-slate-950/85 backdrop-blur-md border border-white/15 text-white text-[9px] font-mono uppercase font-bold px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-md">
+                      <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                      <span>Live Masterclass Active</span>
+                    </div>
+
+                    {/* Bottom Floating Plaque */}
+                    <div className="relative z-10 m-2.5 p-3 rounded-xl bg-slate-950/85 backdrop-blur-md border border-white/10 text-white space-y-1 shadow-lg">
+                      <div className="flex items-center justify-between">
+                        <span className="text-[10px] font-mono uppercase font-bold tracking-wider text-amber-300">
+                          Executive Training Arena
+                        </span>
+                        <span className="text-[10px] text-emerald-400 font-semibold flex items-center gap-1">
+                          <ShieldCheck className="w-3 h-3" />
+                          <span>MOE & SLIPC Verified</span>
+                        </span>
+                      </div>
+                      <p className="text-xs sm:text-sm font-serif font-bold text-white leading-tight">
+                        Leadership, Counseling & Institutional Capacity Building
+                      </p>
+                      <p className="text-[10px] text-slate-300 leading-tight">
+                        Interactive on-site bootcamps & confidential clinical programs island-wide
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </ScrollScale>
+            </div>
+
+          </div>
         </div>
       </section>
 

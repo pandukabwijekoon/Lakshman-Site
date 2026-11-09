@@ -16,8 +16,6 @@ import {
   HeartHandshake,
   Building2,
   GraduationCap,
-  Sparkles,
-  MapPin,
   MessageCircle,
   Compass
 } from 'lucide-react';
@@ -108,65 +106,15 @@ export default function Navbar() {
 
   return (
     <>
-      {/* 1. TOP UTILITY BAR (Consistent Dark Theme Across All Pages) */}
-      <div className="w-full text-xs z-50 bg-[#050C16] text-slate-300 border-b border-white/10 transition-colors duration-300">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex items-center justify-between">
-          
-          {/* Left: Trust & Credentials summary */}
-          <div className="flex items-center gap-2 sm:gap-4 overflow-hidden">
-            <span className="flex items-center gap-1.5 text-amber-400 font-semibold flex-shrink-0">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              <span>100% Confidential Support</span>
-            </span>
-            <span className="hidden md:inline text-slate-600">•</span>
-            <span className="hidden md:flex items-center gap-1.5 text-slate-300 truncate">
-              <Sparkles className="w-3 h-3 text-amber-400 flex-shrink-0" />
-              <span>MOE National Trainer • 28+ Years of Service</span>
-            </span>
-            <span className="hidden lg:inline text-slate-600">•</span>
-            <span className="hidden lg:flex items-center gap-1 text-slate-300">
-              <MapPin className="w-3 h-3 text-amber-400" />
-              <span>Kandy & Island-wide</span>
-            </span>
-          </div>
-
-          {/* Right: Direct Hotline & WhatsApp Shortcut */}
-          <div className="flex items-center gap-3 sm:gap-4 flex-shrink-0">
-            <a
-              href={`tel:${PROFILE_DATA.personal.phone}`}
-              className="flex items-center gap-1.5 hover:text-amber-400 transition font-medium"
-              title="Call Direct Hotline"
-            >
-              <Phone className="w-3 h-3 text-amber-400" />
-              <span>{PROFILE_DATA.personal.phone}</span>
-            </a>
-
-            <span className="text-slate-700">|</span>
-
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 transition font-medium"
-              title="Chat on WhatsApp"
-            >
-              <MessageCircle className="w-3.5 h-3.5 fill-emerald-400 text-[#0B192C]" />
-              <span className="hidden sm:inline">WhatsApp Chat</span>
-            </a>
-          </div>
-
-        </div>
-      </div>
-
-      {/* 2. MAIN STICKY NAVIGATION (Consistent Executive Dark Theme Across All Pages) */}
+      {/* MAIN STICKY NAVIGATION (Streamlined Executive Dark Theme) */}
       <header 
         className={`sticky top-0 z-40 transition-all duration-300 bg-[#07111E]/95 backdrop-blur-md text-white ${
           isScrolled 
-            ? 'shadow-2xl border-b border-amber-400/25 py-2.5' 
-            : 'shadow-lg border-b border-white/10 py-3.5'
+            ? 'shadow-2xl border-b border-amber-400/25 py-3' 
+            : 'shadow-lg border-b border-white/10 py-4'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-4">
           
           {/* Logo & Identity */}
           <Link href="/" className="flex items-center gap-3 group flex-shrink-0">
@@ -189,18 +137,18 @@ export default function Navbar() {
                   Lt. Col
                 </span>
               </div>
-              <p className="text-[11px] sm:text-xs font-medium truncate max-w-[210px] sm:max-w-none text-slate-300">
-                M.Ed (Pdn) • Senior Psychological Counselor • National Trainer
+              <p className="text-[11px] font-medium text-slate-300 leading-tight mt-0.5">
+                Senior Psychological Counselor • National Trainer
               </p>
             </div>
           </Link>
 
-          {/* Desktop Nav Links */}
-          <nav className="hidden xl:flex items-center gap-1 2xl:gap-1.5">
+          {/* Desktop Nav Links (Streamlined 1-word labels with ample breathing room) */}
+          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
             {/* Home */}
             <Link
               href="/"
-              className={`text-xs font-semibold px-3 py-2 rounded-lg transition relative ${
+              className={`text-xs font-semibold px-3 py-2 rounded-lg transition ${
                 pathname === '/'
                   ? 'text-amber-400 bg-white/10 font-bold' 
                   : 'text-slate-200 hover:text-white hover:bg-white/10'
@@ -209,7 +157,7 @@ export default function Navbar() {
               Home
             </Link>
 
-            {/* About & Credentials */}
+            {/* About */}
             <Link
               href="/about"
               className={`text-xs font-semibold px-3 py-2 rounded-lg transition ${
@@ -218,7 +166,7 @@ export default function Navbar() {
                   : 'text-slate-200 hover:text-white hover:bg-white/10'
               }`}
             >
-              About & Credentials
+              About
             </Link>
 
             {/* Services with Dropdown */}
@@ -236,7 +184,7 @@ export default function Navbar() {
                     : 'text-slate-200 hover:text-white hover:bg-white/10'
                 }`}
               >
-                <span>Services & Programs</span>
+                <span>Services</span>
                 <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${servicesOpen ? 'rotate-180 text-amber-400' : ''}`} />
               </Link>
 
@@ -295,14 +243,14 @@ export default function Navbar() {
                     </div>
 
                     <div className="pt-2 border-t border-slate-100 bg-slate-50/70 -mx-3 -mb-3 p-3 flex items-center justify-between text-xs">
-                      <span className="text-slate-500 text-[11px]">Personal & Institutional</span>
+                      <span className="text-slate-500 text-[11px]">Institutional & Personal</span>
                       <Link
                         href="/quotation"
                         onClick={() => setServicesOpen(false)}
                         className="text-amber-600 font-bold hover:underline flex items-center gap-1 text-[11px]"
                       >
                         <Calculator className="w-3 h-3" />
-                        <span>Calculate Cost</span>
+                        <span>Instant Quotation</span>
                       </Link>
                     </div>
                   </motion.div>
@@ -310,7 +258,7 @@ export default function Navbar() {
               </AnimatePresence>
             </div>
 
-            {/* Impact & Gallery */}
+            {/* Gallery */}
             <Link
               href="/gallery"
               className={`text-xs font-semibold px-3 py-2 rounded-lg transition ${
@@ -319,7 +267,7 @@ export default function Navbar() {
                   : 'text-slate-200 hover:text-white hover:bg-white/10'
               }`}
             >
-              Impact & Gallery
+              Gallery
             </Link>
 
             {/* Contact */}
@@ -334,21 +282,34 @@ export default function Navbar() {
               Contact
             </Link>
 
-            {/* CTAs Group */}
-            <div className="flex items-center gap-2 ml-2 pl-2 border-l border-white/20">
-              {/* Instant Quote (Secondary CTA) */}
+            {/* Balanced CTAs Group */}
+            <div className="flex items-center gap-2 ml-2 pl-3 border-l border-white/20">
+              {/* WhatsApp Quick Chat */}
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1.5 font-semibold text-xs px-3 py-2 rounded-xl transition bg-emerald-600 hover:bg-emerald-500 text-white shadow-xs active:scale-95"
+                title="Chat on WhatsApp"
+              >
+                <MessageCircle className="w-3.5 h-3.5 fill-white text-emerald-600" />
+                <span>WhatsApp</span>
+              </a>
+
+              {/* Instant Quote (Clean Compact CTA) */}
               <Link
                 href="/quotation"
-                className="flex items-center gap-1.5 font-semibold text-xs px-3 py-2 rounded-lg transition border border-amber-400/40 bg-white/10 text-amber-300 hover:bg-white/20 shadow-xs"
+                className="hidden xl:flex items-center gap-1.5 font-semibold text-xs px-3 py-2 rounded-xl transition border border-amber-400/40 bg-white/10 text-amber-300 hover:bg-white/20 shadow-xs"
+                title="Official Cost Estimator"
               >
                 <Calculator className="w-3.5 h-3.5 text-amber-400" />
                 <span>Instant Quote</span>
               </Link>
 
-              {/* Book Session (Primary CTA) */}
+              {/* Book Session (Primary Highlight CTA) */}
               <Link
                 href="/booking"
-                className="group relative flex items-center gap-1.5 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs px-4 py-2 rounded-lg shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5"
+                className="group relative flex items-center gap-1.5 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs px-4 py-2 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 active:scale-95"
               >
                 <Calendar className="w-3.5 h-3.5 text-slate-950" />
                 <span>Book Session</span>
@@ -360,31 +321,13 @@ export default function Navbar() {
             </div>
           </nav>
 
-          {/* Medium Screen (Tablet/Small Laptop) Quick Actions */}
-          <div className="hidden lg:flex xl:hidden items-center gap-2">
-            <Link
-              href="/booking"
-              className="flex items-center gap-1 bg-amber-500 text-slate-950 font-bold text-xs px-3.5 py-2 rounded-lg shadow-sm"
-            >
-              <Calendar className="w-3.5 h-3.5" />
-              <span>Book</span>
-            </Link>
-            <button
-              onClick={() => setIsOpen(true)}
-              className="p-2 rounded-lg border border-white/20 text-white hover:bg-white/10 transition"
-              aria-label="Open menu"
-            >
-              <Menu className="w-5 h-5" />
-            </button>
-          </div>
-
-          {/* Mobile hamburger button */}
+          {/* Mobile & Small Screen Actions */}
           <div className="flex items-center gap-2 lg:hidden">
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 rounded-lg bg-emerald-500 text-white shadow-sm flex items-center justify-center"
+              className="p-2 rounded-xl bg-emerald-600 text-white shadow-sm flex items-center justify-center hover:bg-emerald-500 transition active:scale-95"
               aria-label="WhatsApp"
             >
               <MessageCircle className="w-4 h-4 fill-white" />
@@ -392,7 +335,7 @@ export default function Navbar() {
 
             <button
               onClick={() => setIsOpen(true)}
-              className="p-2 rounded-lg transition border border-white/20 text-white hover:bg-white/10"
+              className="p-2 rounded-xl transition border border-white/20 text-white hover:bg-white/10 active:scale-95"
               aria-label="Open mobile navigation drawer"
             >
               <Menu className="w-6 h-6" />

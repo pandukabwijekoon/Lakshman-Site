@@ -23,6 +23,12 @@ import {
 import { PROFILE_DATA } from '@/data/profileData';
 
 export default function Footer() {
+  const [currentYear, setCurrentYear] = React.useState<number>(2026);
+
+  React.useEffect(() => {
+    setCurrentYear(new Date().getFullYear());
+  }, []);
+
   const scrollToTop = () => {
     if (typeof window !== 'undefined') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -290,7 +296,7 @@ export default function Footer() {
           
           <div className="flex items-center gap-2 text-center sm:text-left">
             <span className="text-[11px]">
-              © {new Date().getFullYear()} Lt. Col. M.D. Lakshman Gunathilaka. All rights reserved.
+              © {currentYear} Lt. Col. M.D. Lakshman Gunathilaka. All rights reserved.
             </span>
           </div>
 

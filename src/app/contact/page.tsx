@@ -51,19 +51,88 @@ export default function ContactPage() {
   return (
     <div className="space-y-14 sm:space-y-18 pb-20 overflow-hidden">
       
-      {/* HEADER */}
-      <section className="bg-gradient-to-r from-[#0B192C] via-[#1E3E62] to-[#0B192C] text-white py-12 sm:py-16">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <ScrollReveal direction="up">
-            <div className="max-w-3xl space-y-3">
-              <h1 className="text-3xl sm:text-5xl font-serif font-black tracking-tight leading-tight">
-                Get in Touch with Lt. Col. Lakshman Gunathilaka
-              </h1>
-              <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-                Reach out for individual clinical counseling, corporate executive workshops, school leadership camps, or general institutional inquiries.
-              </p>
+      {/* PAGE HEADER: Direct Executive Communications Desk (Compact Edition) */}
+      <section className="relative bg-gradient-to-br from-[#060E1B] via-[#09182C] to-[#0E2440] text-white py-8 sm:py-12 border-b border-white/10 overflow-hidden">
+        {/* Subtle glows & pattern */}
+        <div className="absolute top-0 right-10 w-72 h-72 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 left-10 w-72 h-72 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute inset-0 bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none opacity-40" />
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            {/* Left 7 Cols: Narrative & Badges */}
+            <div className="lg:col-span-7 space-y-3.5">
+              <ScrollReveal direction="up">
+                <div className="inline-flex items-center gap-2 bg-amber-400/10 text-amber-300 border border-amber-400/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider font-mono">
+                  <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+                  <span>Direct Executive Desk &bull; 30-Min Fast Response</span>
+                </div>
+              </ScrollReveal>
+
+              <ScrollReveal direction="up" delay={0.08}>
+                <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-black tracking-tight leading-tight text-white">
+                  Get in Touch with <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Lt. Col. Lakshman</span>
+                </h1>
+              </ScrollReveal>
+
+              <ScrollReveal direction="up" delay={0.16}>
+                <p className="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-2xl">
+                  Reach out directly for individual clinical counseling appointments, institutional training contracts, corporate bootcamps, or school prefect development programs.
+                </p>
+              </ScrollReveal>
+
+              <ScrollReveal direction="up" delay={0.22}>
+                <div className="flex flex-wrap items-center gap-2 pt-0.5 text-xs text-slate-300">
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[11px]">
+                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
+                    <span>Strict Discretion & Privacy</span>
+                  </span>
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[11px]">
+                    <Clock className="w-3.5 h-3.5 text-amber-400" />
+                    <span>Mon - Sat: 8:00 AM - 7:00 PM</span>
+                  </span>
+                </div>
+              </ScrollReveal>
             </div>
-          </ScrollReveal>
+
+            {/* Right 5 Cols: Quick Direct Hotline Strip */}
+            <div className="lg:col-span-5 flex justify-center lg:justify-end">
+              <ScrollScale delay={0.15}>
+                <div className="w-full max-w-sm bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-4 space-y-3 shadow-xl">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 font-mono block">
+                    Fast Direct Connect
+                  </span>
+                  
+                  <div className="grid grid-cols-2 gap-2.5">
+                    <a
+                      href={`tel:${PROFILE_DATA.personal.phone}`}
+                      className="flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-3 py-2.5 rounded-xl transition text-xs shadow"
+                    >
+                      <Phone className="w-4 h-4 text-slate-950" />
+                      <span className="truncate">{PROFILE_DATA.personal.phone}</span>
+                    </a>
+
+                    <a
+                      href="https://wa.me/94718401434"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-3 py-2.5 rounded-xl transition text-xs shadow"
+                    >
+                      <MessageSquare className="w-4 h-4" />
+                      <span>WhatsApp</span>
+                    </a>
+                  </div>
+
+                  <div className="flex items-center gap-2 text-[11px] text-slate-300 pt-1 border-t border-white/10">
+                    <MapPin className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                    <span className="truncate">Consultation Clinic: 64, Dharmapala Mw, Kandy</span>
+                  </div>
+                </div>
+              </ScrollScale>
+            </div>
+
+          </div>
         </div>
       </section>
 

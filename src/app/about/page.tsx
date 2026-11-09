@@ -250,19 +250,121 @@ export default function AboutPage() {
   return (
     <div className="space-y-16 pb-20 overflow-hidden">
       
-      {/* PAGE HEADER */}
-      <section className="bg-gradient-to-r from-[#0B192C] via-[#1E3E62] to-[#0B192C] text-white py-14 sm:py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <ScrollReveal direction="up">
-            <div className="max-w-3xl space-y-4">
-              <h1 className="text-3xl sm:text-5xl font-serif font-black tracking-tight leading-tight">
-                Academic Rigor, Clinical Empathy & Military Honor
-              </h1>
-              <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                Explore the 28-year trajectory of Lt. Col. M.D. Lakshman Gunathilaka — from postgraduate behavioral research at the University of Peradeniya to spearheading national counseling frameworks for Sri Lanka&apos;s educational, armed forces, and corporate sectors.
-              </p>
+      {/* PAGE HEADER: Executive Portrait & Academic Dossier Hero (Compact High-Efficiency Edition) */}
+      <section className="relative bg-gradient-to-br from-[#050C16] via-[#091524] to-[#0D1D32] text-white py-8 sm:py-12 border-b border-white/10 overflow-hidden">
+        {/* Ambient atmospheric glows & subtle pattern */}
+        <div className="absolute top-0 right-1/4 w-72 h-72 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 left-10 w-72 h-72 bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute inset-0 bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none opacity-40" />
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+            
+            {/* Left 8 Cols: Compact Narrative, Badges & Actions */}
+            <div className="lg:col-span-8 space-y-3.5">
+              <ScrollReveal direction="up">
+                <div className="inline-flex items-center gap-1.5 bg-amber-400/10 text-amber-300 border border-amber-400/30 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider">
+                  <Sparkles className="w-3 h-3 text-amber-400" />
+                  <span>Academic Dossier & Military Trajectory</span>
+                </div>
+              </ScrollReveal>
+
+              <ScrollReveal direction="up" delay={0.08}>
+                <h1 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-black tracking-tight leading-tight text-white">
+                  Academic Rigor, Clinical Empathy & <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Military Honor</span>
+                </h1>
+              </ScrollReveal>
+
+              <ScrollReveal direction="up" delay={0.14}>
+                <p className="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-2xl">
+                  Explore the 28-year trajectory of Lt. Col. M.D. Lakshman Gunathilaka — from postgraduate behavioral research at the University of Peradeniya to spearheading national counseling frameworks for Sri Lanka&apos;s educational, armed forces, and corporate sectors.
+                </p>
+              </ScrollReveal>
+
+              {/* Authority Credential Chips - Compact */}
+              <ScrollReveal direction="up" delay={0.2}>
+                <div className="flex flex-wrap items-center gap-2 pt-0.5 text-xs">
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 text-slate-200 px-2.5 py-1 rounded-lg text-[11px] font-medium">
+                    <GraduationCap className="w-3.5 h-3.5 text-amber-400" />
+                    <span>M.Ed (Peradeniya) &bull; PGDC (Colombo)</span>
+                  </span>
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 text-slate-200 px-2.5 py-1 rounded-lg text-[11px] font-medium">
+                    <Award className="w-3.5 h-3.5 text-amber-400" />
+                    <span>Commissioned Lt. Colonel (NCC)</span>
+                  </span>
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 text-slate-200 px-2.5 py-1 rounded-lg text-[11px] font-medium">
+                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
+                    <span>MOE National Trainer</span>
+                  </span>
+                </div>
+              </ScrollReveal>
+
+              {/* Action Buttons - Compact */}
+              <ScrollReveal direction="up" delay={0.26}>
+                <div className="pt-1 flex flex-wrap items-center gap-2.5">
+                  <a
+                    href="/docs/profile.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold px-4 py-2 rounded-xl shadow-md transition-all text-xs"
+                  >
+                    <Download className="w-3.5 h-3.5" />
+                    <span>Download Official Profile (PDF)</span>
+                  </a>
+
+                  <Link
+                    href="/booking"
+                    className="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/15 text-white font-semibold px-4 py-2 rounded-xl border border-white/20 transition text-xs"
+                  >
+                    <Calendar className="w-3.5 h-3.5 text-amber-400" />
+                    <span>Schedule Direct Consultation</span>
+                  </Link>
+                </div>
+              </ScrollReveal>
             </div>
-          </ScrollReveal>
+
+            {/* Right 4 Cols: Compact Executive Portrait Card */}
+            <div className="lg:col-span-4 flex justify-center lg:justify-end">
+              <ScrollScale delay={0.15}>
+                <div className="relative">
+                  {/* Glowing background ring */}
+                  <div className="absolute -inset-1.5 bg-gradient-to-r from-amber-500 to-blue-600 rounded-2xl blur-lg opacity-25" />
+
+                  {/* Portrait Card - Compact height */}
+                  <div className="relative rounded-2xl overflow-hidden border border-amber-400/40 shadow-xl bg-slate-900 w-48 sm:w-56 h-56 sm:h-60 flex flex-col justify-end">
+                    <img 
+                      src="/images/Lakshman-original.jpg" 
+                      alt="Lt. Col. M.D. Lakshman Gunathilaka"
+                      className="absolute inset-0 w-full h-full object-cover object-top"
+                      onError={(e) => {
+                        (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
+                      }}
+                    />
+
+                    {/* Gradient Overlay for bottom text legibility */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/25 to-transparent" />
+
+                    {/* Top verified badge */}
+                    <div className="absolute top-2.5 right-2.5 bg-slate-950/85 backdrop-blur-xs border border-white/20 text-white text-[9px] font-mono uppercase font-bold px-2 py-0.5 rounded-full flex items-center gap-1 shadow">
+                      <ShieldCheck className="w-3 h-3 text-emerald-400" />
+                      <span>SLIPC Verified</span>
+                    </div>
+
+                    {/* Bottom floating legend */}
+                    <div className="relative z-10 m-2 bg-slate-950/85 backdrop-blur-xs rounded-xl p-2 border border-amber-400/30 text-white space-y-0.5 shadow-md">
+                      <p className="font-serif font-black text-xs text-white leading-tight">
+                        Lt. Col. M.D. Lakshman Gunathilaka
+                      </p>
+                      <p className="text-[10px] text-amber-300 font-medium leading-tight">
+                        28+ Years Psychosocial & Defense Leadership
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </ScrollScale>
+            </div>
+
+          </div>
         </div>
       </section>
 

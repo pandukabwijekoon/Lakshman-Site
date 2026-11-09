@@ -26,8 +26,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body className="antialiased min-h-screen flex flex-col bg-[#F8FAFC] text-slate-800">
+    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
+      <body className="antialiased min-h-screen flex flex-col bg-[#F8FAFC] text-slate-800" suppressHydrationWarning>
         <ScrollProgressBar />
         <Navbar />
         <main className="flex-grow">

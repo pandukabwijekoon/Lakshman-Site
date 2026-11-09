@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { 
   Building2, 
@@ -17,7 +17,11 @@ import {
   Layers,
   CheckCircle2,
   TrendingUp,
-  Zap
+  Zap,
+  Compass,
+  X,
+  Maximize2,
+  Eye
 } from 'lucide-react';
 import { PROFILE_DATA } from '@/data/profileData';
 import { ScrollReveal, StaggerContainer, StaggerItem, ScrollScale } from '@/components/ScrollAnimations';
@@ -33,6 +37,8 @@ interface GalleryEvent {
   description: string;
   tag: string;
   impactChip: string;
+  image: string;
+  aspect: string;
 }
 
 const SECTOR_CONFIG: Record<string, {
@@ -104,6 +110,15 @@ const SECTOR_CONFIG: Record<string, {
 
 export default function GalleryPage() {
   const [filter, setFilter] = useState<string>('all');
+  const [selectedEvent, setSelectedEvent] = useState<GalleryEvent | null>(null);
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setSelectedEvent(null);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
 
   const galleryEvents: GalleryEvent[] = [
     {
@@ -115,7 +130,9 @@ export default function GalleryPage() {
       participants: '350+ Leaders',
       description: 'High-impact emotional intelligence and supervisory soft skills training for manufacturing supervisors and senior production managers.',
       tag: 'Corporate Excellence',
-      impactChip: '350+ Leaders Empowered'
+      impactChip: '350+ Leaders Empowered',
+      image: '/images/gallery-corporate-retreat.jpg',
+      aspect: 'aspect-[16/10]'
     },
     {
       id: 'national-audit-2025',
@@ -127,7 +144,9 @@ export default function GalleryPage() {
       participants: 'Auditing Officers & Executives',
       description: 'Strengthening behavioral communication, professional ethics, and organizational stress management across national audit teams.',
       tag: 'Public Administration',
-      impactChip: 'State Governance & Behavioral Ethics'
+      impactChip: 'State Governance & Behavioral Ethics',
+      image: '/images/gallery-public-admin-induction.jpg',
+      aspect: 'aspect-[4/3]'
     },
     {
       id: 'royal-college-prefects',
@@ -138,7 +157,9 @@ export default function GalleryPage() {
       participants: 'Senior Prefects & Stewards',
       description: 'Intensive protocol, crisis handling, peer mediation, and values-based leadership training for Sri Lanka’s premier student governing body.',
       tag: 'School Leaders',
-      impactChip: 'Premier Student Governance Protocol'
+      impactChip: 'Premier Student Governance Protocol',
+      image: '/images/gallery-prefects-camp.jpg',
+      aspect: 'aspect-[3/4]'
     },
     {
       id: 'ananda-college-leadership',
@@ -149,7 +170,9 @@ export default function GalleryPage() {
       participants: '200+ Student Leaders',
       description: 'Empowering young leaders with decisiveness, ethical decision-making, and high emotional resilience under pressure.',
       tag: 'School Leaders',
-      impactChip: '200+ Student Leaders Fortified'
+      impactChip: '200+ Student Leaders Fortified',
+      image: '/images/gallery-prefects-camp.jpg',
+      aspect: 'aspect-[4/5]'
     },
     {
       id: 'dharmaraja-vidyartha',
@@ -160,7 +183,9 @@ export default function GalleryPage() {
       participants: 'Prefects & Cadet Officers',
       description: 'Combining local cultural ethos with rigorous team synchronization and psychological coping mechanisms.',
       tag: 'Central Province',
-      impactChip: 'Cadet-Prefect Synergy Integration'
+      impactChip: 'Cadet-Prefect Synergy Integration',
+      image: '/images/gallery-prefects-camp.jpg',
+      aspect: 'aspect-square'
     },
     {
       id: 'sleas-induction',
@@ -172,7 +197,9 @@ export default function GalleryPage() {
       participants: 'Education Administrators & Principals',
       description: 'Master training for educational directors, developing administrative soft skills and empathetic school oversight.',
       tag: 'National Policy',
-      impactChip: 'SLEAS Directors & Principals Mentored'
+      impactChip: 'SLEAS Directors & Principals Mentored',
+      image: '/images/gallery-public-admin-induction.jpg',
+      aspect: 'aspect-[16/9]'
     },
     {
       id: 'graduate-inductions',
@@ -184,7 +211,9 @@ export default function GalleryPage() {
       participants: '15,000+ Young Professionals',
       description: 'Comprehensive psychological transition from university academic life to disciplined public service and community stewardship.',
       tag: 'Youth Induction',
-      impactChip: '15,000+ Young Professionals Inducted'
+      impactChip: '15,000+ Young Professionals Inducted',
+      image: '/images/gallery-public-admin-induction.jpg',
+      aspect: 'aspect-[4/3]'
     },
     {
       id: 'sanasa-insurance',
@@ -195,7 +224,9 @@ export default function GalleryPage() {
       participants: 'Corporate Staff & Branch Managers',
       description: 'Transforming organizational culture through emotional mastery, active listening, and conflict resolution.',
       tag: 'Financial Services',
-      impactChip: 'Corporate Culture & Empathy Shift'
+      impactChip: 'Corporate Culture & Empathy Shift',
+      image: '/images/services-hero-masterclass.jpg',
+      aspect: 'aspect-[16/10]'
     },
     {
       id: 'tea-rubber-plantation',
@@ -206,7 +237,9 @@ export default function GalleryPage() {
       participants: 'Field Officers & Planters',
       description: 'Ground-level human resource development, labor psychology, and stress reduction for plantation officers.',
       tag: 'Plantation Sector',
-      impactChip: 'Plantation HR & Psychology Reform'
+      impactChip: 'Plantation HR & Psychology Reform',
+      image: '/images/gallery-public-admin-induction.jpg',
+      aspect: 'aspect-[3/4]'
     },
     {
       id: 'tsunami-crisis-support',
@@ -218,7 +251,9 @@ export default function GalleryPage() {
       participants: 'Principals, Teachers & Students',
       description: 'Pioneering GTZ-backed trauma counseling camp directly addressing severe grief, panic, and displacement following the disaster.',
       tag: 'Disaster Relief',
-      impactChip: 'GTZ-Backed Coastal Trauma Relief'
+      impactChip: 'GTZ-Backed Coastal Trauma Relief',
+      image: '/images/gallery-military-counseling.jpg',
+      aspect: 'aspect-[4/3]'
     },
     {
       id: 'cancer-hospital-kandy',
@@ -229,7 +264,9 @@ export default function GalleryPage() {
       participants: 'Patients & Caregivers',
       description: 'Empathetic counseling sessions fostering emotional peace, coping fortitude, and familial resilience during critical treatments.',
       tag: 'Clinical Care',
-      impactChip: 'Palliative Emotional Fortitude'
+      impactChip: 'Palliative Emotional Fortitude',
+      image: '/images/gallery-military-counseling.jpg',
+      aspect: 'aspect-[3/4]'
     },
     {
       id: 'ranaviru-authority',
@@ -240,7 +277,9 @@ export default function GalleryPage() {
       participants: 'Armed Forces Veterans & Elders',
       description: 'Dedicated post-service psychological grounding, PTSD alleviation, and social reintegration counseling for disabled war heroes.',
       tag: 'Veteran Care',
-      impactChip: 'Post-Combat PTSD Reintegration'
+      impactChip: 'Post-Combat PTSD Reintegration',
+      image: '/images/gallery-military-counseling.jpg',
+      aspect: 'aspect-[4/5]'
     },
     {
       id: 'world-vision-roomtoread',
@@ -251,7 +290,9 @@ export default function GalleryPage() {
       participants: 'Community Facilitators & Children',
       description: 'Capacity-building for frontline humanitarian staff in non-violent communication, child protection, and self-esteem building.',
       tag: 'Global NGOs',
-      impactChip: 'Islandwide Facilitator Capacity'
+      impactChip: 'Islandwide Facilitator Capacity',
+      image: '/images/gallery-prefects-camp.jpg',
+      aspect: 'aspect-[16/10]'
     },
     {
       id: 'ncc-police-defense',
@@ -263,7 +304,9 @@ export default function GalleryPage() {
       participants: 'Military Officers & Police Cadets',
       description: 'Specialized psychological debriefing, decompression, and family reconciliation courses tailored for uniform services.',
       tag: 'Defense Health',
-      impactChip: 'Uniformed Services Decompression'
+      impactChip: 'Uniformed Services Decompression',
+      image: '/images/gallery-military-counseling.jpg',
+      aspect: 'aspect-[3/4]'
     }
   ];
 
@@ -274,19 +317,108 @@ export default function GalleryPage() {
   return (
     <div className="space-y-16 pb-20 overflow-hidden">
       
-      {/* HEADER */}
-      <section className="bg-gradient-to-r from-[#0B192C] via-[#1E3E62] to-[#0B192C] text-white py-14 sm:py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <ScrollReveal direction="up">
-            <div className="max-w-3xl space-y-4">
-              <h1 className="text-3xl sm:text-5xl font-serif font-black tracking-tight leading-tight">
-                A Legacy of National Impact Across Sectors
-              </h1>
-              <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                Explore the milestone training programs, disaster relief missions, corporate retreats, and school leadership camps spearheaded by Lt. Col. M.D. Lakshman Gunathilaka.
-              </p>
+      {/* PAGE HEADER: Cinematic Documentary & National Impact Hero (Compact Edition) */}
+      <section className="relative bg-gradient-to-br from-[#060D17] via-[#0A1626] to-[#0E1F35] text-white py-10 sm:py-14 border-b border-white/10 overflow-hidden">
+        {/* Cinematic Backdrop Image with Deep Vignette */}
+        <div className="absolute inset-0 z-0">
+          <img 
+            src="/images/gallery-prefects-camp.jpg" 
+            alt="National Leadership & Prefects Camp" 
+            className="w-full h-full object-cover opacity-15 filter blur-[2px] scale-105"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#060D17] via-[#060D17]/90 to-[#0A1626]/80" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#060D17] via-transparent to-[#060D17]/60" />
+        </div>
+
+        {/* Ambient atmospheric glows */}
+        <div className="absolute top-0 right-1/4 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 left-10 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            
+            {/* Left 7 Cols: Narrative & Mission Highlights */}
+            <div className="lg:col-span-7 space-y-6">
+              <ScrollReveal direction="up">
+                <div className="inline-flex items-center gap-2 bg-amber-400/10 text-amber-300 border border-amber-400/30 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
+                  <Award className="w-3.5 h-3.5 text-amber-400" />
+                  <span>Documentary Archive & National Fieldwork</span>
+                </div>
+              </ScrollReveal>
+
+              <ScrollReveal direction="up" delay={0.1}>
+                <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight leading-tight text-white">
+                  A Legacy of National Impact Across <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">25 Districts</span>
+                </h1>
+              </ScrollReveal>
+
+              <ScrollReveal direction="up" delay={0.2}>
+                <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl">
+                  Explore milestone training interventions, disaster relief missions, corporate retreats, and premier school prefects camps conducted across Sri Lanka over nearly three decades of active service.
+                </p>
+              </ScrollReveal>
+
+              {/* Real World Impact Sector Pills */}
+              <ScrollReveal direction="up" delay={0.3}>
+                <div className="flex flex-wrap items-center gap-2.5 pt-1 text-xs">
+                  <span className="flex items-center gap-1.5 bg-white/10 border border-white/15 text-slate-200 px-3 py-1.5 rounded-xl font-medium">
+                    <Building2 className="w-3.5 h-3.5 text-amber-400" />
+                    <span>Corporate Executive Retreats</span>
+                  </span>
+                  <span className="flex items-center gap-1.5 bg-white/10 border border-white/15 text-slate-200 px-3 py-1.5 rounded-xl font-medium">
+                    <GraduationCap className="w-3.5 h-3.5 text-blue-400" />
+                    <span>School Prefects Guilds</span>
+                  </span>
+                  <span className="flex items-center gap-1.5 bg-white/10 border border-white/15 text-slate-200 px-3 py-1.5 rounded-xl font-medium">
+                    <Compass className="w-3.5 h-3.5 text-purple-400" />
+                    <span>Public Sector & SLEAS</span>
+                  </span>
+                  <span className="flex items-center gap-1.5 bg-white/10 border border-white/15 text-slate-200 px-3 py-1.5 rounded-xl font-medium">
+                    <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
+                    <span>Post-Disaster GTZ Trauma Camps</span>
+                  </span>
+                </div>
+              </ScrollReveal>
             </div>
-          </ScrollReveal>
+
+            {/* Right 5 Cols: Floating Visual Card with Real Action Thumbnail */}
+            <div className="lg:col-span-5">
+              <ScrollScale delay={0.2}>
+                <div className="bg-slate-900/90 backdrop-blur-md rounded-3xl p-5 border border-white/15 shadow-2xl space-y-4">
+                  {/* Photo Preview Thumbnail */}
+                  <div className="h-44 sm:h-52 rounded-2xl overflow-hidden relative border border-white/10">
+                    <img 
+                      src="/images/gallery-corporate-retreat.jpg" 
+                      alt="Lt. Col. Lakshman conducting executive training" 
+                      className="w-full h-full object-cover"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent" />
+                    <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
+                      <span className="text-[10px] font-mono font-bold bg-amber-500 text-slate-950 px-2 py-0.5 rounded shadow">
+                        Live Field Session
+                      </span>
+                      <span className="text-[11px] text-slate-300 font-medium">
+                        Central & Western Provinces
+                      </span>
+                    </div>
+                  </div>
+
+                  {/* Quick Stat Highlights */}
+                  <div className="grid grid-cols-2 gap-3 pt-1 text-center">
+                    <div className="bg-white/5 p-3 rounded-xl border border-white/10">
+                      <p className="text-xl sm:text-2xl font-serif font-black text-amber-400">15,000+</p>
+                      <p className="text-[10px] font-bold text-slate-300 uppercase tracking-wider mt-0.5">Trainees Inducted</p>
+                    </div>
+                    <div className="bg-white/5 p-3 rounded-xl border border-white/10">
+                      <p className="text-xl sm:text-2xl font-serif font-black text-blue-400">300+</p>
+                      <p className="text-[10px] font-bold text-slate-300 uppercase tracking-wider mt-0.5">Schools & Institutes</p>
+                    </div>
+                  </div>
+                </div>
+              </ScrollScale>
+            </div>
+
+          </div>
         </div>
       </section>
 
@@ -375,98 +507,185 @@ export default function GalleryPage() {
           </div>
         </ScrollReveal>
 
-        {/* Gallery Cards Grid with Stagger */}
-        <StaggerContainer key={filter} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+        {/* Pinterest / Unsplash-Style Masonry Photo Wall */}
+        <div className="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-5 space-y-5">
           {filteredEvents.map((evt) => {
             const theme = SECTOR_CONFIG[evt.category] || SECTOR_CONFIG.corporate;
             const SectorIcon = theme.icon;
 
             return (
-              <StaggerItem key={evt.id}>
-                <div className={`bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-2xl transition-all duration-300 flex flex-col justify-between overflow-hidden group hover:-translate-y-1.5 h-full relative ${theme.cardBorderHover}`}>
-                  
-                  {/* Sector Gradient Top Bar */}
-                  <div className={`h-2 w-full ${theme.accentBar} group-hover:h-2.5 transition-all duration-300`} />
+              <div
+                key={evt.id}
+                onClick={() => setSelectedEvent(evt)}
+                className="break-inside-avoid group relative rounded-3xl overflow-hidden border border-slate-200/90 shadow-md hover:shadow-2xl transition-all duration-300 cursor-pointer bg-slate-950 block hover:-translate-y-1"
+              >
+                {/* Photo Container with Organic Aspect Ratio */}
+                <div className={`relative w-full ${evt.aspect} overflow-hidden`}>
+                  <img
+                    src={evt.image}
+                    alt={evt.title}
+                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                    loading="lazy"
+                  />
 
-                  <div className="p-6 space-y-4 flex-grow flex flex-col justify-between">
-                    <div className="space-y-3">
-                      {/* Top Meta Line: Icon + Sector Tag + Year */}
-                      <div className="flex items-center justify-between gap-2">
-                        <div className="flex items-center gap-2">
-                          <div className={`w-7 h-7 rounded-lg ${theme.iconBg} ${theme.iconColor} flex items-center justify-center shrink-0`}>
-                            <SectorIcon className="w-3.5 h-3.5" />
-                          </div>
-                          <span className={`font-bold px-2.5 py-0.5 rounded-lg text-[10px] uppercase tracking-wider border ${theme.badgeBg} ${theme.badgeText} ${theme.badgeBorder}`}>
-                            {evt.tag}
-                          </span>
-                        </div>
-                        {evt.year && (
-                          <span className="font-mono text-slate-600 font-bold text-xs px-2.5 py-0.5 rounded-md bg-slate-100 border border-slate-200/80">
-                            {evt.year}
-                          </span>
-                        )}
-                      </div>
+                  {/* Gradient Overlay for Text Legibility */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/45 to-transparent opacity-85 group-hover:opacity-95 transition-opacity" />
 
-                      {/* Title */}
-                      <h3 className="font-serif font-bold text-slate-900 text-lg group-hover:text-blue-950 transition-colors leading-snug">
+                  {/* Top Meta Badges */}
+                  <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between pointer-events-none z-10">
+                    <span className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider backdrop-blur-md shadow ${theme.badgeBg} ${theme.badgeText} border ${theme.badgeBorder}`}>
+                      <SectorIcon className="w-3 h-3" />
+                      <span>{evt.tag}</span>
+                    </span>
+
+                    {evt.year && (
+                      <span className="font-mono text-[10px] font-bold text-white bg-slate-950/80 backdrop-blur-md px-2 py-0.5 rounded-full border border-white/20 shadow">
+                        {evt.year}
+                      </span>
+                    )}
+                  </div>
+
+                  {/* Center Hover Expand Icon */}
+                  <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none z-10">
+                    <div className="w-11 h-11 rounded-full bg-amber-500/90 backdrop-blur-md text-slate-950 flex items-center justify-center shadow-2xl transform scale-75 group-hover:scale-100 transition-transform duration-300">
+                      <Maximize2 className="w-5 h-5 stroke-[2.5]" />
+                    </div>
+                  </div>
+
+                  {/* Bottom Information Glass Card */}
+                  <div className="absolute bottom-0 inset-x-0 p-4 sm:p-5 text-white space-y-2 pointer-events-none z-10">
+                    <div className="space-y-1">
+                      <p className="text-[11px] font-semibold text-amber-300 flex items-center gap-1 font-mono">
+                        <CheckCircle2 className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                        <span className="truncate">{evt.organization}</span>
+                      </p>
+                      <h3 className="font-serif font-bold text-white text-sm sm:text-base leading-snug group-hover:text-amber-200 transition-colors line-clamp-2">
                         {evt.title}
                       </h3>
-
-                      {/* Organization with verification mark */}
-                      <p className="text-xs font-bold text-blue-900/90 flex items-center gap-1.5">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                        <span>{evt.organization}</span>
-                      </p>
-
-                      {/* Description */}
-                      <p className="text-xs text-slate-600 leading-relaxed">
-                        {evt.description}
-                      </p>
-
-                      {/* Distinct Impact Metric Badge */}
-                      <div className="pt-1">
-                        <div className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-[11px] font-bold border ${theme.metricBadge}`}>
-                          <Sparkles className="w-3 h-3 text-amber-600 shrink-0" />
-                          <span>{evt.impactChip}</span>
-                        </div>
-                      </div>
                     </div>
 
-                    {/* Bottom Meta Badges */}
-                    <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
-                      <div className="flex items-center gap-1.5">
-                        <MapPin className="w-3.5 h-3.5 text-amber-600 shrink-0" />
-                        <span className="font-medium text-slate-600">{evt.location}</span>
-                      </div>
-                      <div className="flex items-center gap-1.5">
-                        <Users className="w-3.5 h-3.5 text-blue-900 shrink-0" />
-                        <span className="font-medium text-slate-600">{evt.participants}</span>
-                      </div>
+                    <div className="pt-2 border-t border-white/15 flex items-center justify-between text-[11px] text-slate-300">
+                      <span className="flex items-center gap-1 truncate max-w-[150px]">
+                        <MapPin className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                        <span className="truncate">{evt.location}</span>
+                      </span>
+                      <span className="flex items-center gap-1 font-medium shrink-0 text-slate-300">
+                        <Users className="w-3.5 h-3.5 text-blue-400 shrink-0" />
+                        <span>{evt.participants}</span>
+                      </span>
                     </div>
                   </div>
-
-                  {/* Card Action Footer */}
-                  <div className="px-6 py-3.5 bg-slate-50/90 border-t border-slate-100 flex items-center justify-between text-xs">
-                    <span className="text-[10px] text-slate-500 font-semibold flex items-center gap-1">
-                      <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
-                      Officer-Led Program
-                    </span>
-                    <Link
-                      href={`/quotation?service=${theme.quoteTarget}&event=${encodeURIComponent(evt.title)}`}
-                      className="font-bold text-blue-950 hover:text-amber-600 transition flex items-center gap-1 group/btn"
-                    >
-                      <span>Request Program</span>
-                      <ArrowRight className="w-3 h-3 group-hover/btn:translate-x-0.5 transition-transform" />
-                    </Link>
-                  </div>
-
                 </div>
-              </StaggerItem>
+              </div>
             );
           })}
-        </StaggerContainer>
+        </div>
 
       </section>
+
+      {/* FULL-SCREEN INTERACTIVE LIGHTBOX MODAL */}
+      {selectedEvent && (
+        <div 
+          className="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
+          onClick={() => setSelectedEvent(null)}
+        >
+          <div 
+            className="relative bg-slate-900 border border-white/20 rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl my-8 text-white animate-in fade-in zoom-in-95 duration-200"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Close Button */}
+            <button
+              onClick={() => setSelectedEvent(null)}
+              className="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-slate-950/80 hover:bg-slate-800 text-white border border-white/20 flex items-center justify-center transition shadow-lg cursor-pointer"
+              aria-label="Close Preview"
+            >
+              <X className="w-5 h-5" />
+            </button>
+
+            {/* High-Res Photo Container */}
+            <div className="relative w-full max-h-[440px] overflow-hidden bg-black flex items-center justify-center">
+              <img
+                src={selectedEvent.image}
+                alt={selectedEvent.title}
+                className="w-full h-full object-cover max-h-[440px]"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-80" />
+              
+              {/* Badges on image */}
+              <div className="absolute bottom-4 left-6 right-6 flex flex-wrap items-center justify-between gap-2">
+                <span className="bg-amber-500 text-slate-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider font-mono shadow">
+                  {selectedEvent.tag}
+                </span>
+                {selectedEvent.year && (
+                  <span className="bg-black/60 backdrop-blur-md border border-white/20 text-white text-xs font-mono font-bold px-3 py-1 rounded-full">
+                    Conducted in {selectedEvent.year}
+                  </span>
+                )}
+              </div>
+            </div>
+
+            {/* Detail Section */}
+            <div className="p-6 sm:p-7 space-y-4">
+              <div className="space-y-1.5">
+                <p className="text-xs font-mono uppercase font-bold text-amber-400 tracking-wider">
+                  {selectedEvent.organization}
+                </p>
+                <h2 className="text-xl sm:text-2xl font-serif font-black text-white leading-tight">
+                  {selectedEvent.title}
+                </h2>
+                <p className="text-slate-300 text-xs sm:text-sm leading-relaxed pt-1">
+                  {selectedEvent.description}
+                </p>
+              </div>
+
+              {/* Metrics & Chips */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                <div className="bg-white/5 p-3 rounded-2xl border border-white/10 flex items-center gap-2.5">
+                  <MapPin className="w-4 h-4 text-amber-400 shrink-0" />
+                  <div>
+                    <p className="text-[10px] uppercase font-bold text-slate-400">Location</p>
+                    <p className="text-xs font-bold text-white truncate">{selectedEvent.location}</p>
+                  </div>
+                </div>
+
+                <div className="bg-white/5 p-3 rounded-2xl border border-white/10 flex items-center gap-2.5">
+                  <Users className="w-4 h-4 text-blue-400 shrink-0" />
+                  <div>
+                    <p className="text-[10px] uppercase font-bold text-slate-400">Cohort Reach</p>
+                    <p className="text-xs font-bold text-white">{selectedEvent.participants}</p>
+                  </div>
+                </div>
+
+                <div className="bg-white/5 p-3 rounded-2xl border border-white/10 flex items-center gap-2.5">
+                  <Sparkles className="w-4 h-4 text-emerald-400 shrink-0" />
+                  <div>
+                    <p className="text-[10px] uppercase font-bold text-slate-400">Key Milestone</p>
+                    <p className="text-xs font-bold text-emerald-300 truncate">{selectedEvent.impactChip}</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Action Toolbar */}
+              <div className="pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <span className="text-xs text-slate-400 flex items-center gap-1.5">
+                  <ShieldCheck className="w-4 h-4 text-emerald-400" />
+                  <span>Led by Lt. Col. M.D. Lakshman Gunathilaka</span>
+                </span>
+
+                <Link
+                  href={`/quotation?event=${encodeURIComponent(selectedEvent.title)}`}
+                  onClick={() => setSelectedEvent(null)}
+                  className="inline-flex items-center gap-1.5 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold px-4 py-2 rounded-xl text-xs transition shadow-lg cursor-pointer"
+                >
+                  <span>Request Quotation for Similar Program</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* INSTITUTIONAL TESTIMONIAL / VALUES BANNER */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
