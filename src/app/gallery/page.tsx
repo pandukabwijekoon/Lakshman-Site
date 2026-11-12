@@ -339,13 +339,6 @@ export default function GalleryPage() {
             
             {/* Left 7 Cols: Narrative & Mission Highlights */}
             <div className="lg:col-span-7 space-y-6">
-              <ScrollReveal direction="up">
-                <div className="inline-flex items-center gap-2 bg-amber-400/10 text-amber-300 border border-amber-400/30 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
-                  <Award className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Documentary Archive & National Fieldwork</span>
-                </div>
-              </ScrollReveal>
-
               <ScrollReveal direction="up" delay={0.1}>
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight leading-tight text-white">
                   A Legacy of National Impact Across <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">25 Districts</span>

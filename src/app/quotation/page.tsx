@@ -31,13 +31,6 @@ export default function QuotationPage() {
             
             {/* Left 7 Cols: Narrative & Compliance */}
             <div className="lg:col-span-7 space-y-4">
-              <ScrollReveal direction="up">
-                <div className="inline-flex items-center gap-2 bg-amber-400/10 text-amber-300 border border-amber-400/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider font-mono">
-                  <Calculator className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Procurement Desk & Official Estimates</span>
-                </div>
-              </ScrollReveal>
-
               <ScrollReveal direction="up" delay={0.08}>
                 <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-black tracking-tight leading-tight text-white">
                   Instant Program Quotation & <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Formal Invoicing</span>

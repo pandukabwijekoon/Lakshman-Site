@@ -118,7 +118,7 @@ export default function Navbar() {
           
           {/* Logo & Identity */}
           <Link href="/" className="flex items-center gap-3 group flex-shrink-0">
-            <div className="w-11 h-11 rounded-full overflow-hidden border border-amber-400/40 bg-slate-900 shadow-md flex-shrink-0 flex items-center justify-center">
+            <div className="w-11 h-11 rounded-full overflow-hidden border border-slate-700 bg-slate-900 shadow-md flex-shrink-0 flex items-center justify-center">
               <img 
                 src="/images/lakshman-avatar.png" 
                 alt="Lt. Col. Lakshman Gunathilaka"
@@ -370,7 +370,7 @@ export default function Navbar() {
               {/* Drawer Header */}
               <div className="p-4 bg-gradient-to-r from-[#07111E] to-[#0B192C] text-white flex items-center justify-between border-b border-slate-800">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full overflow-hidden border border-amber-400/50 bg-slate-900">
+                  <div className="w-10 h-10 rounded-full overflow-hidden border border-slate-700 bg-slate-900">
                     <img 
                       src="/images/lakshman-avatar.png" 
                       alt="Lakshman Gunathilaka"

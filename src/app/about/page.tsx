@@ -262,13 +262,6 @@ export default function AboutPage() {
             
             {/* Left 8 Cols: Compact Narrative, Badges & Actions */}
             <div className="lg:col-span-8 space-y-3.5">
-              <ScrollReveal direction="up">
-                <div className="inline-flex items-center gap-1.5 bg-amber-400/10 text-amber-300 border border-amber-400/30 px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider">
-                  <Sparkles className="w-3 h-3 text-amber-400" />
-                  <span>Academic Dossier & Military Trajectory</span>
-                </div>
-              </ScrollReveal>
-
               <ScrollReveal direction="up" delay={0.08}>
                 <h1 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-black tracking-tight leading-tight text-white">
                   Academic Rigor, Clinical Empathy & <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Military Honor</span>
@@ -686,10 +679,6 @@ export default function AboutPage() {
           <ScrollReveal direction="up">
             <div className="border-b border-slate-200/80 pb-6">
               <div className="max-w-3xl space-y-3">
-                <div className="inline-flex items-center gap-2 bg-blue-100/80 text-blue-900 border border-blue-200 rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider">
-                  <GraduationCap className="w-3.5 h-3.5 text-blue-700" />
-                  <span>Higher Academic Credentials & Empirical Research</span>
-                </div>
                 <h2 className="text-3xl sm:text-4xl font-serif font-bold text-slate-900 tracking-tight">
                   University Degrees & Research Chronology
                 </h2>
@@ -854,10 +843,6 @@ export default function AboutPage() {
         <ScrollReveal direction="up">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-slate-200/80 pb-6">
             <div className="max-w-2xl space-y-3">
-              <div className="inline-flex items-center gap-2 bg-amber-50 text-amber-900 border border-amber-200/80 rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider">
-                <ShieldCheck className="w-3.5 h-3.5 text-amber-600" />
-                <span>Clinical Accreditations & International Standards</span>
-              </div>
               <h2 className="text-3xl sm:text-4xl font-serif font-bold text-slate-900 tracking-tight">
                 Accredited Specialized Training
               </h2>
@@ -1159,10 +1144,6 @@ export default function AboutPage() {
         <ScrollReveal direction="up">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-slate-200/80 pb-6">
             <div className="max-w-2xl space-y-3">
-              <div className="inline-flex items-center gap-2 bg-blue-100/80 text-blue-900 border border-blue-200 rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider">
-                <Award className="w-3.5 h-3.5 text-blue-700" />
-                <span>National Directorships & Key Appointments</span>
-              </div>
               <h2 className="text-3xl sm:text-4xl font-serif font-bold text-slate-900 tracking-tight">
                 Key Professional Appointments & Contributions
               </h2>

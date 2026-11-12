@@ -206,20 +206,6 @@ export default function HomePage() {
             {/* Left 7 Cols: Text & Titles */}
             <div className="lg:col-span-7 space-y-6">
 
-              {/* Military Rank & Designation Badge */}
-              <ScrollReveal direction="up" delay={0.1}>
-                <div className="inline-flex items-center gap-2 bg-gradient-to-r from-amber-500/15 via-amber-400/10 to-transparent border border-amber-400/30 rounded-full px-4 py-1.5 backdrop-blur-md">
-                  <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
-                  <span className="text-amber-400 font-mono text-xs uppercase tracking-widest font-bold">
-                    O/3901 Lieutenant Colonel (NCC / SLAVF)
-                  </span>
-                  <span className="hidden sm:inline text-white/30">•</span>
-                  <span className="hidden sm:inline text-slate-300 text-xs font-medium">
-                    National Trainer (MOE)
-                  </span>
-                </div>
-              </ScrollReveal>
-
               {/* Main Heading */}
               <ScrollReveal direction="up" delay={0.2}>
                 <div className="space-y-2">
@@ -545,10 +531,6 @@ export default function HomePage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <ScrollReveal direction="up">
           <div className="text-center max-w-3xl mx-auto space-y-3 mb-10">
-            <div className="inline-flex items-center gap-2 bg-blue-50 text-blue-900 border border-blue-200/60 rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider">
-              <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-              <span>Tailored Impact & Expertise</span>
-            </div>
             <h2 className="text-3xl sm:text-4xl font-serif font-bold text-slate-900 tracking-tight">
               Specialized Interventions & Training Tracks
             </h2>
@@ -763,10 +745,6 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
           <ScrollReveal direction="up">
             <div className="text-center max-w-3xl mx-auto space-y-3 mb-12">
-              <div className="inline-flex items-center gap-2 bg-amber-500/10 text-amber-400 border border-amber-400/30 rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider">
-                <Sparkles className="w-3.5 h-3.5" />
-                <span>Verified Institutional Track Record</span>
-              </div>
               <h2 className="text-3xl sm:text-4xl font-serif font-bold text-white tracking-tight">
                 Trusted by Sri Lanka&apos;s Foremost Organizations
               </h2>
@@ -943,10 +921,6 @@ export default function HomePage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <ScrollReveal direction="up">
           <div className="text-center max-w-3xl mx-auto space-y-3 mb-14">
-            <div className="inline-flex items-center gap-2 bg-amber-50 text-amber-900 border border-amber-200/80 rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider">
-              <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-              <span>Simple 4-Step Process</span>
-            </div>
             <h2 className="text-3xl sm:text-4xl font-serif font-bold text-slate-900 tracking-tight">
               How It Works
             </h2>
@@ -1055,10 +1029,6 @@ export default function HomePage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6">
         <ScrollReveal direction="up">
           <div className="text-center max-w-3xl mx-auto space-y-3 mb-10">
-            <div className="inline-flex items-center gap-2 bg-amber-50 text-amber-900 border border-amber-200/80 rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider">
-              <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-              <span>Real Impact & Verified Endorsements</span>
-            </div>
             <h2 className="text-3xl sm:text-4xl font-serif font-bold text-slate-900 tracking-tight">
               Trusted Across Four Specialized Spheres
             </h2>
@@ -1264,12 +1234,6 @@ export default function HomePage() {
               {/* Left Column (lg:col-span-7): Interactive Console Switcher */}
               <div className="lg:col-span-7 space-y-6">
                 
-                {/* Section Badge */}
-                <div className="inline-flex items-center gap-2 bg-slate-100 text-slate-800 border border-slate-200 rounded-full px-3.5 py-1 text-xs font-bold uppercase tracking-wider">
-                  <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-                  <span>Immediate Action & Engagement</span>
-                </div>
-
                 {/* Dual-Tab Interactive Switcher */}
                 <div className="bg-slate-100 p-1.5 rounded-2xl flex items-center gap-1.5 max-w-md border border-slate-200/80">
                   <button

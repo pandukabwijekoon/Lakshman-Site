@@ -99,7 +99,7 @@ export default function Footer() {
           {/* Column 1: Identity & Credentials (lg:col-span-4) */}
           <div className="lg:col-span-4 space-y-4">
             <Link href="/" className="flex items-center gap-3 group">
-              <div className="w-12 h-12 rounded-full overflow-hidden border border-amber-400/50 bg-slate-900 shadow-md flex-shrink-0">
+              <div className="w-12 h-12 rounded-full overflow-hidden border border-slate-700 bg-slate-900 shadow-md flex-shrink-0">
                 <img 
                   src="/images/lakshman-avatar.png" 
                   alt="Lt. Col. Lakshman Gunathilaka"

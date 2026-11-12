@@ -63,13 +63,6 @@ export default function ContactPage() {
             
             {/* Left 7 Cols: Narrative & Badges */}
             <div className="lg:col-span-7 space-y-3.5">
-              <ScrollReveal direction="up">
-                <div className="inline-flex items-center gap-2 bg-amber-400/10 text-amber-300 border border-amber-400/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider font-mono">
-                  <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Direct Executive Desk &bull; 30-Min Fast Response</span>
-                </div>
-              </ScrollReveal>
-
               <ScrollReveal direction="up" delay={0.08}>
                 <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-black tracking-tight leading-tight text-white">
                   Get in Touch with <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Lt. Col. Lakshman</span>
@@ -413,10 +406,6 @@ export default function ContactPage() {
             
             {/* Header */}
             <div className="max-w-3xl space-y-2">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-900 text-xs font-bold uppercase tracking-wider">
-                <Sparkles className="w-3.5 h-3.5 text-amber-600" />
-                Institutional Protocols & FAQs
-              </div>
               <h3 className="text-2xl sm:text-3xl font-serif font-bold text-slate-900 tracking-tight">
                 Frequently Asked Questions
               </h3>

@@ -114,13 +114,6 @@ export default function ServicesPage() {
             
             {/* Left Column (lg:col-span-7): Header Narrative & Quick Jump */}
             <div className="lg:col-span-7 space-y-4">
-              <ScrollReveal direction="up">
-                <div className="inline-flex items-center gap-2 bg-blue-400/10 text-blue-300 border border-blue-400/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
-                  <Brain className="w-3.5 h-3.5 text-blue-400" />
-                  <span>Clinical & Institutional Programs</span>
-                </div>
-              </ScrollReveal>
-
               <ScrollReveal direction="up" delay={0.08}>
                 <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-black tracking-tight leading-tight text-white">
                   Evidence-Based Counseling & <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Leadership Arenas</span>
@@ -465,10 +458,6 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
           <ScrollReveal direction="up">
             <div className="max-w-3xl mx-auto text-center space-y-3 mb-12 sm:mb-16">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-wider">
-                <Sparkles className="w-3.5 h-3.5" />
-                The Tri-Pillar Signature Framework
-              </div>
               <h2 className="text-2xl sm:text-4xl font-serif font-bold tracking-tight text-white">
                 Experiential, Psychological & Disciplinary Pipeline
               </h2>

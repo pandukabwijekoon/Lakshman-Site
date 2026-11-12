@@ -32,13 +32,6 @@ export default function BookingPage() {
             
             {/* Left 8 Cols: Live Booking Narrative */}
             <div className="lg:col-span-8 space-y-3.5">
-              <ScrollReveal direction="up">
-                <div className="inline-flex items-center gap-2 bg-emerald-400/10 text-emerald-300 border border-emerald-400/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider font-mono">
-                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                  <span>Live Booking Active &bull; Kandy Clinic & Zoom Video</span>
-                </div>
-              </ScrollReveal>
-
               <ScrollReveal direction="up" delay={0.08}>
                 <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-black tracking-tight leading-tight text-white">
                   Schedule Your Consultation or <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Training Program</span>
