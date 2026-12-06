@@ -213,7 +213,7 @@ export default function ServicesPage() {
                   <div className="relative rounded-2xl overflow-hidden border border-amber-400/35 shadow-2xl bg-slate-900 aspect-[16/11] flex flex-col justify-end">
                     <img 
                       src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.26.jpeg" 
-                      alt="M.D. Lakshman Gunathilaka conducting executive masterclass" 
+                      alt="Lakshman Gunathilaka conducting executive masterclass" 
                       className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" 
                     />
                     

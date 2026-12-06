@@ -44,7 +44,7 @@ export default function ContactPage() {
   };
 
   const getWhatsAppDirectUrl = () => {
-    const text = `Hello M.D. Lakshman Gunathilaka,\n\n*Name:* ${name || 'Prospective Client'}\n*Phone:* ${phone || 'N/A'}\n*Email:* ${email || 'N/A'}\n*Subject:* ${subject}\n*Message:* ${message || 'I would like to inquire about your services.'}`;
+    const text = `Hello Lakshman Gunathilaka,\n\n*Name:* ${name || 'Prospective Client'}\n*Phone:* ${phone || 'N/A'}\n*Email:* ${email || 'N/A'}\n*Subject:* ${subject}\n*Message:* ${message || 'I would like to inquire about your services.'}`;
     return `https://wa.me/94718401434?text=${encodeURIComponent(text)}`;
   };
 
@@ -65,7 +65,7 @@ export default function ContactPage() {
             <div className="lg:col-span-7 space-y-3.5">
               <ScrollReveal direction="up" delay={0.08}>
                 <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-black tracking-tight leading-tight text-white">
-                  Get in Touch with <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">M.D. Lakshman Gunathilaka</span>
+                  Get in Touch with <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Lakshman Gunathilaka</span>
                 </h1>
               </ScrollReveal>
 
@@ -260,7 +260,7 @@ export default function ContactPage() {
                       Message Dispatched Successfully!
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto">
-                      Thank you, <strong className="text-slate-900">{name}</strong>. Your inquiry has been transmitted to M.D. Lakshman Gunathilaka. We will get back to you shortly.
+                      Thank you, <strong className="text-slate-900">{name}</strong>. Your inquiry has been transmitted to Lakshman Gunathilaka. We will get back to you shortly.
                     </p>
                     <div className="pt-4 flex flex-wrap justify-center gap-3">
                       <a
@@ -437,7 +437,7 @@ export default function ContactPage() {
                       </div>
 
                       <h4 className="font-serif font-bold text-slate-900 text-base sm:text-lg group-hover:text-amber-900 transition-colors leading-snug">
-                        Does M.D. Lakshman Gunathilaka travel outstation for programs?
+                        Does Lakshman Gunathilaka travel outstation for programs?
                       </h4>
 
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -539,7 +539,7 @@ export default function ContactPage() {
                       </h4>
 
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        Yes, official certificates signed by M.D. Lakshman Gunathilaka (M.Ed, National Trainer MOE) are provided for prefects and student leaders attending his workshops.
+                        Yes, official certificates signed by Lakshman Gunathilaka (M.Ed, National Trainer MOE) are provided for prefects and student leaders attending his workshops.
                       </p>
 
                       {/* Certification Features */}

@@ -145,7 +145,7 @@ export default function Navbar() {
   }, [isOpen]);
 
   const whatsappUrl = `https://wa.me/94718401434?text=${encodeURIComponent(
-    'Hello M.D. Lakshman Gunathilaka, I would like to inquire about counseling / training sessions.'
+    'Hello Lakshman Gunathilaka, I would like to inquire about counseling / training sessions.'
   )}`;
 
   return (

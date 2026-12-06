@@ -469,7 +469,7 @@ export default function GalleryPage() {
                   <div className="h-44 sm:h-52 rounded-2xl overflow-hidden relative border border-white/10">
                     <img 
                       src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.26.jpeg" 
-                      alt="M.D. Lakshman Gunathilaka conducting executive training" 
+                      alt="Lakshman Gunathilaka conducting executive training" 
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent" />
@@ -749,7 +749,7 @@ export default function GalleryPage() {
               <div className="pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
                 <span className="text-xs text-slate-400 flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                  <span>Led by M.D. Lakshman Gunathilaka</span>
+                  <span>Led by Lakshman Gunathilaka</span>
                 </span>
 
                 <Link
@@ -779,7 +779,7 @@ export default function GalleryPage() {
                 &ldquo;True psychological counseling and leadership training do not happen in passive lecture halls — they ignite when people are guided to confront maladaptive habits, rebuild internal resilience, and honor shared discipline.&rdquo;
               </blockquote>
               <p className="text-xs text-amber-300 font-bold uppercase tracking-wider">
-                — M.D. Lakshman Gunathilaka (M.Ed)
+                — Lakshman Gunathilaka (M.Ed)
               </p>
             </div>
 

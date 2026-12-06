@@ -28,8 +28,8 @@ export interface EducationItem {
 
 export const PROFILE_DATA = {
   personal: {
-    fullName: "M.D. Lakshman Gunathilake",
-    nameWithTitle: "M.D. Lakshman Gunathilaka",
+    fullName: "Lakshman Gunathilake",
+    nameWithTitle: "Lakshman Gunathilaka",
     rank: "Senior Psychological Counselor & National Trainer",
     militaryCorps: "National Cadet Corps (NCC) / Sri Lanka Army Volunteer Force",
     credentials: "M.Ed, PGDC, PGDE, B.A., Dip in Psy, HCGC",

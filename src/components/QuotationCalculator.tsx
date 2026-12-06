@@ -93,7 +93,7 @@ export default function QuotationCalculator() {
   };
 
   const generateWhatsAppMessage = () => {
-    const text = `*OFFICIAL QUOTATION INQUIRY*\n*Ref:* ${quoteReference}\n*Client/Org:* ${clientName}\n*Contact Person:* ${contactPerson} (${contactPhone})\n*Program:* ${selectedProgram.label}\n*Participants:* ${participantsCount}\n*Location:* ${selectedLocation.label}\n*Add-ons:* ${includeCertificates ? 'Certificates, ' : ''}${includeWorkbooks ? 'Workbooks, ' : ''}${includeAssessment ? 'Assessment Report, ' : ''}${includeFollowUp ? 'Follow-up Session' : 'Standard'}\n*Estimated Investment:* LKR ${totalEstimate.toLocaleString()} /=\n\nHello M.D. Lakshman Gunathilaka, please review this estimate for our organization.`;
+    const text = `*OFFICIAL QUOTATION INQUIRY*\n*Ref:* ${quoteReference}\n*Client/Org:* ${clientName}\n*Contact Person:* ${contactPerson} (${contactPhone})\n*Program:* ${selectedProgram.label}\n*Participants:* ${participantsCount}\n*Location:* ${selectedLocation.label}\n*Add-ons:* ${includeCertificates ? 'Certificates, ' : ''}${includeWorkbooks ? 'Workbooks, ' : ''}${includeAssessment ? 'Assessment Report, ' : ''}${includeFollowUp ? 'Follow-up Session' : 'Standard'}\n*Estimated Investment:* LKR ${totalEstimate.toLocaleString()} /=\n\nHello Lakshman Gunathilaka, please review this estimate for our organization.`;
     return `https://wa.me/94718401434?text=${encodeURIComponent(text)}`;
   };
 
@@ -115,7 +115,7 @@ export default function QuotationCalculator() {
             </div>
             <div className="text-right hidden sm:block">
               <span className="text-xs text-slate-400 block">Lead Consultant & Trainer</span>
-              <span className="text-sm font-bold text-amber-300">M.D. Lakshman Gunathilaka</span>
+              <span className="text-sm font-bold text-amber-300">Lakshman Gunathilaka</span>
               <span className="text-xs text-slate-300 block">M.Ed (Pdn) • National Trainer MOE</span>
             </div>
           </div>
@@ -360,7 +360,7 @@ export default function QuotationCalculator() {
                   <span className="text-xs font-normal text-slate-300 ml-1">/ nett</span>
                 </div>
                 <p className="text-[13px] text-slate-300 mt-1">
-                  Covers full preparation, lecture delivery, interactive modules & direct guidance by M.D. Lakshman Gunathilaka.
+                  Covers full preparation, lecture delivery, interactive modules & direct guidance by Lakshman Gunathilaka.
                 </p>
               </div>
 
@@ -441,7 +441,7 @@ export default function QuotationCalculator() {
                   <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-slate-200 shadow bg-slate-900 flex-shrink-0">
                     <img 
                       src="/images/lakshman-avatar.png" 
-                      alt="M.D. Lakshman Gunathilaka"
+                      alt="Lakshman Gunathilaka"
                       className="w-full h-full object-cover"
                       onError={(e) => {
                         (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
@@ -450,7 +450,7 @@ export default function QuotationCalculator() {
                   </div>
                   <div>
                     <h1 className="text-xl sm:text-2xl font-serif font-black tracking-tight text-slate-900 leading-tight">
-                      M.D. LAKSHMAN GUNATHILAKA
+                      LAKSHMAN GUNATHILAKA
                     </h1>
                     <p className="text-xs font-semibold text-blue-900 tracking-wide mt-0.5">
                       M.Ed (Peradeniya) • PGDC (Colombo) • PGDE • B.A. • Dip in Psychology
@@ -503,7 +503,7 @@ export default function QuotationCalculator() {
                       <td className="py-3 pr-3">
                         <p className="font-bold text-slate-900">{selectedProgram.label}</p>
                         <p className="text-[13px] text-slate-500 leading-snug mt-0.5">
-                          Comprehensive training conducted by M.D. Lakshman Gunathilaka including interactive soft skills exercises and leadership simulation.
+                          Comprehensive training conducted by Lakshman Gunathilaka including interactive soft skills exercises and leadership simulation.
                         </p>
                       </td>
                       <td className="py-3 text-center text-slate-700">{participantsCount} Pax ({selectedProgram.defaultDuration})</td>
@@ -599,7 +599,7 @@ export default function QuotationCalculator() {
             {/* Signature & Endorsement */}
             <div className="pt-8 flex justify-between items-end text-xs border-t border-slate-200 mt-6">
               <div>
-                <p className="font-serif font-bold text-slate-900 text-sm">M.D. Lakshman Gunathilaka</p>
+                <p className="font-serif font-bold text-slate-900 text-sm">Lakshman Gunathilaka</p>
                 <p className="text-[13px] text-slate-600">Senior Psychological Counselor & National Trainer</p>
                 <p className="text-[12px] text-slate-400 font-mono">Verified Digital Proposal • Reference: {quoteReference}</p>
               </div>

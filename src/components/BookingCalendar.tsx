@@ -135,7 +135,7 @@ export default function BookingCalendar() {
 
   const getWhatsAppBookingUrl = () => {
     const formattedDate = `${selectedDate} ${monthNames[currentMonth]} ${currentYear}`;
-    const message = `Hello M.D. Lakshman Gunathilaka,\n\nI would like to confirm my consultation/training appointment.\n\n*Reference:* ${confirmedBookingId || 'Inquiry'}\n*Name:* ${clientName}\n*Organization/School:* ${clientOrg || 'N/A'}\n*Phone:* ${clientPhone}\n*Date:* ${formattedDate}\n*Time Slot:* ${selectedSlot}\n*Session Type:* ${sessionTypeLabels[sessionType]?.title || sessionType}\n*Mode:* ${sessionModeLabels[sessionMode]?.locationShort || sessionMode}\n*Notes:* ${topicDescription || 'Initial Assessment'}\n\nPlease confirm availability. Thank you!`;
+    const message = `Hello Lakshman Gunathilaka,\n\nI would like to confirm my consultation/training appointment.\n\n*Reference:* ${confirmedBookingId || 'Inquiry'}\n*Name:* ${clientName}\n*Organization/School:* ${clientOrg || 'N/A'}\n*Phone:* ${clientPhone}\n*Date:* ${formattedDate}\n*Time Slot:* ${selectedSlot}\n*Session Type:* ${sessionTypeLabels[sessionType]?.title || sessionType}\n*Mode:* ${sessionModeLabels[sessionMode]?.locationShort || sessionMode}\n*Notes:* ${topicDescription || 'Initial Assessment'}\n\nPlease confirm availability. Thank you!`;
     return `https://wa.me/94718401434?text=${encodeURIComponent(message)}`;
   };
 
@@ -160,7 +160,7 @@ export default function BookingCalendar() {
               Book a Consultation or Workshop
             </h2>
             <p className="text-slate-300 text-xs sm:text-sm mt-1 max-w-2xl leading-relaxed">
-              Select your preferred date, session slot, and mode. Appointments are managed directly under the personal supervision of M.D. Lakshman Gunathilaka.
+              Select your preferred date, session slot, and mode. Appointments are managed directly under the personal supervision of Lakshman Gunathilaka.
             </p>
           </div>
           <div className="bg-white/10 backdrop-blur-md p-3.5 rounded-xl border border-white/20 text-xs flex flex-col gap-1 text-slate-200 shadow-sm">
@@ -209,7 +209,7 @@ export default function BookingCalendar() {
             </div>
             <div className="flex justify-between items-center">
               <span className="text-slate-500">Lead Consultant:</span>
-              <span className="font-bold text-blue-950">M.D. Lakshman Gunathilaka</span>
+              <span className="font-bold text-blue-950">Lakshman Gunathilaka</span>
             </div>
           </div>
 
@@ -412,7 +412,7 @@ export default function BookingCalendar() {
                   {/* Lead Consultant */}
                   <div className="pt-2 border-t border-white/10 flex items-center justify-between text-[13px]">
                     <span className="text-slate-400">Lead Consultant:</span>
-                    <span className="font-bold text-amber-300">M.D. Lakshman Gunathilaka</span>
+                    <span className="font-bold text-amber-300">Lakshman Gunathilaka</span>
                   </div>
                 </div>
               </div>

@@ -242,7 +242,7 @@ export default function AboutPage() {
   };
 
   const handleCopyBio = () => {
-    const textToCopy = `M.D. Lakshman Gunathilaka\nIn-Service Advisor in Psychosocial Counseling (MOE)\nSenior Psychological Counselor & National Trainer\nQualifications: M.Ed (Peradeniya), PGDC (Colombo), Dip in Psychology, GTZ Trauma Certified\nHotline: 071-8401434 | Email: mdl.gunathilaka@gmail.com\nKandy Education Zone, Sri Lanka`;
+    const textToCopy = `Lakshman Gunathilaka\nIn-Service Advisor in Psychosocial Counseling (MOE)\nSenior Psychological Counselor & National Trainer\nQualifications: M.Ed (Peradeniya), PGDC (Colombo), Dip in Psychology, GTZ Trauma Certified\nHotline: 071-8401434 | Email: mdl.gunathilaka@gmail.com\nKandy Education Zone, Sri Lanka`;
     navigator.clipboard.writeText(textToCopy);
     setCopiedBio(true);
     setTimeout(() => setCopiedBio(false), 2500);
@@ -270,7 +270,7 @@ export default function AboutPage() {
 
               <ScrollReveal direction="up" delay={0.14}>
                 <p className="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-2xl">
-                  Explore the 28-year trajectory of M.D. Lakshman Gunathilaka — from postgraduate behavioral research at the University of Peradeniya to spearheading national counseling frameworks for Sri Lanka&apos;s educational, armed forces, and corporate sectors.
+                  Explore the 28-year trajectory of Lakshman Gunathilaka — from postgraduate behavioral research at the University of Peradeniya to spearheading national counseling frameworks for Sri Lanka&apos;s educational, armed forces, and corporate sectors.
                 </p>
               </ScrollReveal>
 
@@ -327,7 +327,7 @@ export default function AboutPage() {
                   <div className="relative rounded-2xl overflow-hidden border border-amber-400/40 shadow-xl bg-slate-900 w-48 sm:w-56 h-56 sm:h-60 flex flex-col justify-end">
                     <img 
                       src="/images/Lakshman-original.jpg" 
-                      alt="M.D. Lakshman Gunathilaka"
+                      alt="Lakshman Gunathilaka"
                       className="absolute inset-0 w-full h-full object-cover object-top"
                       onError={(e) => {
                         (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
@@ -346,7 +346,7 @@ export default function AboutPage() {
                     {/* Bottom floating legend */}
                     <div className="relative z-10 m-2 bg-slate-950/85 backdrop-blur-xs rounded-xl p-2 border border-amber-400/30 text-white space-y-0.5 shadow-md">
                       <p className="font-serif font-black text-xs text-white leading-tight">
-                        M.D. Lakshman Gunathilaka
+                        Lakshman Gunathilaka
                       </p>
                       <p className="text-[12px] text-amber-300 font-medium leading-tight">
                         28+ Years Psychosocial & Defense Leadership
@@ -380,7 +380,7 @@ export default function AboutPage() {
 
             <ScrollReveal direction="up" delay={0.1}>
               <p>
-                Combining senior leadership experience with the National Cadet Corps (NCC) alongside a prestigious <strong className="text-slate-900">Master of Education (M.Ed)</strong> from the University of Peradeniya, M.D. Lakshman Gunathilaka occupies a unique position in Sri Lankan counseling and leadership coaching.
+                Combining senior leadership experience with the National Cadet Corps (NCC) alongside a prestigious <strong className="text-slate-900">Master of Education (M.Ed)</strong> from the University of Peradeniya, Lakshman Gunathilaka occupies a unique position in Sri Lankan counseling and leadership coaching.
               </p>
             </ScrollReveal>
 
@@ -429,7 +429,7 @@ export default function AboutPage() {
                         <div className="w-16 h-16 sm:w-18 sm:h-18 rounded-2xl overflow-hidden border-2 border-amber-400/60 shadow-lg bg-slate-950">
                           <img 
                             src="/images/lakshman-avatar.png" 
-                            alt="M.D. Lakshman Gunathilaka"
+                            alt="Lakshman Gunathilaka"
                             className="w-full h-full object-cover"
                             onError={(e) => {
                               (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
@@ -445,7 +445,7 @@ export default function AboutPage() {
                           </span>
                         </div>
                         <h3 className="font-serif font-bold text-white text-base sm:text-lg leading-tight mt-1 truncate">
-                          M.D. Lakshman Gunathilaka
+                          Lakshman Gunathilaka
                         </h3>
                         <p className="text-[13px] text-slate-300 truncate mt-0.5">
                           In-Service Advisor in Psychosocial Counseling

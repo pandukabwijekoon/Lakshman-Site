@@ -5,8 +5,8 @@ import Footer from "@/components/Footer";
 import { ScrollProgressBar } from "@/components/ScrollAnimations";
 
 export const metadata: Metadata = {
-  title: "Success Seekers International | M.D. Lakshman Gunathilaka — Training Solution & Consultation",
-  description: "Official portal of Success Seekers International — Your Training Solution & Consultation, led by M.D. Lakshman Gunathilaka (M.Ed, PGDC, PGDE, B.A.), Senior Psychological Counselor & National Soft Skills Trainer. Book appointments and generate automated quotations.",
+  title: "Success Seekers International | Lakshman Gunathilaka — Training Solution & Consultation",
+  description: "Official portal of Success Seekers International — Your Training Solution & Consultation, led by Lakshman Gunathilaka (M.Ed, PGDC, PGDE, B.A.), Senior Psychological Counselor & National Soft Skills Trainer. Book appointments and generate automated quotations.",
   keywords: [
     "Lakshman Gunathilaka",
     "Psychological Counselor Sri Lanka",

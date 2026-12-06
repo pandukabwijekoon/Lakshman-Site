@@ -36,7 +36,7 @@ export default function Footer() {
   };
 
   const whatsappUrl = `https://wa.me/94718401434?text=${encodeURIComponent(
-    'Hello M.D. Lakshman Gunathilaka, I would like to inquire regarding a consultation / training session.'
+    'Hello Lakshman Gunathilaka, I would like to inquire regarding a consultation / training session.'
   )}`;
 
   return (
@@ -122,7 +122,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-xs text-slate-400 leading-relaxed">
-              Led by <strong className="text-slate-200">M.D. Lakshman Gunathilaka</strong> (M.Ed, PGDC) — delivering over 28 years of executive corporate training, psychological counseling, and youth leadership excellence across Sri Lanka.
+              Led by <strong className="text-slate-200">Lakshman Gunathilaka</strong> (M.Ed, PGDC) — delivering over 28 years of executive corporate training, psychological counseling, and youth leadership excellence across Sri Lanka.
             </p>
 
             {/* Quick Contact Badge */}
@@ -293,7 +293,7 @@ export default function Footer() {
           
           <div className="flex items-center gap-2 text-center sm:text-left">
             <span className="text-[13px]">
-              © {currentYear} Success Seekers International • M.D. Lakshman Gunathilaka. All rights reserved.
+              © {currentYear} Success Seekers International • Lakshman Gunathilaka. All rights reserved.
             </span>
           </div>
 

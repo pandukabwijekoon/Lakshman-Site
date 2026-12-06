@@ -95,7 +95,7 @@ const TESTIMONIAL_SECTORS = [
     badgeColor: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30',
     icon: HeartPulse,
     quote:
-      "Our teenage son was struggling with severe academic burnout, exam anxiety, and behavioral withdrawal. M.D. Lakshman Gunathilaka's compassionate, evidence-based counseling restored his self-belief and emotional balance. His 28 years of clinical depth and GTZ trauma certification make all the difference.",
+      "Our teenage son was struggling with severe academic burnout, exam anxiety, and behavioral withdrawal. Lakshman Gunathilaka's compassionate, evidence-based counseling restored his self-belief and emotional balance. His 28 years of clinical depth and GTZ trauma certification make all the difference.",
     sinhalaQuote:
       "යොවුන් වියේ දැඩි විභාග ආතතිය සහ චර්යාත්මක පසුබැසීමෙන් පීඩා විඳි අපේ පුතුට ලැබුණු 100% රහස්‍ය, සුහදශීලී මනෝවිද්‍යාත්මක උපදේශනය ඔහුගේ ආත්ම විශ්වාසය සම්පූර්ණයෙන්ම යළි ගොඩනැඟුවා. පවුලක් ලෙස අපට මහත් ශක්තියක් වූ සේවාවක්.",
     author: 'Grateful Parent of Adolescent Client',
@@ -115,7 +115,7 @@ const TESTIMONIAL_SECTORS = [
     badgeColor: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
     icon: Briefcase,
     quote:
-      "M.D. Lakshman Gunathilaka's leadership and emotional intelligence program transformed how our executive leaders and production supervisors resolve conflict under high pressure. The seamless fusion of disciplined command psychology with modern corporate empathy created an immediate, measurable lift in shop-floor morale and retention.",
+      "Lakshman Gunathilaka's leadership and emotional intelligence program transformed how our executive leaders and production supervisors resolve conflict under high pressure. The seamless fusion of disciplined command psychology with modern corporate empathy created an immediate, measurable lift in shop-floor morale and retention.",
     sinhalaQuote:
       "කළමනාකාරීත්වය හා කාර්මික අංශ කණ්ඩායම් නායකයින් ඉලක්ක කරගත් නායකත්ව හා මෘදු කුසලතා වැඩසටහන තුළින් කාර්ය මණ්ඩලයේ මානසික පීඩනය කළමනාකරණය හා අන්තර් සබඳතා සුවිශේෂී ලෙස වර්ධනය වූ අතර එය ආයතනයේ කාර්යක්ෂමතාව ඉහළ නැංවීමට ඍජුවම ඉවහල් විය.",
     author: 'Senior General Manager – People & Culture',
@@ -135,7 +135,7 @@ const TESTIMONIAL_SECTORS = [
     badgeColor: 'bg-blue-500/15 text-blue-400 border-blue-500/30',
     icon: GraduationCap,
     quote:
-      "M.D. Lakshman Gunathilaka's residential prefects leadership retreats are the definitive benchmark for school character development in Sri Lanka. Our student prefects returned with unshakeable discipline, emotional maturity, peer mediation acumen, and high ethical standards that set the tone for the entire college.",
+      "Lakshman Gunathilaka's residential prefects leadership retreats are the definitive benchmark for school character development in Sri Lanka. Our student prefects returned with unshakeable discipline, emotional maturity, peer mediation acumen, and high ethical standards that set the tone for the entire college.",
     sinhalaQuote:
       "ශිෂ්‍ය නායක මණ්ඩලයේ විනය, නායකත්ව ගුණාංග, චරිත ශක්තිය හා ක්ෂණික තීරණ ගැනීමේ හැකියාව ඉහළ නැංවීමට මනෝවිද්‍යාත්මක පදනමකින් මෙහෙයවූ සුවිශේෂී වැඩසටහනක්. දරුවන් තුළ ඇති වූ ධනාත්මක පරිවර්තනය විදුහලට මහත් ආඩම්බරයක්.",
     author: 'Senior Master of Prefects & Vice Principal',
@@ -155,7 +155,7 @@ const TESTIMONIAL_SECTORS = [
     badgeColor: 'bg-indigo-500/15 text-indigo-400 border-indigo-500/30',
     icon: Building2,
     quote:
-      "Having co-authored the National Soft Skills Manual for the Ministry of Education and trained officers at the National Audit Department and Armed Forces, M.D. Lakshman Gunathilaka's sessions set the golden standard for public sector ethics, institutional emotional health, and decisive administration.",
+      "Having co-authored the National Soft Skills Manual for the Ministry of Education and trained officers at the National Audit Department and Armed Forces, Lakshman Gunathilaka's sessions set the golden standard for public sector ethics, institutional emotional health, and decisive administration.",
     sinhalaQuote:
       "අධ්‍යාපන අමාත්‍යාංශයේ ජාතික මෘදු කුසලතා අත්පොත සම්පාදනය කරමින් සහ රාජ්‍ය විගණන නිලධාරීන් හා ත්‍රිවිධ හමුදා නිලධාරීන් වෙනුවෙන් මෙහෙයවන ලද වෘත්තීය ආචාරධර්ම හා කාර්ය සාධන වැඩසටහන් රාජ්‍ය අංශයේ නිපුණතා සංවර්ධනයට අමිල මෙහෙවරකි.",
     author: 'Director of Human Resources & Institutional Development',
@@ -210,7 +210,7 @@ export default function HomePage() {
               <ScrollReveal direction="up" delay={0.2}>
                 <div className="space-y-2">
                   <h1 className="text-4xl sm:text-5xl xl:text-6xl font-serif font-black tracking-tight leading-[1.12]">
-                    M.D. LAKSHMAN <br className="hidden sm:inline" />
+                    LAKSHMAN <br className="hidden sm:inline" />
                     <span className="bg-gradient-to-r from-amber-300 via-amber-200 to-amber-400 bg-clip-text text-transparent">
                       GUNATHILAKA
                     </span>
@@ -388,7 +388,7 @@ export default function HomePage() {
                 <div className="relative w-full h-[460px] sm:h-[540px] lg:h-[600px] flex items-end justify-center z-20 pointer-events-none">
                   <img 
                     src="/images/Lakshman-nobg.png" 
-                    alt="M.D. Lakshman Gunathilaka"
+                    alt="Lakshman Gunathilaka"
                     className="w-full h-full object-contain object-bottom drop-shadow-[0_25px_40px_rgba(0,0,0,0.95)] pointer-events-auto"
                     onError={(e) => {
                       (e.target as HTMLImageElement).src = '/images/Laxman.png';
@@ -408,7 +408,7 @@ export default function HomePage() {
                         </span>
                       </div>
                       <h3 className="font-serif font-bold text-white text-sm sm:text-base truncate">
-                        M.D. Lakshman Gunathilaka
+                        Lakshman Gunathilaka
                       </h3>
                       <p className="text-[13px] sm:text-xs text-slate-300 truncate">
                         In-Service Advisor in Psychosocial Counseling (MOE) • 28+ Years
@@ -562,7 +562,7 @@ export default function HomePage() {
                     Lead Consultant &amp; National Trainer
                   </p>
                   <p className="text-sm sm:text-base font-serif font-bold text-slate-100">
-                    M.D. Lakshman Gunathilaka <span className="text-xs font-sans font-medium text-slate-400">(M.Ed, PGDC, PGDE)</span>
+                    Lakshman Gunathilaka <span className="text-xs font-sans font-medium text-slate-400">(M.Ed, PGDC, PGDE)</span>
                   </p>
                 </div>
               </div>
@@ -804,7 +804,7 @@ export default function HomePage() {
 
                   <div className="flex items-center gap-2">
                     <a
-                      href={`https://wa.me/94718401434?text=${encodeURIComponent(`Hello M.D. Lakshman Gunathilaka, I would like to inquire regarding ${activeService.title}.`)}`}
+                      href={`https://wa.me/94718401434?text=${encodeURIComponent(`Hello Lakshman Gunathilaka, I would like to inquire regarding ${activeService.title}.`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="p-2.5 rounded-xl border border-emerald-300 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition flex items-center justify-center shadow-xs"
@@ -976,7 +976,7 @@ export default function HomePage() {
                   Groundbreaking Studies in Teenage Addiction & Military Mental Health
                 </h2>
                 <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-                  M.D. Lakshman Gunathilaka’s academic dissertations at the University of Peradeniya and University of Colombo form the foundation of his empirical counseling interventions today:
+                  Lakshman Gunathilaka’s academic dissertations at the University of Peradeniya and University of Colombo form the foundation of his empirical counseling interventions today:
                 </p>
 
                 <div className="space-y-3 pt-2">
@@ -1493,7 +1493,7 @@ export default function HomePage() {
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200/90 aspect-[4/3] sm:aspect-[1/1] lg:aspect-[4/3] bg-slate-950 group">
                   <img 
                     src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.31 (1).jpeg" 
-                    alt="M.D. Lakshman Gunathilaka - Consultation & Advisory Session"
+                    alt="Lakshman Gunathilaka - Consultation & Advisory Session"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                     onError={(e) => {
                       (e.target as HTMLImageElement).src = '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.26.jpeg';
@@ -1513,7 +1513,7 @@ export default function HomePage() {
                       Lead Consultant & National Trainer
                     </span>
                     <h4 className="font-serif font-bold text-base sm:text-lg leading-tight text-white">
-                      M.D. Lakshman Gunathilaka
+                      Lakshman Gunathilaka
                     </h4>
                     <p className="text-xs text-slate-300 leading-relaxed">
                       M.Ed (Pdn) • In-Service Advisor in Psychosocial Counseling • Available for Kandy Consultations & Island-wide Workshops.
