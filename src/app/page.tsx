@@ -406,9 +406,6 @@ export default function HomePage() {
                         <span className="text-amber-400 text-[12px] font-bold uppercase tracking-wider">
                           Lead Consultant & National Trainer
                         </span>
-                        <span className="bg-amber-500 text-slate-950 font-black text-[11px] px-1 py-0.2 rounded flex-shrink-0">
-                          O/3901
-                        </span>
                       </div>
                       <h3 className="font-serif font-bold text-white text-sm sm:text-base truncate">
                         M.D. Lakshman Gunathilaka

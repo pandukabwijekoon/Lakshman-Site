@@ -440,9 +440,6 @@ export default function AboutPage() {
 
                       <div className="min-w-0">
                         <div className="flex items-center gap-1.5 flex-wrap">
-                          <span className="bg-amber-400 text-slate-950 font-mono font-black text-[12px] px-2 py-0.5 rounded shadow-xs">
-                            O/3901
-                          </span>
                           <span className="bg-white/10 text-amber-200 text-[12px] font-bold px-2 py-0.5 rounded border border-white/10">
                             National Trainer (MOE)
                           </span>
