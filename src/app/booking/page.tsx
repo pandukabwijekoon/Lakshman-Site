@@ -46,15 +46,15 @@ export default function BookingPage() {
 
               <ScrollReveal direction="up" delay={0.22}>
                 <div className="flex flex-wrap items-center gap-2 pt-0.5 text-xs text-slate-300">
-                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[11px]">
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[13px]">
                     <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
                     <span>100% Confidential Clinical Setting</span>
                   </span>
-                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[11px]">
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[13px]">
                     <Clock className="w-3.5 h-3.5 text-amber-400" />
                     <span>Real-Time Calendar Slots</span>
                   </span>
-                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[11px]">
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[13px]">
                     <MapPin className="w-3.5 h-3.5 text-blue-400" />
                     <span>Dharmapala Mw, Kandy</span>
                   </span>
@@ -67,9 +67,9 @@ export default function BookingPage() {
               <ScrollScale delay={0.15}>
                 <div className="relative rounded-2xl overflow-hidden border border-amber-400/30 shadow-xl bg-slate-900 w-full max-w-xs h-44 sm:h-48 group">
                   <img 
-                    src="/images/action-counseling.jpg" 
+                    src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.27.jpeg" 
                     alt="Private Consultation Sanctuary"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                     onError={(e) => {
                       (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
                     }}
@@ -79,7 +79,7 @@ export default function BookingPage() {
                     <p className="font-serif font-bold text-xs text-amber-300 leading-tight">
                       Private Counseling Suite
                     </p>
-                    <p className="text-[10px] text-slate-300 leading-tight">
+                    <p className="text-[12px] text-slate-300 leading-tight">
                       No: 64, Dharmapala Mw, Kandy &bull; Strict Discretion
                     </p>
                   </div>
@@ -130,7 +130,7 @@ export default function BookingPage() {
               <p className="text-xs text-slate-600 leading-relaxed">
                 Every therapeutic discussion, adolescent intervention, and family mediation adheres strictly to the national code of ethics of the Sri Lanka Institute of Professional Counselors (SLIPC).
               </p>
-              <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-1 rounded inline-block">
+              <span className="text-[13px] font-bold text-emerald-700 bg-emerald-50 px-2 py-1 rounded inline-block">
                 100% Protected Client Privacy
               </span>
             </div>

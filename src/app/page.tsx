@@ -51,7 +51,7 @@ const SERVICE_THEMES: Record<string, {
     borderAccent: 'border-l-rose-500',
     bgGlow: 'from-rose-500/10 via-amber-500/5 to-transparent',
     statBadge: 'GTZ Trauma Certified',
-    imagePreview: '/images/action-counseling.jpg',
+    imagePreview: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.16.jpeg',
   },
   'corporate-training': {
     icon: Briefcase,
@@ -61,7 +61,7 @@ const SERVICE_THEMES: Record<string, {
     borderAccent: 'border-l-blue-600',
     bgGlow: 'from-blue-600/10 via-amber-500/5 to-transparent',
     statBadge: '350+ Sessions (MAS, Hayleys)',
-    imagePreview: '/images/action-corporate.jpg',
+    imagePreview: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.31 (2).jpeg',
   },
   'youth-leadership': {
     icon: GraduationCap,
@@ -71,7 +71,7 @@ const SERVICE_THEMES: Record<string, {
     borderAccent: 'border-l-amber-500',
     bgGlow: 'from-amber-500/10 via-blue-500/5 to-transparent',
     statBadge: '120+ National Schools (Royal, Ananda)',
-    imagePreview: '/images/action-students.jpg',
+    imagePreview: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.14.jpeg',
   },
   'public-administration': {
     icon: ShieldCheck,
@@ -81,7 +81,7 @@ const SERVICE_THEMES: Record<string, {
     borderAccent: 'border-l-indigo-600',
     bgGlow: 'from-indigo-600/10 via-amber-500/5 to-transparent',
     statBadge: 'National Trainer (MOE)',
-    imagePreview: '/images/hero-bg.jpg',
+    imagePreview: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.28.jpeg',
   },
 };
 
@@ -90,12 +90,12 @@ const TESTIMONIAL_SECTORS = [
     id: 'clinical-therapy',
     sectorTitle: 'Clinical Therapy',
     sinhalaTitle: 'මනෝවිද්‍යා සායනික උපදේශනය',
-    image: '/images/action-counseling.jpg',
+    image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.20.jpeg',
     tag: '1-on-1 Confidential Practice',
     badgeColor: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30',
     icon: HeartPulse,
     quote:
-      "Our teenage son was struggling with severe academic burnout, exam anxiety, and behavioral withdrawal. Lt. Col. Lakshman's compassionate, evidence-based counseling restored his self-belief and emotional balance. His 28 years of clinical depth and GTZ trauma certification make all the difference.",
+      "Our teenage son was struggling with severe academic burnout, exam anxiety, and behavioral withdrawal. M.D. Lakshman Gunathilaka's compassionate, evidence-based counseling restored his self-belief and emotional balance. His 28 years of clinical depth and GTZ trauma certification make all the difference.",
     sinhalaQuote:
       "යොවුන් වියේ දැඩි විභාග ආතතිය සහ චර්යාත්මක පසුබැසීමෙන් පීඩා විඳි අපේ පුතුට ලැබුණු 100% රහස්‍ය, සුහදශීලී මනෝවිද්‍යාත්මක උපදේශනය ඔහුගේ ආත්ම විශ්වාසය සම්පූර්ණයෙන්ම යළි ගොඩනැඟුවා. පවුලක් ලෙස අපට මහත් ශක්තියක් වූ සේවාවක්.",
     author: 'Grateful Parent of Adolescent Client',
@@ -110,12 +110,12 @@ const TESTIMONIAL_SECTORS = [
     id: 'corporate-sector',
     sectorTitle: 'Corporate Sector',
     sinhalaTitle: 'ආයතනික නායකත්ව හා මෘදු කුසලතා',
-    image: '/images/action-corporate.jpg',
+    image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.13.jpeg',
     tag: 'Executive & Management Tracks',
     badgeColor: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
     icon: Briefcase,
     quote:
-      "Lt. Col. Lakshman's leadership and emotional intelligence program transformed how our executive leaders and production supervisors resolve conflict under high pressure. The seamless fusion of disciplined military command psychology with modern corporate empathy created an immediate, measurable lift in shop-floor morale and retention.",
+      "M.D. Lakshman Gunathilaka's leadership and emotional intelligence program transformed how our executive leaders and production supervisors resolve conflict under high pressure. The seamless fusion of disciplined command psychology with modern corporate empathy created an immediate, measurable lift in shop-floor morale and retention.",
     sinhalaQuote:
       "කළමනාකාරීත්වය හා කාර්මික අංශ කණ්ඩායම් නායකයින් ඉලක්ක කරගත් නායකත්ව හා මෘදු කුසලතා වැඩසටහන තුළින් කාර්ය මණ්ඩලයේ මානසික පීඩනය කළමනාකරණය හා අන්තර් සබඳතා සුවිශේෂී ලෙස වර්ධනය වූ අතර එය ආයතනයේ කාර්යක්ෂමතාව ඉහළ නැංවීමට ඍජුවම ඉවහල් විය.",
     author: 'Senior General Manager – People & Culture',
@@ -130,12 +130,12 @@ const TESTIMONIAL_SECTORS = [
     id: 'school-leaders',
     sectorTitle: 'School Leaders',
     sinhalaTitle: 'පාසල් ශිෂ්‍ය නායක හා යොවුන් සංවර්ධන',
-    image: '/images/action-students.jpg',
+    image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.18.jpeg',
     tag: 'Prefects Guild & Student Development',
     badgeColor: 'bg-blue-500/15 text-blue-400 border-blue-500/30',
     icon: GraduationCap,
     quote:
-      "Lt. Col. Gunathilaka's residential prefects leadership retreats are the definitive benchmark for school character development in Sri Lanka. Our student prefects returned with unshakeable discipline, emotional maturity, peer mediation acumen, and high ethical standards that set the tone for the entire college.",
+      "M.D. Lakshman Gunathilaka's residential prefects leadership retreats are the definitive benchmark for school character development in Sri Lanka. Our student prefects returned with unshakeable discipline, emotional maturity, peer mediation acumen, and high ethical standards that set the tone for the entire college.",
     sinhalaQuote:
       "ශිෂ්‍ය නායක මණ්ඩලයේ විනය, නායකත්ව ගුණාංග, චරිත ශක්තිය හා ක්ෂණික තීරණ ගැනීමේ හැකියාව ඉහළ නැංවීමට මනෝවිද්‍යාත්මක පදනමකින් මෙහෙයවූ සුවිශේෂී වැඩසටහනක්. දරුවන් තුළ ඇති වූ ධනාත්මක පරිවර්තනය විදුහලට මහත් ආඩම්බරයක්.",
     author: 'Senior Master of Prefects & Vice Principal',
@@ -150,12 +150,12 @@ const TESTIMONIAL_SECTORS = [
     id: 'national-trainer',
     sectorTitle: 'National Trainer',
     sinhalaTitle: 'රාජ්‍ය පරිපාලන හා ගුරු අධ්‍යාපන',
-    image: '/images/action-consultation-main.jpg',
+    image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.24.jpeg',
     tag: 'Public Sector & State Defense',
     badgeColor: 'bg-indigo-500/15 text-indigo-400 border-indigo-500/30',
     icon: Building2,
     quote:
-      "Having co-authored the National Soft Skills Manual for the Ministry of Education and trained officers at the National Audit Department and Armed Forces, Lt. Col. Lakshman's sessions set the golden standard for public sector ethics, institutional emotional health, and decisive administration.",
+      "Having co-authored the National Soft Skills Manual for the Ministry of Education and trained officers at the National Audit Department and Armed Forces, M.D. Lakshman Gunathilaka's sessions set the golden standard for public sector ethics, institutional emotional health, and decisive administration.",
     sinhalaQuote:
       "අධ්‍යාපන අමාත්‍යාංශයේ ජාතික මෘදු කුසලතා අත්පොත සම්පාදනය කරමින් සහ රාජ්‍ය විගණන නිලධාරීන් හා ත්‍රිවිධ හමුදා නිලධාරීන් වෙනුවෙන් මෙහෙයවන ලද වෘත්තීය ආචාරධර්ම හා කාර්ය සාධන වැඩසටහන් රාජ්‍ය අංශයේ නිපුණතා සංවර්ධනයට අමිල මෙහෙවරකි.",
     author: 'Director of Human Resources & Institutional Development',
@@ -184,7 +184,7 @@ export default function HomePage() {
         {/* Background Image with Dark Professional Atmosphere */}
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-35 mix-blend-luminosity pointer-events-none"
-          style={{ backgroundImage: `url('/images/hero-bg.jpg')` }}
+          style={{ backgroundImage: `url('/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.24.jpeg')` }}
         />
         {/* Atmospheric Gradient Vignette Overlay for maximum text contrast */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#07111E] via-[#0B192C]/90 to-[#0B192C]/75 pointer-events-none" />
@@ -305,7 +305,6 @@ export default function HomePage() {
               >
                 {/* 1. Behind-the-person Golden Radial Aura & Ambient Glow */}
                 <div className="absolute top-1/4 w-72 h-72 sm:w-96 sm:h-96 bg-gradient-to-tr from-amber-500/30 via-amber-400/15 to-transparent rounded-full blur-3xl pointer-events-none z-0" />
-                <div className="absolute top-1/3 w-64 h-64 sm:w-80 sm:h-80 border border-amber-400/20 rounded-full pointer-events-none animate-pulse z-0" />
 
                 {/* 2. 3D ANGLED FLOATING ACTION CARD 1: School Leadership Camp (Top Left) */}
                 <motion.div
@@ -316,7 +315,7 @@ export default function HomePage() {
                   <div className="bg-slate-900/95 backdrop-blur-md border border-amber-400/30 rounded-2xl p-2 shadow-2xl shadow-black/80">
                     <div className="relative aspect-[16/10] rounded-xl overflow-hidden">
                       <img 
-                        src="/images/action-students.jpg" 
+                        src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.14.jpeg" 
                         alt="School Leadership Workshop"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
@@ -327,7 +326,7 @@ export default function HomePage() {
                     <div className="pt-2 px-1 pb-0.5 flex items-center justify-between">
                       <div className="flex items-center gap-1.5 truncate">
                         <GraduationCap className="w-3.5 h-3.5 text-amber-400 flex-shrink-0" />
-                        <span className="text-[11px] font-bold text-white truncate">Prefects Leadership Camp</span>
+                        <span className="text-[13px] font-bold text-white truncate">Prefects Leadership Camp</span>
                       </div>
                     </div>
                   </div>
@@ -342,7 +341,7 @@ export default function HomePage() {
                   <div className="bg-slate-900/95 backdrop-blur-md border border-blue-400/35 rounded-2xl p-2 shadow-2xl shadow-black/80">
                     <div className="relative aspect-[16/10] rounded-xl overflow-hidden">
                       <img 
-                        src="/images/action-corporate.jpg" 
+                        src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.26.jpeg" 
                         alt="Corporate Executive Training"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
@@ -353,7 +352,7 @@ export default function HomePage() {
                     <div className="pt-2 px-1 pb-0.5 flex items-center justify-between">
                       <div className="flex items-center gap-1.5 truncate">
                         <Building2 className="w-3.5 h-3.5 text-amber-300 flex-shrink-0" />
-                        <span className="text-[11px] font-bold text-white truncate">Executive Soft Skills (MAS)</span>
+                        <span className="text-[13px] font-bold text-white truncate">Executive Soft Skills (MAS)</span>
                       </div>
                     </div>
                   </div>
@@ -368,7 +367,7 @@ export default function HomePage() {
                   <div className="bg-slate-900/95 backdrop-blur-md border border-emerald-400/35 rounded-2xl p-2 shadow-2xl shadow-black/80">
                     <div className="relative aspect-[16/10] rounded-xl overflow-hidden">
                       <img 
-                        src="/images/action-counseling.jpg" 
+                        src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.16.jpeg" 
                         alt="Psychological Counseling Consultation"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
@@ -379,7 +378,7 @@ export default function HomePage() {
                     <div className="pt-2 px-1 pb-0.5 flex items-center justify-between">
                       <div className="flex items-center gap-1.5 truncate">
                         <HeartHandshake className="w-3.5 h-3.5 text-emerald-400 flex-shrink-0" />
-                        <span className="text-[11px] font-bold text-white truncate">Confidential Therapy</span>
+                        <span className="text-[13px] font-bold text-white truncate">Confidential Therapy</span>
                       </div>
                     </div>
                   </div>
@@ -389,7 +388,7 @@ export default function HomePage() {
                 <div className="relative w-full h-[460px] sm:h-[540px] lg:h-[600px] flex items-end justify-center z-20 pointer-events-none">
                   <img 
                     src="/images/Lakshman-nobg.png" 
-                    alt="Lt. Col. M.D. Lakshman Gunathilaka"
+                    alt="M.D. Lakshman Gunathilaka"
                     className="w-full h-full object-contain object-bottom drop-shadow-[0_25px_40px_rgba(0,0,0,0.95)] pointer-events-auto"
                     onError={(e) => {
                       (e.target as HTMLImageElement).src = '/images/Laxman.png';
@@ -404,17 +403,17 @@ export default function HomePage() {
                   <div className="flex items-center justify-between gap-3 sm:gap-4">
                     <div className="min-w-0 flex-1">
                       <div className="flex items-center gap-1.5">
-                        <span className="text-amber-400 text-[10px] font-bold uppercase tracking-wider">
+                        <span className="text-amber-400 text-[12px] font-bold uppercase tracking-wider">
                           Lead Consultant & National Trainer
                         </span>
-                        <span className="bg-amber-500 text-slate-950 font-black text-[9px] px-1 py-0.2 rounded flex-shrink-0">
+                        <span className="bg-amber-500 text-slate-950 font-black text-[11px] px-1 py-0.2 rounded flex-shrink-0">
                           O/3901
                         </span>
                       </div>
                       <h3 className="font-serif font-bold text-white text-sm sm:text-base truncate">
-                        Lt. Col. M.D. Lakshman Gunathilaka
+                        M.D. Lakshman Gunathilaka
                       </h3>
-                      <p className="text-[11px] sm:text-xs text-slate-300 truncate">
+                      <p className="text-[13px] sm:text-xs text-slate-300 truncate">
                         In-Service Advisor in Psychosocial Counseling (MOE) • 28+ Years
                       </p>
                     </div>
@@ -480,7 +479,7 @@ export default function HomePage() {
                       <div className={`w-11 h-11 rounded-xl flex items-center justify-center border shadow-xs group-hover:scale-110 transition-transform ${item.iconColor}`}>
                         <Icon className="w-5 h-5" />
                       </div>
-                      <span className="text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full group-hover:bg-amber-100 group-hover:text-amber-900 transition-colors">
+                      <span className="text-[12px] font-bold uppercase tracking-wider bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full group-hover:bg-amber-100 group-hover:text-amber-900 transition-colors">
                         {item.badge}
                       </span>
                     </div>
@@ -497,7 +496,7 @@ export default function HomePage() {
                       {item.label}
                     </p>
 
-                    <span className="text-[11px] text-amber-600 font-bold uppercase tracking-wider block mt-1">
+                    <span className="text-[13px] text-amber-600 font-bold uppercase tracking-wider block mt-1">
                       {item.suffix}
                     </span>
                   </div>
@@ -525,6 +524,123 @@ export default function HomePage() {
 
           </div>
         </ScrollScale>
+      </section>
+
+      {/* SUCCESS SEEKERS INTERNATIONAL — EXECUTIVE BRAND SPOTLIGHT */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6">
+        <ScrollReveal direction="up">
+          <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#07111E] via-[#0B192C] to-[#0E2038] text-white border border-white/10 shadow-2xl">
+            {/* Subtle Brand Atmospheric Accents */}
+            <div className="absolute -top-24 -left-24 w-72 h-72 bg-red-600/15 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute -bottom-24 -right-24 w-80 h-80 bg-blue-700/20 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute inset-0 bg-[radial-gradient(#ffffff08_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
+
+            <div className="relative z-10 p-7 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              
+              {/* Left 5 Cols: Official Brand Emblem Lockup */}
+              <div className="lg:col-span-5 flex flex-col items-center lg:items-start text-center lg:text-left space-y-5">
+                <div className="inline-flex items-center gap-4 bg-white/[0.04] border border-white/10 rounded-2xl p-4 sm:p-5 backdrop-blur-sm shadow-lg">
+                  <img
+                    src="/images/ssi-logo.png"
+                    alt="Success Seekers International Logo"
+                    className="h-16 sm:h-20 w-auto object-contain drop-shadow-[0_4px_14px_rgba(239,38,45,0.3)] flex-shrink-0"
+                  />
+                  <div className="text-left">
+                    <h2 className="font-serif font-black tracking-tight text-xl sm:text-2xl leading-tight">
+                      <span className="text-white block">Success Seekers</span>
+                      <span className="text-red-500">International</span>
+                    </h2>
+                  </div>
+                </div>
+
+                {/* Official Royal-Blue Tagline Ribbon matching brand identity */}
+                <div className="w-full max-w-sm bg-gradient-to-r from-[#1e3a8a] via-[#1d4ed8] to-[#1e3a8a] border border-blue-400/30 rounded-xl px-4 py-2.5 text-center shadow-md">
+                  <p className="text-xs sm:text-sm font-semibold tracking-wide text-white">
+                    Your Training Solution &amp; Consultation
+                  </p>
+                </div>
+
+                <div className="pt-1 space-y-1">
+                  <p className="text-[13px] uppercase tracking-widest text-amber-400 font-bold">
+                    Lead Consultant &amp; National Trainer
+                  </p>
+                  <p className="text-sm sm:text-base font-serif font-bold text-slate-100">
+                    M.D. Lakshman Gunathilaka <span className="text-xs font-sans font-medium text-slate-400">(M.Ed, PGDC, PGDE)</span>
+                  </p>
+                </div>
+              </div>
+
+              {/* Right 7 Cols: Executive Brand Narrative & 3 Pillars */}
+              <div className="lg:col-span-7 space-y-6">
+                <div className="space-y-3">
+                  <span className="inline-block text-[13px] font-bold uppercase tracking-widest text-red-400">
+                    Our Institutional Identity
+                  </span>
+                  <h3 className="text-2xl sm:text-3xl font-serif font-bold text-white leading-tight">
+                    Empowering Minds, Elevating Leaders &amp; Transforming Organizations
+                  </h3>
+                  <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    <strong className="text-white">Success Seekers International</strong> is a premier training and psychosocial consultation institute dedicated to building resilient, high-performing individuals and cohesive teams. Guided by over 28 years of national-level clinical psychology, educational advisory, and experiential facilitation, we bridge scientific behavioral insight with practical, results-driven workshops.
+                  </p>
+                  <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                    From executive soft skills bootcamps for Sri Lanka&apos;s top corporate enterprises to transformative student leadership camps and confidential one-on-one counseling, every program is custom-crafted to create lasting mindset breakthroughs.
+                  </p>
+                </div>
+
+                {/* 3 Core Brand Pillars */}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  {[
+                    {
+                      title: 'Corporate Training',
+                      desc: 'Executive leadership, emotional intelligence & high-trust team synergy.',
+                      accent: 'border-red-500/30 bg-red-500/[0.06]',
+                    },
+                    {
+                      title: 'Clinical Counseling',
+                      desc: '100% confidential therapy, stress mastery & evidence-based recovery.',
+                      accent: 'border-blue-400/30 bg-blue-500/[0.06]',
+                    },
+                    {
+                      title: 'Youth & Public Sector',
+                      desc: 'Premier school prefect retreats, educator training & state inductions.',
+                      accent: 'border-amber-400/30 bg-amber-500/[0.06]',
+                    },
+                  ].map((pillar) => (
+                    <div
+                      key={pillar.title}
+                      className={`rounded-2xl p-4 border ${pillar.accent} backdrop-blur-xs space-y-1`}
+                    >
+                      <h4 className="text-xs font-bold text-white tracking-wide">
+                        {pillar.title}
+                      </h4>
+                      <p className="text-[13px] text-slate-300 leading-relaxed">
+                        {pillar.desc}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Action Links */}
+                <div className="flex flex-wrap items-center gap-3 pt-1">
+                  <Link
+                    href="/services"
+                    className="inline-flex items-center gap-2 bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 text-white font-bold text-xs px-5 py-2.5 rounded-xl shadow-lg transition-all active:scale-95"
+                  >
+                    <span>Explore Our Solutions</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                  <Link
+                    href="/about"
+                    className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 border border-white/15 text-slate-100 font-semibold text-xs px-5 py-2.5 rounded-xl transition-all"
+                  >
+                    <span>Meet the Lead Consultant</span>
+                  </Link>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </ScrollReveal>
       </section>
 
       {/* 4 CORE SERVICES PILLARS - INTERACTIVE SPLIT-VIEW SHOWCASE (Idea 2) */}
@@ -568,17 +684,12 @@ export default function HomePage() {
 
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between gap-2 mb-0.5">
-                      <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md ${
+                      <span className={`text-[12px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md ${
                         isActive ? theme.badgeBg : 'bg-slate-100 text-slate-500'
                       }`}>
                         {theme.statBadge}
                       </span>
-                      {isActive && (
-                        <span className="flex h-2 w-2 relative">
-                          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75" />
-                          <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500" />
-                        </span>
-                      )}
+
                     </div>
 
                     <h3 className={`font-serif font-bold text-sm sm:text-base leading-snug transition-colors ${
@@ -588,7 +699,7 @@ export default function HomePage() {
                     </h3>
 
                     {service.sinhalaTitle && (
-                      <p className="text-[11px] text-amber-700 font-medium mt-0.5 truncate font-sans">
+                      <p className="text-[13px] text-amber-700 font-medium mt-0.5 truncate font-sans">
                         {service.sinhalaTitle}
                       </p>
                     )}
@@ -623,7 +734,7 @@ export default function HomePage() {
                       <ActiveIcon className="w-5 h-5" />
                     </div>
                     <div>
-                      <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">
+                      <span className="text-[12px] font-bold uppercase tracking-wider text-slate-400 block">
                         Program Category
                       </span>
                       <span className="text-xs font-bold text-slate-800">
@@ -668,7 +779,7 @@ export default function HomePage() {
 
                   {/* Core Curriculum & Modules (Features) */}
                   <div className="pt-2">
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-3">
+                    <span className="text-[13px] font-bold uppercase tracking-wider text-slate-400 block mb-3">
                       Core Modules & Learning Outcomes:
                     </span>
                     <div className="space-y-2.5">
@@ -696,7 +807,7 @@ export default function HomePage() {
 
                   <div className="flex items-center gap-2">
                     <a
-                      href={`https://wa.me/94718401434?text=${encodeURIComponent(`Hello Lt. Col. Lakshman, I would like to inquire regarding ${activeService.title}.`)}`}
+                      href={`https://wa.me/94718401434?text=${encodeURIComponent(`Hello M.D. Lakshman Gunathilaka, I would like to inquire regarding ${activeService.title}.`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="p-2.5 rounded-xl border border-emerald-300 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition flex items-center justify-center shadow-xs"
@@ -785,14 +896,14 @@ export default function HomePage() {
                     <Icon className="w-5 h-5" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <span className="text-[9px] font-bold uppercase tracking-wider text-amber-400/90 block mb-0.5">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-amber-400/90 block mb-0.5">
                       {client.category}
                     </span>
                     <h4 className="text-xs sm:text-sm font-bold text-white group-hover:text-amber-300 transition-colors truncate">
                       {client.name}
                     </h4>
                     {client.note && (
-                      <p className="text-[11px] text-slate-400 mt-1 line-clamp-1">
+                      <p className="text-[13px] text-slate-400 mt-1 line-clamp-1">
                         {client.note}
                       </p>
                     )}
@@ -823,14 +934,14 @@ export default function HomePage() {
                     <Icon className="w-5 h-5" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <span className="text-[9px] font-bold uppercase tracking-wider text-blue-400/90 block mb-0.5">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-blue-400/90 block mb-0.5">
                       {client.category}
                     </span>
                     <h4 className="text-xs sm:text-sm font-bold text-white group-hover:text-blue-300 transition-colors truncate">
                       {client.name}
                     </h4>
                     {client.note && (
-                      <p className="text-[11px] text-slate-400 mt-1 line-clamp-1">
+                      <p className="text-[13px] text-slate-400 mt-1 line-clamp-1">
                         {client.note}
                       </p>
                     )}
@@ -868,12 +979,12 @@ export default function HomePage() {
                   Groundbreaking Studies in Teenage Addiction & Military Mental Health
                 </h2>
                 <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-                  Lt. Col. Gunathilaka’s academic dissertations at the University of Peradeniya and University of Colombo form the foundation of his empirical counseling interventions today:
+                  M.D. Lakshman Gunathilaka’s academic dissertations at the University of Peradeniya and University of Colombo form the foundation of his empirical counseling interventions today:
                 </p>
 
                 <div className="space-y-3 pt-2">
                   <div className="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/15">
-                    <span className="text-amber-300 text-[11px] font-bold uppercase tracking-wider block">
+                    <span className="text-amber-300 text-[13px] font-bold uppercase tracking-wider block">
                       M.Ed Research (Peradeniya - 2010):
                     </span>
                     <p className="text-xs sm:text-sm font-serif italic text-white mt-1">
@@ -882,7 +993,7 @@ export default function HomePage() {
                   </div>
 
                   <div className="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/15">
-                    <span className="text-amber-300 text-[11px] font-bold uppercase tracking-wider block">
+                    <span className="text-amber-300 text-[13px] font-bold uppercase tracking-wider block">
                       PGDC Research (Colombo - 2008/2009):
                     </span>
                     <p className="text-xs sm:text-sm font-serif italic text-white mt-1">
@@ -942,53 +1053,51 @@ export default function HomePage() {
                 title: 'Choose a Service',
                 sinhala: 'සේවාව තෝරන්න',
                 desc: 'Select from 1-on-1 confidential counseling, corporate soft skills bootcamps, or school prefect leadership retreats.',
-                icon: Sparkles,
+                logo: '/images/steps/step-01-service.png',
                 tag: 'Personal or Corporate',
-                color: 'text-amber-500 bg-amber-50 border-amber-200',
-                badgeColor: 'bg-amber-500 text-slate-950',
+                badgeColor: 'bg-gradient-to-br from-amber-500 to-amber-600 text-slate-950',
               },
               {
                 step: '02',
                 title: 'Select a Suitable Time',
                 sinhala: 'දිනය හා වේලාව තෝරන්න',
                 desc: 'Pick your preferred time slot via our live appointment scheduler or reserve custom on-site institutional dates.',
-                icon: Calendar,
+                logo: '/images/steps/step-02-schedule.png',
                 tag: 'Live Real-Time Calendar',
-                color: 'text-blue-600 bg-blue-50 border-blue-200',
-                badgeColor: 'bg-blue-600 text-white',
+                badgeColor: 'bg-gradient-to-br from-blue-600 to-blue-700 text-white',
               },
               {
                 step: '03',
                 title: 'Confirm Appointment',
                 sinhala: 'ක්ෂණිකව තහවුරු කරගන්න',
                 desc: 'Receive immediate scheduling confirmation with official reference details and privacy instructions via WhatsApp & Email.',
-                icon: MessageCircle,
+                logo: '/images/steps/step-03-confirm.png',
                 tag: 'WhatsApp & Email Alert',
-                color: 'text-emerald-600 bg-emerald-50 border-emerald-200',
-                badgeColor: 'bg-emerald-600 text-white',
+                badgeColor: 'bg-gradient-to-br from-emerald-600 to-emerald-700 text-white',
               },
               {
                 step: '04',
                 title: 'Attend Your Session',
                 sinhala: 'සැසියට සහභාගී වන්න',
                 desc: 'Meet in person at our serene Kandy consultation suite, join online, or welcome the trainer on-site at your premises.',
-                icon: MapPin,
+                logo: '/images/steps/step-04-session.png',
                 tag: 'Kandy Clinic or On-Site',
-                color: 'text-indigo-600 bg-indigo-50 border-indigo-200',
-                badgeColor: 'bg-indigo-600 text-white',
+                badgeColor: 'bg-gradient-to-br from-indigo-600 to-indigo-700 text-white',
               },
-            ].map((item, idx) => {
-              const Icon = item.icon;
-              return (
+            ].map((item, idx) => (
                 <div
                   key={idx}
                   className="group relative bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between h-full"
                 >
                   <div className="space-y-4">
-                    {/* Top Row: Number Badge & Icon */}
+                    {/* Top Row: Executive Emblem Logo & Step Number */}
                     <div className="flex items-center justify-between">
-                      <div className={`w-12 h-12 rounded-2xl flex items-center justify-center border shadow-xs group-hover:scale-110 transition-transform ${item.color}`}>
-                        <Icon className="w-6 h-6" />
+                      <div className="w-14 h-14 rounded-2xl overflow-hidden bg-[#0B192C] shadow-lg ring-1 ring-slate-900/10 group-hover:scale-105 transition-transform duration-300 flex-shrink-0">
+                        <img
+                          src={item.logo}
+                          alt={item.title}
+                          className="w-full h-full object-cover"
+                        />
                       </div>
                       <span className={`w-9 h-9 rounded-full flex items-center justify-center font-mono font-black text-xs shadow-md ${item.badgeColor}`}>
                         {item.step}
@@ -1000,7 +1109,7 @@ export default function HomePage() {
                       <h3 className="text-lg font-serif font-bold text-slate-900 group-hover:text-blue-900 transition-colors leading-snug">
                         {item.title}
                       </h3>
-                      <p className="text-[11px] font-semibold text-amber-700 mt-0.5">
+                      <p className="text-[13px] font-semibold text-amber-700 mt-0.5">
                         {item.sinhala}
                       </p>
                       <p className="text-xs text-slate-600 mt-2.5 leading-relaxed">
@@ -1010,17 +1119,16 @@ export default function HomePage() {
                   </div>
 
                   {/* Bottom Tag */}
-                  <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between text-[11px]">
+                  <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between text-[13px]">
                     <span className="bg-slate-100 text-slate-700 font-bold px-2.5 py-0.5 rounded-full">
                       {item.tag}
                     </span>
-                    <span className="text-slate-400 font-mono text-[10px]">
+                    <span className="text-slate-400 font-mono text-[12px]">
                       Step {idx + 1} of 4
                     </span>
                   </div>
                 </div>
-              );
-            })}
+            ))}
           </div>
         </div>
       </section>
@@ -1059,15 +1167,14 @@ export default function HomePage() {
                     alt={sector.sectorTitle}
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                     onError={(e) => {
-                      (e.target as HTMLImageElement).src = '/images/action-consultation-main.jpg';
+                      (e.target as HTMLImageElement).src = '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.26.jpeg';
                     }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-black/20" />
 
                   {/* Active Indicator Pulse */}
                   {isActive && (
-                    <div className="absolute top-2.5 right-2.5 flex items-center gap-1.5 bg-amber-500 text-slate-950 text-[10px] font-mono font-black px-2 py-0.5 rounded-full shadow-md">
-                      <span className="w-1.5 h-1.5 rounded-full bg-slate-950 animate-ping" />
+                    <div className="absolute top-2.5 right-2.5 flex items-center gap-1.5 bg-amber-500 text-slate-950 text-[12px] font-mono font-black px-2 py-0.5 rounded-full shadow-md">
                       <span>ACTIVE</span>
                     </div>
                   )}
@@ -1080,7 +1187,7 @@ export default function HomePage() {
                   }`}>
                     {sector.sectorTitle}
                   </span>
-                  <span className="block text-[10px] text-slate-400 truncate mt-0.5">
+                  <span className="block text-[12px] text-slate-400 truncate mt-0.5">
                     {sector.sinhalaTitle}
                   </span>
                 </div>
@@ -1116,7 +1223,7 @@ export default function HomePage() {
                         <SectorIcon className="w-5 h-5" />
                       </div>
                       <div>
-                        <span className="text-[11px] font-mono uppercase tracking-wider text-amber-400 font-bold block">
+                        <span className="text-[13px] font-mono uppercase tracking-wider text-amber-400 font-bold block">
                           {current.tag}
                         </span>
                         <div className="flex items-center gap-1.5 mt-0.5">
@@ -1133,7 +1240,7 @@ export default function HomePage() {
                     </div>
 
                     <div className="flex items-center gap-3">
-                      <span className={`text-[11px] font-bold px-3 py-1 rounded-full border backdrop-blur-md hidden sm:inline-block ${current.badgeColor}`}>
+                      <span className={`text-[13px] font-bold px-3 py-1 rounded-full border backdrop-blur-md hidden sm:inline-block ${current.badgeColor}`}>
                         <ShieldCheck className="w-3 h-3 inline mr-1 -mt-0.5" />
                         {current.statPill}
                       </span>
@@ -1176,7 +1283,7 @@ export default function HomePage() {
 
                   {/* Sinhala Translation Container */}
                   <div className="bg-white/5 border-l-4 border-amber-400 border-y border-r border-white/10 rounded-xl p-4 sm:p-5 backdrop-blur-sm">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 block mb-1">
+                    <span className="text-[12px] font-bold uppercase tracking-wider text-amber-400 block mb-1">
                       සිංහල පරිවර්තනය (Sinhala Translation):
                     </span>
                     <p className="text-xs sm:text-sm text-amber-100/90 leading-relaxed font-sans">
@@ -1197,7 +1304,7 @@ export default function HomePage() {
                         <p className="text-xs text-amber-300 font-medium">
                           {current.organization}
                         </p>
-                        <p className="text-[11px] text-slate-400">
+                        <p className="text-[13px] text-slate-400">
                           {current.role} • {current.location}
                         </p>
                       </div>
@@ -1273,10 +1380,6 @@ export default function HomePage() {
                       className="space-y-4"
                     >
                       <div className="flex items-center gap-2">
-                        <span className="flex h-2 w-2 relative">
-                          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                          <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-                        </span>
                         <span className="text-xs font-bold text-emerald-700 uppercase tracking-wider">
                           Accepting Bookings for 2026/2027 • Kandy & Island-wide
                         </span>
@@ -1336,10 +1439,6 @@ export default function HomePage() {
                       className="space-y-4"
                     >
                       <div className="flex items-center gap-2">
-                        <span className="flex h-2 w-2 relative">
-                          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75" />
-                          <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500" />
-                        </span>
                         <span className="text-xs font-bold text-amber-700 uppercase tracking-wider">
                           30-Second Instant Formal PDF Estimate
                         </span>
@@ -1396,28 +1495,28 @@ export default function HomePage() {
               <div className="lg:col-span-5">
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200/90 aspect-[4/3] sm:aspect-[1/1] lg:aspect-[4/3] bg-slate-950 group">
                   <img 
-                    src="/images/action-consultation-main.jpg" 
-                    alt="Lt. Col. Lakshman Gunathilaka - Consultation & Advisory Session"
+                    src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.31 (1).jpeg" 
+                    alt="M.D. Lakshman Gunathilaka - Consultation & Advisory Session"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                     onError={(e) => {
-                      (e.target as HTMLImageElement).src = '/images/action-counseling.jpg';
+                      (e.target as HTMLImageElement).src = '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.26.jpeg';
                     }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
                   
                   {/* Floating Tag */}
-                  <div className="absolute top-4 left-4 flex items-center gap-2 bg-slate-900/90 backdrop-blur-md text-amber-400 border border-amber-400/40 text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-xl shadow-lg">
+                  <div className="absolute top-4 left-4 flex items-center gap-2 bg-slate-900/90 backdrop-blur-md text-amber-400 border border-amber-400/40 text-[12px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-xl shadow-lg">
                     <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
                     <span>Confidential & Certified Practice</span>
                   </div>
 
                   {/* Bottom Info Overlay */}
                   <div className="absolute bottom-0 inset-x-0 p-5 sm:p-6 text-white space-y-1">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 block">
+                    <span className="text-[12px] font-bold uppercase tracking-wider text-amber-400 block">
                       Lead Consultant & National Trainer
                     </span>
                     <h4 className="font-serif font-bold text-base sm:text-lg leading-tight text-white">
-                      Lt. Col. M.D. Lakshman Gunathilaka
+                      M.D. Lakshman Gunathilaka
                     </h4>
                     <p className="text-xs text-slate-300 leading-relaxed">
                       M.Ed (Pdn) • In-Service Advisor in Psychosocial Counseling • Available for Kandy Consultations & Island-wide Workshops.

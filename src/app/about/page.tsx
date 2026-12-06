@@ -242,7 +242,7 @@ export default function AboutPage() {
   };
 
   const handleCopyBio = () => {
-    const textToCopy = `Lt. Col. M.D. Lakshman Gunathilaka (O/3901)\nIn-Service Advisor in Psychosocial Counseling (MOE)\nSenior Psychological Counselor & National Trainer\nQualifications: M.Ed (Peradeniya), PGDC (Colombo), Dip in Psychology, GTZ Trauma Certified\nHotline: 071-8401434 | Email: mdl.gunathilaka@gmail.com\nKandy Education Zone, Sri Lanka`;
+    const textToCopy = `M.D. Lakshman Gunathilaka\nIn-Service Advisor in Psychosocial Counseling (MOE)\nSenior Psychological Counselor & National Trainer\nQualifications: M.Ed (Peradeniya), PGDC (Colombo), Dip in Psychology, GTZ Trauma Certified\nHotline: 071-8401434 | Email: mdl.gunathilaka@gmail.com\nKandy Education Zone, Sri Lanka`;
     navigator.clipboard.writeText(textToCopy);
     setCopiedBio(true);
     setTimeout(() => setCopiedBio(false), 2500);
@@ -270,22 +270,22 @@ export default function AboutPage() {
 
               <ScrollReveal direction="up" delay={0.14}>
                 <p className="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-2xl">
-                  Explore the 28-year trajectory of Lt. Col. M.D. Lakshman Gunathilaka — from postgraduate behavioral research at the University of Peradeniya to spearheading national counseling frameworks for Sri Lanka&apos;s educational, armed forces, and corporate sectors.
+                  Explore the 28-year trajectory of M.D. Lakshman Gunathilaka — from postgraduate behavioral research at the University of Peradeniya to spearheading national counseling frameworks for Sri Lanka&apos;s educational, armed forces, and corporate sectors.
                 </p>
               </ScrollReveal>
 
               {/* Authority Credential Chips - Compact */}
               <ScrollReveal direction="up" delay={0.2}>
                 <div className="flex flex-wrap items-center gap-2 pt-0.5 text-xs">
-                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 text-slate-200 px-2.5 py-1 rounded-lg text-[11px] font-medium">
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 text-slate-200 px-2.5 py-1 rounded-lg text-[13px] font-medium">
                     <GraduationCap className="w-3.5 h-3.5 text-amber-400" />
                     <span>M.Ed (Peradeniya) &bull; PGDC (Colombo)</span>
                   </span>
-                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 text-slate-200 px-2.5 py-1 rounded-lg text-[11px] font-medium">
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 text-slate-200 px-2.5 py-1 rounded-lg text-[13px] font-medium">
                     <Award className="w-3.5 h-3.5 text-amber-400" />
-                    <span>Commissioned Lt. Colonel (NCC)</span>
+                    <span>Senior Psychological Counselor</span>
                   </span>
-                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 text-slate-200 px-2.5 py-1 rounded-lg text-[11px] font-medium">
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 text-slate-200 px-2.5 py-1 rounded-lg text-[13px] font-medium">
                     <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
                     <span>MOE National Trainer</span>
                   </span>
@@ -327,7 +327,7 @@ export default function AboutPage() {
                   <div className="relative rounded-2xl overflow-hidden border border-amber-400/40 shadow-xl bg-slate-900 w-48 sm:w-56 h-56 sm:h-60 flex flex-col justify-end">
                     <img 
                       src="/images/Lakshman-original.jpg" 
-                      alt="Lt. Col. M.D. Lakshman Gunathilaka"
+                      alt="M.D. Lakshman Gunathilaka"
                       className="absolute inset-0 w-full h-full object-cover object-top"
                       onError={(e) => {
                         (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
@@ -338,7 +338,7 @@ export default function AboutPage() {
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/25 to-transparent" />
 
                     {/* Top verified badge */}
-                    <div className="absolute top-2.5 right-2.5 bg-slate-950/85 backdrop-blur-xs border border-white/20 text-white text-[9px] font-mono uppercase font-bold px-2 py-0.5 rounded-full flex items-center gap-1 shadow">
+                    <div className="absolute top-2.5 right-2.5 bg-slate-950/85 backdrop-blur-xs border border-white/20 text-white text-[11px] font-mono uppercase font-bold px-2 py-0.5 rounded-full flex items-center gap-1 shadow">
                       <ShieldCheck className="w-3 h-3 text-emerald-400" />
                       <span>SLIPC Verified</span>
                     </div>
@@ -346,9 +346,9 @@ export default function AboutPage() {
                     {/* Bottom floating legend */}
                     <div className="relative z-10 m-2 bg-slate-950/85 backdrop-blur-xs rounded-xl p-2 border border-amber-400/30 text-white space-y-0.5 shadow-md">
                       <p className="font-serif font-black text-xs text-white leading-tight">
-                        Lt. Col. M.D. Lakshman Gunathilaka
+                        M.D. Lakshman Gunathilaka
                       </p>
-                      <p className="text-[10px] text-amber-300 font-medium leading-tight">
+                      <p className="text-[12px] text-amber-300 font-medium leading-tight">
                         28+ Years Psychosocial & Defense Leadership
                       </p>
                     </div>
@@ -380,7 +380,7 @@ export default function AboutPage() {
 
             <ScrollReveal direction="up" delay={0.1}>
               <p>
-                Holding the rank of <strong className="text-slate-900">Lieutenant Colonel (O/3901)</strong> in the National Cadet Corps (NCC) alongside a prestigious <strong className="text-slate-900">Master of Education (M.Ed)</strong> from the University of Peradeniya, Lt. Col. M.D. Lakshman Gunathilaka occupies a unique position in Sri Lankan counseling and leadership coaching.
+                Combining senior leadership experience with the National Cadet Corps (NCC) alongside a prestigious <strong className="text-slate-900">Master of Education (M.Ed)</strong> from the University of Peradeniya, M.D. Lakshman Gunathilaka occupies a unique position in Sri Lankan counseling and leadership coaching.
               </p>
             </ScrollReveal>
 
@@ -429,32 +429,28 @@ export default function AboutPage() {
                         <div className="w-16 h-16 sm:w-18 sm:h-18 rounded-2xl overflow-hidden border-2 border-amber-400/60 shadow-lg bg-slate-950">
                           <img 
                             src="/images/lakshman-avatar.png" 
-                            alt="Lt. Col. Lakshman Gunathilaka"
+                            alt="M.D. Lakshman Gunathilaka"
                             className="w-full h-full object-cover"
                             onError={(e) => {
                               (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
                             }}
                           />
                         </div>
-                        <span className="absolute -bottom-1 -right-1 flex h-4 w-4">
-                          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                          <span className="relative inline-flex rounded-full h-4 w-4 bg-emerald-500 border-2 border-[#0B192C]" />
-                        </span>
                       </div>
 
                       <div className="min-w-0">
                         <div className="flex items-center gap-1.5 flex-wrap">
-                          <span className="bg-amber-400 text-slate-950 font-mono font-black text-[10px] px-2 py-0.5 rounded shadow-xs">
+                          <span className="bg-amber-400 text-slate-950 font-mono font-black text-[12px] px-2 py-0.5 rounded shadow-xs">
                             O/3901
                           </span>
-                          <span className="bg-white/10 text-amber-200 text-[10px] font-bold px-2 py-0.5 rounded border border-white/10">
+                          <span className="bg-white/10 text-amber-200 text-[12px] font-bold px-2 py-0.5 rounded border border-white/10">
                             National Trainer (MOE)
                           </span>
                         </div>
                         <h3 className="font-serif font-bold text-white text-base sm:text-lg leading-tight mt-1 truncate">
-                          Lt. Col. Lakshman Gunathilaka
+                          M.D. Lakshman Gunathilaka
                         </h3>
-                        <p className="text-[11px] text-slate-300 truncate mt-0.5">
+                        <p className="text-[13px] text-slate-300 truncate mt-0.5">
                           In-Service Advisor in Psychosocial Counseling
                         </p>
                       </div>
@@ -464,7 +460,7 @@ export default function AboutPage() {
                     <button
                       onClick={handleCopyBio}
                       title="Copy verified summary"
-                      className="bg-white/10 hover:bg-white/20 text-slate-200 hover:text-white p-2 rounded-xl border border-white/10 transition-all flex items-center gap-1.5 text-[11px] font-medium cursor-pointer flex-shrink-0 shadow-xs"
+                      className="bg-white/10 hover:bg-white/20 text-slate-200 hover:text-white p-2 rounded-xl border border-white/10 transition-all flex items-center gap-1.5 text-[13px] font-medium cursor-pointer flex-shrink-0 shadow-xs"
                     >
                       {copiedBio ? (
                         <>
@@ -524,9 +520,9 @@ export default function AboutPage() {
                           <span className="font-bold text-slate-900 text-right">{PROFILE_DATA.personal.fullName}</span>
                         </div>
                         <div className="flex items-center justify-between py-1.5 border-b border-slate-100">
-                          <span className="text-slate-500 font-medium">Military Commission:</span>
+                          <span className="text-slate-500 font-medium">Professional Affiliation:</span>
                           <span className="font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-md border border-amber-200/70 text-right">
-                            Lt. Colonel (NCC / O/3901)
+                            National Cadet Corps (NCC)
                           </span>
                         </div>
                         <div className="flex items-center justify-between py-1.5 border-b border-slate-100">
@@ -564,29 +560,29 @@ export default function AboutPage() {
                         <div className="bg-blue-50/70 border border-blue-200/80 rounded-xl p-3 space-y-1">
                           <div className="flex items-center justify-between">
                             <span className="font-bold text-blue-950 font-serif">Master of Education (M.Ed)</span>
-                            <span className="bg-blue-600 text-white font-mono text-[10px] font-bold px-1.5 py-0.2 rounded">2010</span>
+                            <span className="bg-blue-600 text-white font-mono text-[12px] font-bold px-1.5 py-0.2 rounded">2010</span>
                           </div>
-                          <p className="text-[11px] text-blue-800">University of Peradeniya</p>
-                          <p className="text-[10px] text-slate-600 italic">Thesis: Behavior Modification of Teenagers with Maladjusted Behavior & Drug Addiction</p>
+                          <p className="text-[13px] text-blue-800">University of Peradeniya</p>
+                          <p className="text-[12px] text-slate-600 italic">Thesis: Behavior Modification of Teenagers with Maladjusted Behavior & Drug Addiction</p>
                         </div>
 
                         <div className="bg-amber-50/70 border border-amber-200/80 rounded-xl p-3 space-y-1">
                           <div className="flex items-center justify-between">
                             <span className="font-bold text-amber-950 font-serif">Postgrad Diploma in Guidance & Counseling</span>
-                            <span className="bg-amber-600 text-white font-mono text-[10px] font-bold px-1.5 py-0.2 rounded">2009</span>
+                            <span className="bg-amber-600 text-white font-mono text-[12px] font-bold px-1.5 py-0.2 rounded">2009</span>
                           </div>
-                          <p className="text-[11px] text-amber-800">University of Colombo (PGDC)</p>
-                          <p className="text-[10px] text-slate-600 italic">Thesis: Counseling Needs of Armed Forces & Police in Post-Conflict Era</p>
+                          <p className="text-[13px] text-amber-800">University of Colombo (PGDC)</p>
+                          <p className="text-[12px] text-slate-600 italic">Thesis: Counseling Needs of Armed Forces & Police in Post-Conflict Era</p>
                         </div>
 
-                        <div className="grid grid-cols-2 gap-2 pt-1 text-[11px]">
+                        <div className="grid grid-cols-2 gap-2 pt-1 text-[13px]">
                           <div className="bg-slate-50 p-2 rounded-lg border border-slate-200">
                             <span className="font-bold text-slate-800 block">GTZ Certified</span>
-                            <span className="text-[10px] text-slate-500">Trauma Counseling Program</span>
+                            <span className="text-[12px] text-slate-500">Trauma Counseling Program</span>
                           </div>
                           <div className="bg-slate-50 p-2 rounded-lg border border-slate-200">
                             <span className="font-bold text-slate-800 block">National Author</span>
-                            <span className="text-[10px] text-slate-500">Soft Skills Manual (MOE)</span>
+                            <span className="text-[12px] text-slate-500">Soft Skills Manual (MOE)</span>
                           </div>
                         </div>
                       </motion.div>
@@ -603,7 +599,7 @@ export default function AboutPage() {
                       >
                         <div className="bg-emerald-50/80 border border-emerald-200 rounded-xl p-3 flex items-center justify-between gap-3">
                           <div>
-                            <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-800 block">
+                            <span className="text-[12px] font-bold uppercase tracking-wider text-emerald-800 block">
                               Direct Telephone Hotline
                             </span>
                             <a href="tel:0718401434" className="text-sm font-mono font-black text-emerald-900 hover:underline">
@@ -621,16 +617,16 @@ export default function AboutPage() {
 
                         <div className="space-y-2 text-xs">
                           <div className="p-2.5 rounded-xl border border-slate-200/80 bg-slate-50 space-y-0.5">
-                            <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider block">Private Consultation Suite:</span>
+                            <span className="text-[12px] text-slate-400 font-bold uppercase tracking-wider block">Private Consultation Suite:</span>
                             <p className="text-slate-800 font-medium">No: 64, Anagarika Dharmapala Mawatha, Kandy, Sri Lanka</p>
                           </div>
 
                           <div className="p-2.5 rounded-xl border border-slate-200/80 bg-slate-50 space-y-0.5">
-                            <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider block">Official Bureau:</span>
+                            <span className="text-[12px] text-slate-400 font-bold uppercase tracking-wider block">Official Bureau:</span>
                             <p className="text-slate-800 font-medium">Zonal Education Office, Kandy, Sri Lanka</p>
                           </div>
 
-                          <div className="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200 text-[11px]">
+                          <div className="flex items-center justify-between p-2 rounded-lg bg-slate-50 border border-slate-200 text-[13px]">
                             <span className="text-slate-500">Official Email:</span>
                             <a href="mailto:mdl.gunathilaka@gmail.com" className="font-semibold text-blue-900 hover:underline">
                               mdl.gunathilaka@gmail.com
@@ -715,11 +711,11 @@ export default function AboutPage() {
                         <span className="font-mono font-black text-xs sm:text-sm px-3 py-1 rounded-xl bg-slate-900 text-amber-300 shadow-xs">
                           {item.year}
                         </span>
-                        <span className={`text-[11px] font-bold px-2.5 py-0.5 rounded-lg border ${item.levelColor}`}>
+                        <span className={`text-[13px] font-bold px-2.5 py-0.5 rounded-lg border ${item.levelColor}`}>
                           {item.levelBadge}
                         </span>
                         {item.notes && (
-                          <span className="bg-emerald-50 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-lg border border-emerald-200 flex items-center gap-1">
+                          <span className="bg-emerald-50 text-emerald-800 text-[13px] font-bold px-2.5 py-0.5 rounded-lg border border-emerald-200 flex items-center gap-1">
                             <CheckCircle className="w-3 h-3 text-emerald-600" />
                             <span>{item.notes}</span>
                           </span>
@@ -761,11 +757,11 @@ export default function AboutPage() {
                           <div className="flex items-center justify-between gap-2">
                             <div className="flex items-center gap-2">
                               <BookOpen className="w-4 h-4 text-blue-700" />
-                              <span className="text-[11px] font-bold uppercase tracking-wider text-blue-950 font-mono">
+                              <span className="text-[13px] font-bold uppercase tracking-wider text-blue-950 font-mono">
                                 Groundbreaking Dissertation Study
                               </span>
                             </div>
-                            <span className="bg-blue-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-md">
+                            <span className="bg-blue-600 text-white text-[12px] font-bold px-2 py-0.5 rounded-md">
                               Empirical Research
                             </span>
                           </div>
@@ -797,15 +793,15 @@ export default function AboutPage() {
                               >
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                                   <div className="bg-white p-3 rounded-xl border border-slate-200/80 space-y-0.5">
-                                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">
+                                    <span className="text-[12px] font-bold uppercase tracking-wider text-slate-400 block">
                                       Research Focus:
                                     </span>
                                     <p className="text-slate-800 font-semibold">{item.researchMeta.field}</p>
-                                    <p className="text-[11px] text-slate-500">{item.researchMeta.faculty}</p>
+                                    <p className="text-[13px] text-slate-500">{item.researchMeta.faculty}</p>
                                   </div>
 
                                   <div className="bg-white p-3 rounded-xl border border-slate-200/80 space-y-0.5">
-                                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">
+                                    <span className="text-[12px] font-bold uppercase tracking-wider text-slate-400 block">
                                       Methodology & Clinical Base:
                                     </span>
                                     <p className="text-slate-800 font-medium">{item.researchMeta.methodology}</p>
@@ -882,7 +878,7 @@ export default function AboutPage() {
                         <Globe className="w-5 h-5" />
                       </span>
                       <div>
-                        <span className="bg-amber-400/20 text-amber-300 font-mono text-[10px] font-black px-2 py-0.5 rounded border border-amber-400/30">
+                        <span className="bg-amber-400/20 text-amber-300 font-mono text-[12px] font-black px-2 py-0.5 rounded border border-amber-400/30">
                           INTERNATIONAL ACCREDITATION
                         </span>
                         <p className="text-xs text-slate-300 font-semibold mt-0.5">
@@ -911,10 +907,10 @@ export default function AboutPage() {
 
                   {/* Core Clinical Competencies */}
                   <div className="space-y-2 pt-2">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono block">
+                    <span className="text-[12px] font-bold uppercase tracking-wider text-slate-400 font-mono block">
                       Core Clinical Mastery:
                     </span>
-                    <div className="flex flex-wrap gap-2 text-[11px]">
+                    <div className="flex flex-wrap gap-2 text-[13px]">
                       <span className="bg-white/10 text-emerald-300 px-2.5 py-1 rounded-lg border border-white/10 font-medium">
                         Post-Disaster PTSD Recovery
                       </span>
@@ -934,7 +930,7 @@ export default function AboutPage() {
                     <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
                     <span>Certified Humanitarian Counselor</span>
                   </span>
-                  <span className="text-amber-300 font-mono text-[11px] font-bold">
+                  <span className="text-amber-300 font-mono text-[13px] font-bold">
                     Official Sri Lanka Mission
                   </span>
                 </div>
@@ -956,7 +952,7 @@ export default function AboutPage() {
                         <ShieldCheck className="w-5 h-5" />
                       </span>
                       <div>
-                        <span className="bg-blue-400/20 text-blue-300 font-mono text-[10px] font-black px-2 py-0.5 rounded border border-blue-400/30">
+                        <span className="bg-blue-400/20 text-blue-300 font-mono text-[12px] font-black px-2 py-0.5 rounded border border-blue-400/30">
                           HIGH-DISCRETION ETHICS
                         </span>
                         <p className="text-xs text-slate-300 font-semibold mt-0.5">
@@ -985,10 +981,10 @@ export default function AboutPage() {
 
                   {/* Core Clinical Competencies */}
                   <div className="space-y-2 pt-2">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-mono block">
+                    <span className="text-[12px] font-bold uppercase tracking-wider text-slate-400 font-mono block">
                       Core Clinical Mastery:
                     </span>
-                    <div className="flex flex-wrap gap-2 text-[11px]">
+                    <div className="flex flex-wrap gap-2 text-[13px]">
                       <span className="bg-white/10 text-blue-300 px-2.5 py-1 rounded-lg border border-white/10 font-medium">
                         Child Protection Protocols
                       </span>
@@ -1008,7 +1004,7 @@ export default function AboutPage() {
                     <Lock className="w-3.5 h-3.5 text-blue-400" />
                     <span>Statutory Ethical Compliance</span>
                   </span>
-                  <span className="text-blue-300 font-mono text-[11px] font-bold">
+                  <span className="text-blue-300 font-mono text-[13px] font-bold">
                     Specialized Certification
                   </span>
                 </div>
@@ -1044,11 +1040,11 @@ export default function AboutPage() {
                 <p className="text-xs font-semibold text-purple-900">
                   Institute of Psychological Studies – Colombo 03
                 </p>
-                <p className="text-[11px] text-slate-600 leading-relaxed pt-1">
+                <p className="text-[13px] text-slate-600 leading-relaxed pt-1">
                   Foundational behavioral psychology, psychopathology, cognitive models, and psychological assessment metrics.
                 </p>
               </div>
-              <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[10px] text-slate-400 font-mono">
+              <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[12px] text-slate-400 font-mono">
                 <span>Accredited 1999</span>
                 <span className="text-purple-700 font-bold">Clinical Base</span>
               </div>
@@ -1071,11 +1067,11 @@ export default function AboutPage() {
                 <p className="text-xs font-semibold text-blue-900">
                   Institute of Psychological Studies – Colombo 03
                 </p>
-                <p className="text-[11px] text-slate-600 leading-relaxed pt-1">
+                <p className="text-[13px] text-slate-600 leading-relaxed pt-1">
                   Therapeutic client communication, empathetic listening, cognitive behavioral therapy (CBT), and individual case formulation.
                 </p>
               </div>
-              <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[10px] text-slate-400 font-mono">
+              <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[12px] text-slate-400 font-mono">
                 <span>Accredited 2000</span>
                 <span className="text-blue-700 font-bold">Counseling Practice</span>
               </div>
@@ -1098,11 +1094,11 @@ export default function AboutPage() {
                 <p className="text-xs font-semibold text-amber-900">
                   Ministry of Education & Thumula Educare
                 </p>
-                <p className="text-[11px] text-slate-600 leading-relaxed pt-1">
+                <p className="text-[13px] text-slate-600 leading-relaxed pt-1">
                   Institutional leadership, zonal counselor supervision, educational governance, and national program management.
                 </p>
               </div>
-              <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[10px] text-slate-400 font-mono">
+              <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[12px] text-slate-400 font-mono">
                 <span>Accredited 2008</span>
                 <span className="text-amber-700 font-bold">State Governance</span>
               </div>
@@ -1125,11 +1121,11 @@ export default function AboutPage() {
                 <p className="text-xs font-semibold text-emerald-900">
                   Kandy General Hospital & Ranaviru Seva
                 </p>
-                <p className="text-[11px] text-slate-600 leading-relaxed pt-1">
+                <p className="text-[13px] text-slate-600 leading-relaxed pt-1">
                   Oncology patient counseling at Kandy General Hospital and psychological resilience programs for war veterans.
                 </p>
               </div>
-              <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[10px] text-slate-400 font-mono">
+              <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[12px] text-slate-400 font-mono">
                 <span>Continuous Practice</span>
                 <span className="text-emerald-700 font-bold">Clinical Empathy</span>
               </div>
@@ -1186,7 +1182,7 @@ export default function AboutPage() {
 
                     <div className="min-w-0">
                       <div className="flex items-center gap-2 flex-wrap mb-1">
-                        <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md">
+                        <span className="text-[12px] font-mono font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md">
                           {item.category}
                         </span>
                         <span className="text-slate-300 hidden sm:inline">•</span>
@@ -1208,7 +1204,6 @@ export default function AboutPage() {
                   <div className="flex items-center gap-3 flex-shrink-0">
                     {item.isActive ? (
                       <span className="inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-800 border border-emerald-200/80 px-2.5 py-1 rounded-full text-xs font-bold font-mono">
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                         <span className="hidden sm:inline">Active</span>
                       </span>
                     ) : (
@@ -1245,7 +1240,7 @@ export default function AboutPage() {
                           
                           {/* Official Mandate (7 cols) */}
                           <div className="md:col-span-7 bg-slate-50/80 border border-slate-200/80 rounded-2xl p-4 sm:p-5 space-y-1.5">
-                            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 font-mono block">
+                            <span className="text-[12px] font-bold uppercase tracking-wider text-slate-500 font-mono block">
                               Official Mandate & Core Responsibilities:
                             </span>
                             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-sans">
@@ -1255,7 +1250,7 @@ export default function AboutPage() {
 
                           {/* Key Institutional Milestone (5 cols) */}
                           <div className="md:col-span-5 bg-gradient-to-br from-blue-50/80 to-amber-50/40 border border-blue-200/70 rounded-2xl p-4 sm:p-5 space-y-1.5">
-                            <span className="text-[10px] font-bold uppercase tracking-wider text-blue-950 font-mono block flex items-center gap-1">
+                            <span className="text-[12px] font-bold uppercase tracking-wider text-blue-950 font-mono block flex items-center gap-1">
                               <Sparkles className="w-3 h-3 text-amber-500" />
                               <span>Key Milestone Achieved:</span>
                             </span>

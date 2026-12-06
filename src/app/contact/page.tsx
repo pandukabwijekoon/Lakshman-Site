@@ -44,7 +44,7 @@ export default function ContactPage() {
   };
 
   const getWhatsAppDirectUrl = () => {
-    const text = `Hello Lt. Col. Lakshman Gunathilaka,\n\n*Name:* ${name || 'Prospective Client'}\n*Phone:* ${phone || 'N/A'}\n*Email:* ${email || 'N/A'}\n*Subject:* ${subject}\n*Message:* ${message || 'I would like to inquire about your services.'}`;
+    const text = `Hello M.D. Lakshman Gunathilaka,\n\n*Name:* ${name || 'Prospective Client'}\n*Phone:* ${phone || 'N/A'}\n*Email:* ${email || 'N/A'}\n*Subject:* ${subject}\n*Message:* ${message || 'I would like to inquire about your services.'}`;
     return `https://wa.me/94718401434?text=${encodeURIComponent(text)}`;
   };
 
@@ -65,7 +65,7 @@ export default function ContactPage() {
             <div className="lg:col-span-7 space-y-3.5">
               <ScrollReveal direction="up" delay={0.08}>
                 <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-black tracking-tight leading-tight text-white">
-                  Get in Touch with <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">Lt. Col. Lakshman</span>
+                  Get in Touch with <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 bg-clip-text text-transparent">M.D. Lakshman Gunathilaka</span>
                 </h1>
               </ScrollReveal>
 
@@ -77,11 +77,11 @@ export default function ContactPage() {
 
               <ScrollReveal direction="up" delay={0.22}>
                 <div className="flex flex-wrap items-center gap-2 pt-0.5 text-xs text-slate-300">
-                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[11px]">
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[13px]">
                     <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
                     <span>Strict Discretion & Privacy</span>
                   </span>
-                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[11px]">
+                  <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-lg text-[13px]">
                     <Clock className="w-3.5 h-3.5 text-amber-400" />
                     <span>Mon - Sat: 8:00 AM - 7:00 PM</span>
                   </span>
@@ -93,7 +93,7 @@ export default function ContactPage() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <ScrollScale delay={0.15}>
                 <div className="w-full max-w-sm bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-4 space-y-3 shadow-xl">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 font-mono block">
+                  <span className="text-[12px] font-bold uppercase tracking-wider text-amber-400 font-mono block">
                     Fast Direct Connect
                   </span>
                   
@@ -117,7 +117,7 @@ export default function ContactPage() {
                     </a>
                   </div>
 
-                  <div className="flex items-center gap-2 text-[11px] text-slate-300 pt-1 border-t border-white/10">
+                  <div className="flex items-center gap-2 text-[13px] text-slate-300 pt-1 border-t border-white/10">
                     <MapPin className="w-3.5 h-3.5 text-amber-400 shrink-0" />
                     <span className="truncate">Consultation Clinic: 64, Dharmapala Mw, Kandy</span>
                   </div>
@@ -149,7 +149,7 @@ export default function ContactPage() {
                       <Phone className="w-4 h-4" />
                     </div>
                     <div>
-                      <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">
+                      <span className="text-[12px] uppercase font-bold text-slate-400 block tracking-wider">
                         Direct Hotline / Mobile
                       </span>
                       <a 
@@ -158,7 +158,7 @@ export default function ContactPage() {
                       >
                         {PROFILE_DATA.personal.phone}
                       </a>
-                      <span className="text-[11px] text-slate-500">Available for calls and WhatsApp messages</span>
+                      <span className="text-[13px] text-slate-500">Available for calls and WhatsApp messages</span>
                     </div>
                   </div>
 
@@ -168,7 +168,7 @@ export default function ContactPage() {
                       <Mail className="w-4 h-4" />
                     </div>
                     <div>
-                      <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">
+                      <span className="text-[12px] uppercase font-bold text-slate-400 block tracking-wider">
                         Official Email
                       </span>
                       <a 
@@ -177,7 +177,7 @@ export default function ContactPage() {
                       >
                         {PROFILE_DATA.personal.email}
                       </a>
-                      <span className="text-[11px] text-slate-500">Official inquiries, proposal drafts & documents</span>
+                      <span className="text-[13px] text-slate-500">Official inquiries, proposal drafts & documents</span>
                     </div>
                   </div>
 
@@ -187,13 +187,13 @@ export default function ContactPage() {
                       <MapPin className="w-4 h-4" />
                     </div>
                     <div>
-                      <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">
+                      <span className="text-[12px] uppercase font-bold text-slate-400 block tracking-wider">
                         Consultation Center & Residence
                       </span>
                       <p className="font-semibold text-slate-900 mt-0.5">
                         {PROFILE_DATA.personal.address}
                       </p>
-                      <span className="text-[11px] text-slate-500">Private counseling sessions by prior appointment</span>
+                      <span className="text-[13px] text-slate-500">Private counseling sessions by prior appointment</span>
                     </div>
                   </div>
 
@@ -203,13 +203,13 @@ export default function ContactPage() {
                       <Building2 className="w-4 h-4" />
                     </div>
                     <div>
-                      <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">
+                      <span className="text-[12px] uppercase font-bold text-slate-400 block tracking-wider">
                         Government Office
                       </span>
                       <p className="font-semibold text-slate-900 mt-0.5">
                         {PROFILE_DATA.personal.officialAddress}
                       </p>
-                      <span className="text-[11px] text-slate-500">Ministry of Education In-Service Advisory</span>
+                      <span className="text-[13px] text-slate-500">Ministry of Education In-Service Advisory</span>
                     </div>
                   </div>
 
@@ -260,7 +260,7 @@ export default function ContactPage() {
                       Message Dispatched Successfully!
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto">
-                      Thank you, <strong className="text-slate-900">{name}</strong>. Your inquiry has been transmitted to Lt. Col. Lakshman Gunathilaka. We will get back to you shortly.
+                      Thank you, <strong className="text-slate-900">{name}</strong>. Your inquiry has been transmitted to M.D. Lakshman Gunathilaka. We will get back to you shortly.
                     </p>
                     <div className="pt-4 flex flex-wrap justify-center gap-3">
                       <a
@@ -429,15 +429,15 @@ export default function ContactPage() {
                           <div className="w-8 h-8 rounded-xl bg-amber-500/10 text-amber-700 flex items-center justify-center shrink-0">
                             <Compass className="w-4 h-4" />
                           </div>
-                          <span className="font-bold px-2.5 py-0.5 rounded-lg text-[10px] uppercase tracking-wider bg-amber-50 text-amber-900 border border-amber-200">
+                          <span className="font-bold px-2.5 py-0.5 rounded-lg text-[12px] uppercase tracking-wider bg-amber-50 text-amber-900 border border-amber-200">
                             Geographic Mobility
                           </span>
                         </div>
-                        <span className="text-[11px] font-mono text-slate-400 font-bold">01</span>
+                        <span className="text-[13px] font-mono text-slate-400 font-bold">01</span>
                       </div>
 
                       <h4 className="font-serif font-bold text-slate-900 text-base sm:text-lg group-hover:text-amber-900 transition-colors leading-snug">
-                        Does Lt. Col. Gunathilaka travel outstation for programs?
+                        Does M.D. Lakshman Gunathilaka travel outstation for programs?
                       </h4>
 
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -446,10 +446,10 @@ export default function ContactPage() {
 
                       {/* Location Micro-Badges */}
                       <div className="pt-2">
-                        <p className="text-[10px] uppercase tracking-wider font-bold text-slate-400 mb-1.5">Routinely Conducted In:</p>
+                        <p className="text-[12px] uppercase tracking-wider font-bold text-slate-400 mb-1.5">Routinely Conducted In:</p>
                         <div className="flex flex-wrap gap-1.5">
                           {['Kandy (HQ Suite)', 'Colombo', 'Galle', 'Anuradhapura', 'Ampara', 'Islandwide Bases'].map((loc) => (
-                            <span key={loc} className="inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700 border border-slate-200">
+                            <span key={loc} className="inline-flex items-center gap-1 text-[13px] font-semibold px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-700 border border-slate-200">
                               <MapPin className="w-3 h-3 text-amber-600" />
                               {loc}
                             </span>
@@ -458,7 +458,7 @@ export default function ContactPage() {
                       </div>
                     </div>
 
-                    <div className="pt-4 mt-2 border-t border-slate-100 text-[11px] text-slate-500 flex items-center gap-1.5">
+                    <div className="pt-4 mt-2 border-t border-slate-100 text-[13px] text-slate-500 flex items-center gap-1.5">
                       <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                       <span>Full residential and single-day bootcamp logistics coordinated.</span>
                     </div>
@@ -478,11 +478,11 @@ export default function ContactPage() {
                           <div className="w-8 h-8 rounded-xl bg-emerald-500/10 text-emerald-700 flex items-center justify-center shrink-0">
                             <Lock className="w-4 h-4" />
                           </div>
-                          <span className="font-bold px-2.5 py-0.5 rounded-lg text-[10px] uppercase tracking-wider bg-emerald-50 text-emerald-900 border border-emerald-200">
+                          <span className="font-bold px-2.5 py-0.5 rounded-lg text-[12px] uppercase tracking-wider bg-emerald-50 text-emerald-900 border border-emerald-200">
                             Clinical Ethics & Privacy
                           </span>
                         </div>
-                        <span className="text-[11px] font-mono text-slate-400 font-bold">02</span>
+                        <span className="text-[13px] font-mono text-slate-400 font-bold">02</span>
                       </div>
 
                       <h4 className="font-serif font-bold text-slate-900 text-base sm:text-lg group-hover:text-emerald-900 transition-colors leading-snug">
@@ -495,10 +495,10 @@ export default function ContactPage() {
 
                       {/* Assurance Badges */}
                       <div className="pt-2">
-                        <p className="text-[10px] uppercase tracking-wider font-bold text-slate-400 mb-1.5">Compliance Standards:</p>
+                        <p className="text-[12px] uppercase tracking-wider font-bold text-slate-400 mb-1.5">Compliance Standards:</p>
                         <div className="flex flex-wrap gap-1.5">
                           {['SLIPC Ethical Framework', '100% Non-Disclosure', 'Zero Data Retention', 'Private Kandy Suite'].map((sec) => (
-                            <span key={sec} className="inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-emerald-50/80 text-emerald-900 border border-emerald-200">
+                            <span key={sec} className="inline-flex items-center gap-1 text-[13px] font-semibold px-2.5 py-0.5 rounded-md bg-emerald-50/80 text-emerald-900 border border-emerald-200">
                               <ShieldCheck className="w-3 h-3 text-emerald-600" />
                               {sec}
                             </span>
@@ -507,7 +507,7 @@ export default function ContactPage() {
                       </div>
                     </div>
 
-                    <div className="pt-4 mt-2 border-t border-slate-100 text-[11px] text-slate-500 flex items-center gap-1.5">
+                    <div className="pt-4 mt-2 border-t border-slate-100 text-[13px] text-slate-500 flex items-center gap-1.5">
                       <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                       <span>Dedicated private consultation rooms with discreet entrance.</span>
                     </div>
@@ -527,11 +527,11 @@ export default function ContactPage() {
                           <div className="w-8 h-8 rounded-xl bg-blue-500/10 text-blue-700 flex items-center justify-center shrink-0">
                             <Award className="w-4 h-4" />
                           </div>
-                          <span className="font-bold px-2.5 py-0.5 rounded-lg text-[10px] uppercase tracking-wider bg-blue-50 text-blue-900 border border-blue-200">
+                          <span className="font-bold px-2.5 py-0.5 rounded-lg text-[12px] uppercase tracking-wider bg-blue-50 text-blue-900 border border-blue-200">
                             Official Endorsements
                           </span>
                         </div>
-                        <span className="text-[11px] font-mono text-slate-400 font-bold">03</span>
+                        <span className="text-[13px] font-mono text-slate-400 font-bold">03</span>
                       </div>
 
                       <h4 className="font-serif font-bold text-slate-900 text-base sm:text-lg group-hover:text-blue-900 transition-colors leading-snug">
@@ -539,15 +539,15 @@ export default function ContactPage() {
                       </h4>
 
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        Yes, official certificates signed by Lt. Col. M.D. Lakshman Gunathilaka (M.Ed, National Trainer MOE) are provided for prefects and student leaders attending his workshops.
+                        Yes, official certificates signed by M.D. Lakshman Gunathilaka (M.Ed, National Trainer MOE) are provided for prefects and student leaders attending his workshops.
                       </p>
 
                       {/* Certification Features */}
                       <div className="pt-2">
-                        <p className="text-[10px] uppercase tracking-wider font-bold text-slate-400 mb-1.5">Certification Inclusions:</p>
+                        <p className="text-[12px] uppercase tracking-wider font-bold text-slate-400 mb-1.5">Certification Inclusions:</p>
                         <div className="flex flex-wrap gap-1.5">
                           {['MOE National Trainer Sign', 'Official Officer Seal', 'Institutional Crest', 'Lifetime Leadership Credential'].map((item) => (
-                            <span key={item} className="inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-blue-50/80 text-blue-900 border border-blue-200">
+                            <span key={item} className="inline-flex items-center gap-1 text-[13px] font-semibold px-2.5 py-0.5 rounded-md bg-blue-50/80 text-blue-900 border border-blue-200">
                               <Award className="w-3 h-3 text-blue-600" />
                               {item}
                             </span>
@@ -556,7 +556,7 @@ export default function ContactPage() {
                       </div>
                     </div>
 
-                    <div className="pt-4 mt-2 border-t border-slate-100 text-[11px] text-slate-500 flex items-center gap-1.5">
+                    <div className="pt-4 mt-2 border-t border-slate-100 text-[13px] text-slate-500 flex items-center gap-1.5">
                       <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                       <span>Custom-printed for school guilds and national colleges.</span>
                     </div>
@@ -576,11 +576,11 @@ export default function ContactPage() {
                           <div className="w-8 h-8 rounded-xl bg-purple-500/10 text-purple-700 flex items-center justify-center shrink-0">
                             <Calculator className="w-4 h-4" />
                           </div>
-                          <span className="font-bold px-2.5 py-0.5 rounded-lg text-[10px] uppercase tracking-wider bg-purple-50 text-purple-900 border border-purple-200">
+                          <span className="font-bold px-2.5 py-0.5 rounded-lg text-[12px] uppercase tracking-wider bg-purple-50 text-purple-900 border border-purple-200">
                             Procurement & Approvals
                           </span>
                         </div>
-                        <span className="text-[11px] font-mono text-slate-400 font-bold">04</span>
+                        <span className="text-[13px] font-mono text-slate-400 font-bold">04</span>
                       </div>
 
                       <h4 className="font-serif font-bold text-slate-900 text-base sm:text-lg group-hover:text-purple-900 transition-colors leading-snug">
@@ -593,10 +593,10 @@ export default function ContactPage() {
 
                       {/* Proposal Badges */}
                       <div className="pt-2">
-                        <p className="text-[10px] uppercase tracking-wider font-bold text-slate-400 mb-1.5">Document Features:</p>
+                        <p className="text-[12px] uppercase tracking-wider font-bold text-slate-400 mb-1.5">Document Features:</p>
                         <div className="flex flex-wrap gap-1.5">
                           {['Formal Quotation Ref #', 'Corporate PDF / Print Ready', 'Itemized Breakdown', 'MOE Framework Aligned'].map((feat) => (
-                            <span key={feat} className="inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-purple-50/80 text-purple-900 border border-purple-200">
+                            <span key={feat} className="inline-flex items-center gap-1 text-[13px] font-semibold px-2.5 py-0.5 rounded-md bg-purple-50/80 text-purple-900 border border-purple-200">
                               <FileText className="w-3 h-3 text-purple-600" />
                               {feat}
                             </span>
@@ -606,7 +606,7 @@ export default function ContactPage() {
                     </div>
 
                     <div className="pt-4 mt-2 border-t border-slate-100 flex items-center justify-between">
-                      <span className="text-[11px] text-slate-500 flex items-center gap-1.5">
+                      <span className="text-[13px] text-slate-500 flex items-center gap-1.5">
                         <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                         Valid for fiscal budgets
                       </span>
@@ -632,7 +632,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <p className="text-xs sm:text-sm font-bold text-slate-900">Have a unique institutional request or scheduling requirement?</p>
-                  <p className="text-[11px] text-slate-500">Our consultation office responds directly within 24 hours.</p>
+                  <p className="text-[13px] text-slate-500">Our consultation office responds directly within 24 hours.</p>
                 </div>
               </div>
 

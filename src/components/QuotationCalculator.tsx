@@ -93,7 +93,7 @@ export default function QuotationCalculator() {
   };
 
   const generateWhatsAppMessage = () => {
-    const text = `*OFFICIAL QUOTATION INQUIRY*\n*Ref:* ${quoteReference}\n*Client/Org:* ${clientName}\n*Contact Person:* ${contactPerson} (${contactPhone})\n*Program:* ${selectedProgram.label}\n*Participants:* ${participantsCount}\n*Location:* ${selectedLocation.label}\n*Add-ons:* ${includeCertificates ? 'Certificates, ' : ''}${includeWorkbooks ? 'Workbooks, ' : ''}${includeAssessment ? 'Assessment Report, ' : ''}${includeFollowUp ? 'Follow-up Session' : 'Standard'}\n*Estimated Investment:* LKR ${totalEstimate.toLocaleString()} /=\n\nHello Lt. Col. Lakshman Gunathilaka, please review this estimate for our organization.`;
+    const text = `*OFFICIAL QUOTATION INQUIRY*\n*Ref:* ${quoteReference}\n*Client/Org:* ${clientName}\n*Contact Person:* ${contactPerson} (${contactPhone})\n*Program:* ${selectedProgram.label}\n*Participants:* ${participantsCount}\n*Location:* ${selectedLocation.label}\n*Add-ons:* ${includeCertificates ? 'Certificates, ' : ''}${includeWorkbooks ? 'Workbooks, ' : ''}${includeAssessment ? 'Assessment Report, ' : ''}${includeFollowUp ? 'Follow-up Session' : 'Standard'}\n*Estimated Investment:* LKR ${totalEstimate.toLocaleString()} /=\n\nHello M.D. Lakshman Gunathilaka, please review this estimate for our organization.`;
     return `https://wa.me/94718401434?text=${encodeURIComponent(text)}`;
   };
 
@@ -115,7 +115,7 @@ export default function QuotationCalculator() {
             </div>
             <div className="text-right hidden sm:block">
               <span className="text-xs text-slate-400 block">Lead Consultant & Trainer</span>
-              <span className="text-sm font-bold text-amber-300">Lt. Col. M.D. Lakshman Gunathilaka</span>
+              <span className="text-sm font-bold text-amber-300">M.D. Lakshman Gunathilaka</span>
               <span className="text-xs text-slate-300 block">M.Ed (Pdn) • National Trainer MOE</span>
             </div>
           </div>
@@ -167,7 +167,7 @@ export default function QuotationCalculator() {
                   onChange={(e) => setParticipantsCount(Number(e.target.value))}
                   className="w-full accent-blue-900 cursor-pointer h-2 bg-slate-200 rounded-lg"
                 />
-                <div className="flex justify-between text-[10px] text-slate-400 mt-1">
+                <div className="flex justify-between text-[12px] text-slate-400 mt-1">
                   <span>1 (1-on-1)</span>
                   <span>50 (Class)</span>
                   <span>100+ (Assembly)</span>
@@ -211,7 +211,7 @@ export default function QuotationCalculator() {
                   />
                   <div>
                     <span className="font-semibold text-slate-800 block">Training Certificates</span>
-                    <span className="text-[11px] text-slate-500">Official signed certificates (+Rs. 250/p)</span>
+                    <span className="text-[13px] text-slate-500">Official signed certificates (+Rs. 250/p)</span>
                   </div>
                 </label>
 
@@ -224,7 +224,7 @@ export default function QuotationCalculator() {
                   />
                   <div>
                     <span className="font-semibold text-slate-800 block">Soft Skills Workbooks</span>
-                    <span className="text-[11px] text-slate-500">Curated print manual (+Rs. 400/p)</span>
+                    <span className="text-[13px] text-slate-500">Curated print manual (+Rs. 400/p)</span>
                   </div>
                 </label>
 
@@ -237,7 +237,7 @@ export default function QuotationCalculator() {
                   />
                   <div>
                     <span className="font-semibold text-slate-800 block">Psychometric Assessment</span>
-                    <span className="text-[11px] text-slate-500">Pre/Post psychological analytics (+Rs. 15,000)</span>
+                    <span className="text-[13px] text-slate-500">Pre/Post psychological analytics (+Rs. 15,000)</span>
                   </div>
                 </label>
 
@@ -250,7 +250,7 @@ export default function QuotationCalculator() {
                   />
                   <div>
                     <span className="font-semibold text-slate-800 block">1-Month Follow-up Review</span>
-                    <span className="text-[11px] text-slate-500">Post-training audit session (+Rs. 20,000)</span>
+                    <span className="text-[13px] text-slate-500">Post-training audit session (+Rs. 20,000)</span>
                   </div>
                 </label>
 
@@ -297,12 +297,12 @@ export default function QuotationCalculator() {
             <div className="space-y-4 relative z-10">
               <div className="flex justify-between items-start border-b border-white/10 pb-3">
                 <div>
-                  <span className="text-[10px] text-amber-400 font-mono tracking-wider block uppercase font-bold">
+                  <span className="text-[12px] text-amber-400 font-mono tracking-wider block uppercase font-bold">
                     Official Quotation Summary
                   </span>
                   <span className="text-xs text-slate-300 font-mono">Ref: {quoteReference}</span>
                 </div>
-                <span className="bg-amber-400/20 text-amber-300 text-[10px] font-bold px-2 py-0.5 rounded border border-amber-400/30">
+                <span className="bg-amber-400/20 text-amber-300 text-[12px] font-bold px-2 py-0.5 rounded border border-amber-400/30">
                   Valid 30 Days
                 </span>
               </div>
@@ -359,8 +359,8 @@ export default function QuotationCalculator() {
                   LKR <AnimatedCounter key={totalEstimate} to={totalEstimate} duration={0.8} />
                   <span className="text-xs font-normal text-slate-300 ml-1">/ nett</span>
                 </div>
-                <p className="text-[11px] text-slate-300 mt-1">
-                  Covers full preparation, lecture delivery, interactive modules & direct guidance by Lt. Col. Gunathilaka.
+                <p className="text-[13px] text-slate-300 mt-1">
+                  Covers full preparation, lecture delivery, interactive modules & direct guidance by M.D. Lakshman Gunathilaka.
                 </p>
               </div>
 
@@ -398,11 +398,10 @@ export default function QuotationCalculator() {
         {/* Document Viewer Toolbar */}
         <div className="flex flex-wrap items-center justify-between gap-3 bg-slate-900 text-white px-5 py-3.5 rounded-xl no-print shadow-md border border-slate-800">
           <div className="flex items-center gap-2.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
             <span className="text-xs font-bold uppercase tracking-wider text-slate-200">
               Official Quotation Preview
             </span>
-            <span className="text-[11px] bg-slate-800 text-amber-300 px-2 py-0.5 rounded font-mono border border-slate-700">
+            <span className="text-[13px] bg-slate-800 text-amber-300 px-2 py-0.5 rounded font-mono border border-slate-700">
               A4 Portrait Standard
             </span>
           </div>
@@ -442,7 +441,7 @@ export default function QuotationCalculator() {
                   <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-slate-200 shadow bg-slate-900 flex-shrink-0">
                     <img 
                       src="/images/lakshman-avatar.png" 
-                      alt="Lt. Col. Lakshman Gunathilaka"
+                      alt="M.D. Lakshman Gunathilaka"
                       className="w-full h-full object-cover"
                       onError={(e) => {
                         (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
@@ -451,12 +450,12 @@ export default function QuotationCalculator() {
                   </div>
                   <div>
                     <h1 className="text-xl sm:text-2xl font-serif font-black tracking-tight text-slate-900 leading-tight">
-                      LT. COL. M.D. LAKSHMAN GUNATHILAKA
+                      M.D. LAKSHMAN GUNATHILAKA
                     </h1>
                     <p className="text-xs font-semibold text-blue-900 tracking-wide mt-0.5">
                       M.Ed (Peradeniya) • PGDC (Colombo) • PGDE • B.A. • Dip in Psychology
                     </p>
-                    <p className="text-[11px] text-slate-600 mt-0.5">
+                    <p className="text-[13px] text-slate-600 mt-0.5">
                       In-Service Advisor in Psychosocial Intervention & Counseling • National Trainer (MOE)
                     </p>
                   </div>
@@ -466,7 +465,7 @@ export default function QuotationCalculator() {
                   <p className="font-bold text-slate-900">No: 64, Anagarika Dharmapala Mw, Kandy</p>
                   <p className="text-slate-600">Phone: {PROFILE_DATA.personal.phone}</p>
                   <p className="text-slate-600">Email: {PROFILE_DATA.personal.email}</p>
-                  <span className="inline-block bg-slate-100 font-mono text-[11px] font-bold px-2 py-0.5 rounded border border-slate-300 mt-1">
+                  <span className="inline-block bg-slate-100 font-mono text-[13px] font-bold px-2 py-0.5 rounded border border-slate-300 mt-1">
                     REF: {quoteReference}
                   </span>
                 </div>
@@ -475,13 +474,13 @@ export default function QuotationCalculator() {
               {/* Client & Date Info */}
               <div className="grid grid-cols-2 gap-4 py-5 text-xs border-b border-slate-200">
                 <div>
-                  <span className="text-slate-500 font-semibold uppercase tracking-wider text-[10px] block">Prepared For:</span>
+                  <span className="text-slate-500 font-semibold uppercase tracking-wider text-[12px] block">Prepared For:</span>
                   <p className="text-sm font-bold text-slate-900 mt-0.5">{clientName || 'Valued Institution'}</p>
                   <p className="text-slate-700">Attn: {contactPerson || 'Management / Principal'}</p>
                   <p className="text-slate-600">Contact: {contactPhone || 'Provided upon booking'}</p>
                 </div>
                 <div className="text-right">
-                  <span className="text-slate-500 font-semibold uppercase tracking-wider text-[10px] block">Quotation Details:</span>
+                  <span className="text-slate-500 font-semibold uppercase tracking-wider text-[12px] block">Quotation Details:</span>
                   <p className="text-slate-700 mt-0.5"><span className="font-semibold">Issue Date:</span> {currentDateStr}</p>
                   <p className="text-slate-700"><span className="font-semibold">Validity:</span> 30 Calendar Days</p>
                   <p className="text-slate-700"><span className="font-semibold">Venue Target:</span> {selectedLocation.label}</p>
@@ -492,7 +491,7 @@ export default function QuotationCalculator() {
               <div className="py-5">
                 <table className="w-full text-xs text-left table-fixed">
                   <thead>
-                    <tr className="border-b-2 border-slate-200 text-slate-600 uppercase tracking-wider font-semibold text-[11px]">
+                    <tr className="border-b-2 border-slate-200 text-slate-600 uppercase tracking-wider font-semibold text-[13px]">
                       <th className="py-2.5 w-[50%]">Item & Description</th>
                       <th className="py-2.5 text-center w-[20%]">Duration / Vol</th>
                       <th className="py-2.5 text-right w-[15%]">Unit Rate</th>
@@ -503,8 +502,8 @@ export default function QuotationCalculator() {
                     <tr>
                       <td className="py-3 pr-3">
                         <p className="font-bold text-slate-900">{selectedProgram.label}</p>
-                        <p className="text-[11px] text-slate-500 leading-snug mt-0.5">
-                          Comprehensive training conducted by Lt. Col. M.D. Lakshman Gunathilaka including interactive soft skills exercises and leadership simulation.
+                        <p className="text-[13px] text-slate-500 leading-snug mt-0.5">
+                          Comprehensive training conducted by M.D. Lakshman Gunathilaka including interactive soft skills exercises and leadership simulation.
                         </p>
                       </td>
                       <td className="py-3 text-center text-slate-700">{participantsCount} Pax ({selectedProgram.defaultDuration})</td>
@@ -516,7 +515,7 @@ export default function QuotationCalculator() {
                       <tr>
                         <td className="py-3 pr-3">
                           <p className="font-bold text-slate-900">Travel & Logistical Allowance</p>
-                          <p className="text-[11px] text-slate-500">{selectedLocation.label}</p>
+                          <p className="text-[13px] text-slate-500">{selectedLocation.label}</p>
                         </td>
                         <td className="py-3 text-center text-slate-700">Roundtrip</td>
                         <td className="py-3 text-right text-slate-700">Standard</td>
@@ -528,7 +527,7 @@ export default function QuotationCalculator() {
                       <tr>
                         <td className="py-3 pr-3">
                           <p className="font-bold text-slate-900">Authorized Participation Certificates</p>
-                          <p className="text-[11px] text-slate-500">Co-signed official certificate of completion for all trainees.</p>
+                          <p className="text-[13px] text-slate-500">Co-signed official certificate of completion for all trainees.</p>
                         </td>
                         <td className="py-3 text-center text-slate-700">{participantsCount} Units</td>
                         <td className="py-3 text-right text-slate-700">Rs. 250</td>
@@ -540,7 +539,7 @@ export default function QuotationCalculator() {
                       <tr>
                         <td className="py-3 pr-3">
                           <p className="font-bold text-slate-900">Curated Soft Skills & Psychological Guidebook</p>
-                          <p className="text-[11px] text-slate-500">Resource manual authored for the Ministry of Education guidance unit.</p>
+                          <p className="text-[13px] text-slate-500">Resource manual authored for the Ministry of Education guidance unit.</p>
                         </td>
                         <td className="py-3 text-center text-slate-700">{participantsCount} Units</td>
                         <td className="py-3 text-right text-slate-700">Rs. 400</td>
@@ -552,7 +551,7 @@ export default function QuotationCalculator() {
                       <tr>
                         <td className="py-3 pr-3">
                           <p className="font-bold text-slate-900">Pre & Post Psychological Analytics Assessment</p>
-                          <p className="text-[11px] text-slate-500">Diagnostic evaluation report summarizing behavioral shifts and group dynamics.</p>
+                          <p className="text-[13px] text-slate-500">Diagnostic evaluation report summarizing behavioral shifts and group dynamics.</p>
                         </td>
                         <td className="py-3 text-center text-slate-700">1 Report</td>
                         <td className="py-3 text-right text-slate-700">Flat Rate</td>
@@ -564,7 +563,7 @@ export default function QuotationCalculator() {
                       <tr>
                         <td className="py-3 pr-3">
                           <p className="font-bold text-slate-900">1-Month Follow-Up Progress Review</p>
-                          <p className="text-[11px] text-slate-500">Structured coaching review to ensure habit persistence and organizational integration.</p>
+                          <p className="text-[13px] text-slate-500">Structured coaching review to ensure habit persistence and organizational integration.</p>
                         </td>
                         <td className="py-3 text-center text-slate-700">1 Session</td>
                         <td className="py-3 text-right text-slate-700">Flat Rate</td>
@@ -578,8 +577,8 @@ export default function QuotationCalculator() {
               {/* Total & Terms */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t-2 border-slate-900 text-xs">
                 <div>
-                  <h4 className="font-bold text-slate-900 uppercase tracking-wider mb-2 text-[11px]">Terms & Protocols</h4>
-                  <ul className="list-disc pl-4 space-y-1 text-slate-600 text-[11px]">
+                  <h4 className="font-bold text-slate-900 uppercase tracking-wider mb-2 text-[13px]">Terms & Protocols</h4>
+                  <ul className="list-disc pl-4 space-y-1 text-slate-600 text-[13px]">
                     <li>Dates must be confirmed with an advance notice of at least 7 to 14 days.</li>
                     <li>Multimedia projector, whiteboard, and audio setup to be provided by host client.</li>
                     <li>Professional psychological ethics, privacy, and confidentiality are strictly maintained.</li>
@@ -588,11 +587,11 @@ export default function QuotationCalculator() {
                 </div>
 
                 <div className="bg-slate-50 p-4 rounded-lg border border-slate-200 text-right space-y-1">
-                  <span className="text-[10px] text-slate-500 font-semibold uppercase tracking-wider block">Grand Total (Nett Payable)</span>
+                  <span className="text-[12px] text-slate-500 font-semibold uppercase tracking-wider block">Grand Total (Nett Payable)</span>
                   <div className="text-2xl sm:text-3xl font-black text-slate-950 font-mono">
                     LKR {totalEstimate.toLocaleString()} /=
                   </div>
-                  <p className="text-[10px] text-slate-500">All prices quoted in Sri Lankan Rupees.</p>
+                  <p className="text-[12px] text-slate-500">All prices quoted in Sri Lankan Rupees.</p>
                 </div>
               </div>
             </div>
@@ -600,13 +599,13 @@ export default function QuotationCalculator() {
             {/* Signature & Endorsement */}
             <div className="pt-8 flex justify-between items-end text-xs border-t border-slate-200 mt-6">
               <div>
-                <p className="font-serif font-bold text-slate-900 text-sm">Lt. Col. M.D. Lakshman Gunathilaka</p>
-                <p className="text-[11px] text-slate-600">Senior Psychological Counselor & National Trainer</p>
-                <p className="text-[10px] text-slate-400 font-mono">Verified Digital Proposal • Reference: {quoteReference}</p>
+                <p className="font-serif font-bold text-slate-900 text-sm">M.D. Lakshman Gunathilaka</p>
+                <p className="text-[13px] text-slate-600">Senior Psychological Counselor & National Trainer</p>
+                <p className="text-[12px] text-slate-400 font-mono">Verified Digital Proposal • Reference: {quoteReference}</p>
               </div>
               <div className="text-right">
                 <div className="w-36 border-b border-slate-400 mb-1"></div>
-                <p className="text-[11px] text-slate-500">Authorized Signature & Seal</p>
+                <p className="text-[13px] text-slate-500">Authorized Signature & Seal</p>
               </div>
             </div>
 

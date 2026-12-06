@@ -29,8 +29,8 @@ export interface EducationItem {
 export const PROFILE_DATA = {
   personal: {
     fullName: "M.D. Lakshman Gunathilake",
-    nameWithTitle: "Lt. Col. M.D. Lakshman Gunathilaka",
-    rank: "Lieutenant Colonel (O/3901)",
+    nameWithTitle: "M.D. Lakshman Gunathilaka",
+    rank: "Senior Psychological Counselor & National Trainer",
     militaryCorps: "National Cadet Corps (NCC) / Sri Lanka Army Volunteer Force",
     credentials: "M.Ed, PGDC, PGDE, B.A., Dip in Psy, HCGC",
     officialDesignation: "In-Service Advisor (Psychosocial Intervention and Counseling)",
@@ -54,7 +54,7 @@ export const PROFILE_DATA = {
         "මනෝවිද්‍යා හා උපදේශන පර්යේෂණ ආයතනයේ ජ්‍යෙෂ්ඨ කථිකාචාර්ය හා පාඨමාලා සම්බන්ධීකාරක",
         "විද්වත් උපදේශකවරුන්ගේ ජාතික ආයතනයේ විධායක සභික",
         "මහනුවර අධ්‍යාපන කලාපයේ උපදේශනය පිළිබඳ ගුරු උපදේශක",
-        "ලුතිනන් කර්නල් ලක්ෂ්මන් ගුණතිලක"
+        "ලක්ෂ්මන් ගුණතිලක"
       ]
     }
   },

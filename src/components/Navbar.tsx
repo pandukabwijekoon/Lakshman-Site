@@ -55,26 +55,70 @@ const SERVICES_DROPDOWN = [
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isVisible, setIsVisible] = useState(true);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
+  const lastScrollYRef = useRef(0);
+  const isOpenRef = useRef(false);
+  const servicesOpenRef = useRef(false);
   const pathname = usePathname();
 
-  // Handle scroll state for dynamic elevation
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
+    isOpenRef.current = isOpen;
+    if (isOpen) setIsVisible(true);
+  }, [isOpen]);
+
+  useEffect(() => {
+    servicesOpenRef.current = servicesOpen;
+    if (servicesOpen) setIsVisible(true);
+  }, [servicesOpen]);
+
+  // Handle scroll elevation & smart hide-on-scroll-down / show-on-scroll-up
+  useEffect(() => {
+    let ticking = false;
+
+    const updateOnScroll = () => {
+      const currentY = Math.max(0, window.scrollY);
+      const lastY = lastScrollYRef.current;
+      const delta = currentY - lastY;
+
+      setIsScrolled(currentY > 20);
+
+      if (currentY <= 80 || isOpenRef.current || servicesOpenRef.current) {
+        setIsVisible(true);
+        lastScrollYRef.current = currentY;
+      } else if (delta > 8) {
+        setIsVisible(false);
+        lastScrollYRef.current = currentY;
+      } else if (delta < -8) {
+        setIsVisible(true);
+        lastScrollYRef.current = currentY;
+      }
+
+      ticking = false;
     };
-    handleScroll();
+
+    const handleScroll = () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateOnScroll);
+        ticking = true;
+      }
+    };
+
+    lastScrollYRef.current = Math.max(0, window.scrollY);
+    setIsScrolled(lastScrollYRef.current > 20);
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Close menus on path change
+  // Close menus and reveal navbar on path change
   useEffect(() => {
     setIsOpen(false);
     setServicesOpen(false);
     setMobileServicesOpen(false);
+    setIsVisible(true);
+    lastScrollYRef.current = 0;
   }, [pathname]);
 
   // Close dropdown on outside click
@@ -101,14 +145,16 @@ export default function Navbar() {
   }, [isOpen]);
 
   const whatsappUrl = `https://wa.me/94718401434?text=${encodeURIComponent(
-    'Hello Lt. Col. Lakshman Gunathilaka, I would like to inquire about counseling / training sessions.'
+    'Hello M.D. Lakshman Gunathilaka, I would like to inquire about counseling / training sessions.'
   )}`;
 
   return (
     <>
       {/* MAIN STICKY NAVIGATION (Streamlined Executive Dark Theme) */}
       <header 
-        className={`sticky top-0 z-40 transition-all duration-300 bg-[#07111E]/95 backdrop-blur-md text-white ${
+        className={`sticky top-0 z-40 transition-all duration-300 ease-in-out will-change-transform bg-[#07111E]/95 backdrop-blur-md text-white ${
+          isVisible ? 'translate-y-0' : '-translate-y-full pointer-events-none'
+        } ${
           isScrolled 
             ? 'shadow-2xl border-b border-amber-400/25 py-3' 
             : 'shadow-lg border-b border-white/10 py-4'
@@ -118,27 +164,24 @@ export default function Navbar() {
           
           {/* Logo & Identity */}
           <Link href="/" className="flex items-center gap-3 group flex-shrink-0">
-            <div className="w-11 h-11 rounded-full overflow-hidden border border-slate-700 bg-slate-900 shadow-md flex-shrink-0 flex items-center justify-center">
+            <div className="h-10 sm:h-11 w-auto flex-shrink-0 flex items-center justify-center">
               <img 
-                src="/images/lakshman-avatar.png" 
-                alt="Lt. Col. Lakshman Gunathilaka"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                onError={(e) => {
-                  (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
-                }}
+                src="/images/ssi-logo.png" 
+                alt="Success Seekers International"
+                className="h-full w-auto object-contain drop-shadow-[0_2px_8px_rgba(239,38,45,0.25)] group-hover:scale-105 transition-transform duration-300"
               />
             </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <span className="font-serif font-bold tracking-tight text-base sm:text-lg text-white group-hover:text-amber-400 transition-colors leading-tight">
-                  LAKSHMAN GUNATHILAKA
+            <div className="flex flex-col justify-center">
+              <div className="flex items-baseline gap-1.5 leading-none">
+                <span className="font-serif font-bold tracking-tight text-sm sm:text-base xl:text-[17px] text-white group-hover:text-slate-100 transition-colors whitespace-nowrap">
+                  Success Seekers
                 </span>
-                <span className="bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-black text-[10px] px-1.5 py-0.5 rounded uppercase tracking-wider shadow-xs">
-                  Lt. Col
+                <span className="font-serif font-bold tracking-tight text-sm sm:text-base xl:text-[17px] text-red-500 group-hover:text-red-400 transition-colors whitespace-nowrap">
+                  International
                 </span>
               </div>
-              <p className="text-[11px] font-medium text-slate-300 leading-tight mt-0.5">
-                Senior Psychological Counselor • National Trainer
+              <p className="text-[12px] sm:text-[13px] font-medium text-slate-300/90 tracking-wide leading-tight mt-1 whitespace-nowrap">
+                Your Training Solution &amp; Consultation
               </p>
             </div>
           </Link>
@@ -196,15 +239,15 @@ export default function Navbar() {
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     exit={{ opacity: 0, y: 10, scale: 0.98 }}
                     transition={{ duration: 0.18 }}
-                    className="absolute top-full left-0 mt-2 w-96 bg-white rounded-2xl shadow-2xl border border-slate-200/80 p-3 text-slate-800 z-50 overflow-hidden"
+                    className="absolute top-full left-0 mt-2 w-[26rem] bg-white rounded-2xl shadow-2xl border border-slate-200/80 p-3 text-slate-800 z-50 overflow-hidden"
                   >
                     <div className="px-3 py-2 border-b border-slate-100 flex items-center justify-between">
-                      <span className="text-[11px] font-bold tracking-wider text-slate-400 uppercase">
+                      <span className="text-[13px] font-bold tracking-wider text-slate-400 uppercase">
                         Areas of Expertise
                       </span>
                       <Link 
                         href="/services"
-                        className="text-[11px] font-semibold text-amber-600 hover:text-amber-700 hover:underline"
+                        className="text-[13px] font-semibold text-amber-600 hover:text-amber-700 hover:underline"
                         onClick={() => setServicesOpen(false)}
                       >
                         All Programs →
@@ -229,11 +272,11 @@ export default function Navbar() {
                                 <h4 className="text-xs font-bold text-slate-900 group-hover:text-blue-900 transition leading-snug">
                                   {item.title}
                                 </h4>
-                                <span className="text-[9px] font-semibold text-slate-500 bg-slate-100 px-1.5 py-0.5 rounded">
+                                <span className="text-[11px] font-semibold text-slate-500 bg-slate-100 px-1.5 py-0.5 rounded">
                                   {item.tag}
                                 </span>
                               </div>
-                              <p className="text-[11px] text-slate-500 leading-tight mt-0.5 line-clamp-1">
+                              <p className="text-[13px] text-slate-500 leading-tight mt-0.5 line-clamp-1">
                                 {item.desc}
                               </p>
                             </div>
@@ -243,11 +286,11 @@ export default function Navbar() {
                     </div>
 
                     <div className="pt-2 border-t border-slate-100 bg-slate-50/70 -mx-3 -mb-3 p-3 flex items-center justify-between text-xs">
-                      <span className="text-slate-500 text-[11px]">Institutional & Personal</span>
+                      <span className="text-slate-500 text-[13px]">Institutional & Personal</span>
                       <Link
                         href="/quotation"
                         onClick={() => setServicesOpen(false)}
-                        className="text-amber-600 font-bold hover:underline flex items-center gap-1 text-[11px]"
+                        className="text-amber-600 font-bold hover:underline flex items-center gap-1 text-[13px]"
                       >
                         <Calculator className="w-3 h-3" />
                         <span>Instant Quotation</span>
@@ -289,34 +332,30 @@ export default function Navbar() {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-1.5 font-semibold text-xs px-3 py-2 rounded-xl transition bg-emerald-600 hover:bg-emerald-500 text-white shadow-xs active:scale-95"
+                className="flex items-center gap-1.5 font-semibold text-xs px-3 py-2 rounded-xl transition bg-emerald-600 hover:bg-emerald-500 text-white shadow-xs active:scale-95 whitespace-nowrap"
                 title="Chat on WhatsApp"
               >
-                <MessageCircle className="w-3.5 h-3.5 fill-white text-emerald-600" />
+                <MessageCircle className="w-4 h-4 fill-white text-emerald-600" />
                 <span>WhatsApp</span>
               </a>
 
               {/* Instant Quote (Clean Compact CTA) */}
               <Link
                 href="/quotation"
-                className="hidden xl:flex items-center gap-1.5 font-semibold text-xs px-3 py-2 rounded-xl transition border border-amber-400/40 bg-white/10 text-amber-300 hover:bg-white/20 shadow-xs"
+                className="hidden xl:flex items-center gap-1.5 font-semibold text-xs px-3 py-2 rounded-xl transition border border-amber-400/40 bg-white/10 text-amber-300 hover:bg-white/20 shadow-xs whitespace-nowrap"
                 title="Official Cost Estimator"
               >
-                <Calculator className="w-3.5 h-3.5 text-amber-400" />
+                <Calculator className="w-4 h-4 text-amber-400" />
                 <span>Instant Quote</span>
               </Link>
 
               {/* Book Session (Primary Highlight CTA) */}
               <Link
                 href="/booking"
-                className="group relative flex items-center gap-1.5 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs px-4 py-2 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 active:scale-95"
+                className="group relative flex items-center gap-1.5 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs px-4 py-2 rounded-xl shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 active:scale-95 whitespace-nowrap"
               >
-                <Calendar className="w-3.5 h-3.5 text-slate-950" />
+                <Calendar className="w-4 h-4 text-slate-950" />
                 <span>Book Session</span>
-                <span className="relative flex h-2 w-2 ml-0.5">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-slate-950 opacity-50" />
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-slate-950" />
-                </span>
               </Link>
             </div>
           </nav>
@@ -369,29 +408,22 @@ export default function Navbar() {
             >
               {/* Drawer Header */}
               <div className="p-4 bg-gradient-to-r from-[#07111E] to-[#0B192C] text-white flex items-center justify-between border-b border-slate-800">
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full overflow-hidden border border-slate-700 bg-slate-900">
+                <div className="flex items-center gap-2.5">
+                  <div className="h-9 w-auto flex-shrink-0 flex items-center justify-center">
                     <img 
-                      src="/images/lakshman-avatar.png" 
-                      alt="Lakshman Gunathilaka"
-                      className="w-full h-full object-cover"
-                      onError={(e) => {
-                        (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
-                      }}
+                      src="/images/ssi-logo.png" 
+                      alt="Success Seekers International"
+                      className="h-full w-auto object-contain"
                     />
                   </div>
                   <div>
-                    <h3 className="font-serif font-bold text-sm tracking-tight text-white leading-tight">
-                      LAKSHMAN GUNATHILAKA
+                    <h3 className="font-serif font-bold text-sm tracking-tight leading-tight">
+                      <span className="text-white">Success Seekers </span>
+                      <span className="text-red-500">International</span>
                     </h3>
-                    <div className="flex items-center gap-1.5 mt-0.5">
-                      <span className="bg-amber-500 text-slate-950 text-[9px] font-black px-1 rounded uppercase">
-                        Lt. Col
-                      </span>
-                      <span className="text-[10px] text-slate-300">
-                        Senior Psychological Counselor
-                      </span>
-                    </div>
+                    <p className="text-[12px] text-slate-300 leading-tight mt-0.5">
+                      Your Training Solution &amp; Consultation
+                    </p>
                   </div>
                 </div>
 
@@ -439,7 +471,7 @@ export default function Navbar() {
                     >
                       <div className="flex items-center gap-2">
                         <span>Services & Programs</span>
-                        <span className="text-[10px] bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded-full font-bold">
+                        <span className="text-[12px] bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded-full font-bold">
                           4 Areas
                         </span>
                       </div>
@@ -460,7 +492,7 @@ export default function Navbar() {
                               <Icon className="w-4 h-4 text-amber-600 mt-0.5 flex-shrink-0" />
                               <div>
                                 <div className="font-semibold text-slate-900">{item.title}</div>
-                                <div className="text-[10px] text-slate-500 line-clamp-1">{item.desc}</div>
+                                <div className="text-[12px] text-slate-500 line-clamp-1">{item.desc}</div>
                               </div>
                             </Link>
                           );
@@ -522,7 +554,7 @@ export default function Navbar() {
 
                 {/* Direct Contact Options */}
                 <div className="pt-3 border-t border-slate-100 space-y-2">
-                  <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider px-1">
+                  <div className="text-[13px] font-bold text-slate-400 uppercase tracking-wider px-1">
                     Direct Contact Channels
                   </div>
 
@@ -567,7 +599,7 @@ export default function Navbar() {
                     <ShieldCheck className="w-3.5 h-3.5 text-amber-600" />
                     <span>Professional Ethics & Privacy Guaranteed</span>
                   </div>
-                  <p className="text-[10px] text-slate-500 mt-1">
+                  <p className="text-[12px] text-slate-500 mt-1">
                     National Cadet Corps (NCC) • Ministry of Education In-Service Advisor
                   </p>
                 </div>

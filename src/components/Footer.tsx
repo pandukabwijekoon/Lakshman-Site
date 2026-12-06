@@ -36,7 +36,7 @@ export default function Footer() {
   };
 
   const whatsappUrl = `https://wa.me/94718401434?text=${encodeURIComponent(
-    'Hello Lt. Col. Lakshman Gunathilaka, I would like to inquire regarding a consultation / training session.'
+    'Hello M.D. Lakshman Gunathilaka, I would like to inquire regarding a consultation / training session.'
   )}`;
 
   return (
@@ -99,33 +99,30 @@ export default function Footer() {
           {/* Column 1: Identity & Credentials (lg:col-span-4) */}
           <div className="lg:col-span-4 space-y-4">
             <Link href="/" className="flex items-center gap-3 group">
-              <div className="w-12 h-12 rounded-full overflow-hidden border border-slate-700 bg-slate-900 shadow-md flex-shrink-0">
+              <div className="h-12 w-auto flex-shrink-0 flex items-center justify-center">
                 <img 
-                  src="/images/lakshman-avatar.png" 
-                  alt="Lt. Col. Lakshman Gunathilaka"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  onError={(e) => {
-                    (e.target as HTMLImageElement).src = '/images/lakshman-portrait.jpg';
-                  }}
+                  src="/images/ssi-logo.png" 
+                  alt="Success Seekers International"
+                  className="h-full w-auto object-contain drop-shadow-[0_2px_8px_rgba(239,38,45,0.25)] group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
               <div>
-                <div className="flex items-center gap-2">
-                  <span className="font-serif font-bold text-white text-base tracking-tight group-hover:text-amber-400 transition">
-                    LAKSHMAN GUNATHILAKA
+                <div className="flex items-baseline gap-1.5 leading-tight">
+                  <span className="font-serif font-bold text-white text-base tracking-tight group-hover:text-slate-100 transition">
+                    Success Seekers
                   </span>
-                  <span className="bg-amber-500 text-slate-950 font-black text-[9px] px-1.5 py-0.2 rounded uppercase">
-                    Lt. Col
+                  <span className="font-serif font-bold text-red-500 text-base tracking-tight group-hover:text-red-400 transition">
+                    International
                   </span>
                 </div>
-                <p className="text-[11px] text-slate-400 font-medium">
-                  M.Ed (Pdn) • Senior Psychological Counselor
+                <p className="text-[13px] text-slate-300 font-medium mt-0.5">
+                  Your Training Solution &amp; Consultation
                 </p>
               </div>
             </Link>
 
             <p className="text-xs text-slate-400 leading-relaxed">
-              Bridging disciplined military precision with deep psychological empathy. Over 28 years of dedicated service shaping students, corporate executives, and armed forces personnel across Sri Lanka.
+              Led by <strong className="text-slate-200">M.D. Lakshman Gunathilaka</strong> (M.Ed, PGDC) — delivering over 28 years of executive corporate training, psychological counseling, and youth leadership excellence across Sri Lanka.
             </p>
 
             {/* Quick Contact Badge */}
@@ -258,7 +255,7 @@ export default function Footer() {
                 <MapPin className="w-4 h-4 text-amber-400 mt-0.5 flex-shrink-0" />
                 <div>
                   <span className="text-white font-semibold block">Official Designation Office</span>
-                  <span className="text-[11px] text-slate-400">{PROFILE_DATA.personal.officialAddress}</span>
+                  <span className="text-[13px] text-slate-400">{PROFILE_DATA.personal.officialAddress}</span>
                 </div>
               </div>
 
@@ -266,7 +263,7 @@ export default function Footer() {
                 <Building2 className="w-4 h-4 text-amber-400 mt-0.5 flex-shrink-0" />
                 <div>
                   <span className="text-white font-semibold block">Consultation Center</span>
-                  <span className="text-[11px] text-slate-400">{PROFILE_DATA.personal.address}</span>
+                  <span className="text-[13px] text-slate-400">{PROFILE_DATA.personal.address}</span>
                 </div>
               </div>
 
@@ -274,13 +271,13 @@ export default function Footer() {
                 <Clock className="w-4 h-4 text-amber-400 mt-0.5 flex-shrink-0" />
                 <div>
                   <span className="text-white font-semibold block">Consultation Hours</span>
-                  <span className="text-[11px] text-slate-400">By Prior Appointment • Mon – Sat</span>
+                  <span className="text-[13px] text-slate-400">By Prior Appointment • Mon – Sat</span>
                 </div>
               </div>
             </div>
 
             <div className="pt-2">
-              <span className="inline-flex items-center gap-1.5 bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg text-[10px] font-bold">
+              <span className="inline-flex items-center gap-1.5 bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 px-2.5 py-1 rounded-lg text-[12px] font-bold">
                 <ShieldCheck className="w-3 h-3" />
                 <span>100% Confidential Support Guaranteed</span>
               </span>
@@ -295,16 +292,19 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
           
           <div className="flex items-center gap-2 text-center sm:text-left">
-            <span className="text-[11px]">
-              © {currentYear} Lt. Col. M.D. Lakshman Gunathilaka. All rights reserved.
+            <span className="text-[13px]">
+              © {currentYear} Success Seekers International • M.D. Lakshman Gunathilaka. All rights reserved.
             </span>
           </div>
 
-          <div className="flex items-center gap-4 text-[11px]">
-            <span>Ministry of Education National Trainer</span>
-            <span>•</span>
-            <span>National Cadet Corps (NCC)</span>
-            <span>•</span>
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-3 text-[12px]">
+            <div className="inline-flex items-center gap-1.5 text-slate-400">
+              <span>Designed &amp; Developed by</span>
+              <span className="font-semibold tracking-wider uppercase text-amber-400/90 hover:text-amber-300 transition-colors">
+                ZORA SOLUTIONS
+              </span>
+            </div>
+            <span className="text-slate-600 hidden sm:inline">•</span>
             <button
               onClick={scrollToTop}
               className="p-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300 hover:text-amber-400 transition flex items-center gap-1 cursor-pointer"

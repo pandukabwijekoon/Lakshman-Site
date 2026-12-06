@@ -43,7 +43,7 @@ const SERVICE_METAS: Record<string, {
   stats: string;
 }> = {
   'clinical-counseling': {
-    image: '/images/service-counseling.jpg',
+    image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.16.jpeg',
     tag: '1-on-1 Confidential Practice',
     tagColor: 'bg-emerald-50 text-emerald-800 border-emerald-200',
     badge: '100% Confidential • GTZ Certified',
@@ -55,7 +55,7 @@ const SERVICE_METAS: Record<string, {
     stats: '28+ Years Clinical Depth'
   },
   'corporate-training': {
-    image: '/images/service-corporate.jpg',
+    image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.31 (2).jpeg',
     tag: 'Executive Leadership & Soft Skills',
     tagColor: 'bg-blue-50 text-blue-800 border-blue-200',
     badge: 'MAS, Hayleys & Corporate Groups',
@@ -67,7 +67,7 @@ const SERVICE_METAS: Record<string, {
     stats: '350+ Corporate Workshops'
   },
   'youth-leadership': {
-    image: '/images/service-students.jpg',
+    image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.14.jpeg',
     tag: 'Prefects Guild & Youth Development',
     tagColor: 'bg-amber-50 text-amber-900 border-amber-200',
     badge: '120+ Premier National Colleges',
@@ -79,7 +79,7 @@ const SERVICE_METAS: Record<string, {
     stats: '120+ National Schools'
   },
   'public-administration': {
-    image: '/images/service-public-admin.jpg',
+    image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.28.jpeg',
     tag: 'Public Sector & State Governance',
     tagColor: 'bg-indigo-50 text-indigo-800 border-indigo-200',
     badge: 'Ministry of Education & Audit Dept',
@@ -129,7 +129,7 @@ export default function ServicesPage() {
               {/* Quick Jump Action Pills */}
               <ScrollReveal direction="up" delay={0.24}>
                 <div className="space-y-2 pt-0.5">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block font-mono">
+                  <span className="text-[13px] font-bold uppercase tracking-wider text-slate-400 block font-mono">
                     Direct Areas of Engagement:
                   </span>
                   <div className="flex flex-wrap gap-2 text-xs">
@@ -212,8 +212,8 @@ export default function ServicesPage() {
                   {/* Main Spotlight Card */}
                   <div className="relative rounded-2xl overflow-hidden border border-amber-400/35 shadow-2xl bg-slate-900 aspect-[16/11] flex flex-col justify-end">
                     <img 
-                      src="/images/services-hero-masterclass.jpg" 
-                      alt="Lt. Col. M.D. Lakshman Gunathilaka conducting executive masterclass" 
+                      src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.26.jpeg" 
+                      alt="M.D. Lakshman Gunathilaka conducting executive masterclass" 
                       className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" 
                     />
                     
@@ -221,18 +221,17 @@ export default function ServicesPage() {
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/35 to-transparent" />
 
                     {/* Top Status Pill */}
-                    <div className="absolute top-2.5 right-2.5 bg-slate-950/85 backdrop-blur-md border border-white/15 text-white text-[9px] font-mono uppercase font-bold px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-md">
-                      <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                    <div className="absolute top-2.5 right-2.5 bg-slate-950/85 backdrop-blur-md border border-white/15 text-white text-[11px] font-mono uppercase font-bold px-2.5 py-1 rounded-full flex items-center gap-1.5 shadow-md">
                       <span>Live Masterclass Active</span>
                     </div>
 
                     {/* Bottom Floating Plaque */}
                     <div className="relative z-10 m-2.5 p-3 rounded-xl bg-slate-950/85 backdrop-blur-md border border-white/10 text-white space-y-1 shadow-lg">
                       <div className="flex items-center justify-between">
-                        <span className="text-[10px] font-mono uppercase font-bold tracking-wider text-amber-300">
+                        <span className="text-[12px] font-mono uppercase font-bold tracking-wider text-amber-300">
                           Executive Training Arena
                         </span>
-                        <span className="text-[10px] text-emerald-400 font-semibold flex items-center gap-1">
+                        <span className="text-[12px] text-emerald-400 font-semibold flex items-center gap-1">
                           <ShieldCheck className="w-3 h-3" />
                           <span>MOE & SLIPC Verified</span>
                         </span>
@@ -240,7 +239,7 @@ export default function ServicesPage() {
                       <p className="text-xs sm:text-sm font-serif font-bold text-white leading-tight">
                         Leadership, Counseling & Institutional Capacity Building
                       </p>
-                      <p className="text-[10px] text-slate-300 leading-tight">
+                      <p className="text-[12px] text-slate-300 leading-tight">
                         Interactive on-site bootcamps & confidential clinical programs island-wide
                       </p>
                     </div>
@@ -300,20 +299,20 @@ export default function ServicesPage() {
                         alt={service.title}
                         className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                         onError={(e) => {
-                          (e.target as HTMLImageElement).src = '/images/action-consultation-main.jpg';
+                          (e.target as HTMLImageElement).src = '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.24.jpeg';
                         }}
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
 
                       {/* Top Floating Badge */}
-                      <div className="absolute top-4 left-4 flex items-center gap-2 bg-slate-900/90 backdrop-blur-md text-amber-400 border border-amber-400/40 text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-xl shadow-lg">
+                      <div className="absolute top-4 left-4 flex items-center gap-2 bg-slate-900/90 backdrop-blur-md text-amber-400 border border-amber-400/40 text-[12px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-xl shadow-lg">
                         <ServiceIcon className="w-3.5 h-3.5 text-amber-400" />
                         <span>{meta.tag}</span>
                       </div>
 
                       {/* Bottom Floating Info Plaque */}
                       <div className="absolute bottom-4 inset-x-4 p-4 rounded-2xl bg-slate-900/90 backdrop-blur-md border border-white/10 text-white space-y-1">
-                        <span className={`text-[10px] font-bold px-2 py-0.5 rounded-md inline-block uppercase tracking-wider ${meta.badgeBg}`}>
+                        <span className={`text-[12px] font-bold px-2 py-0.5 rounded-md inline-block uppercase tracking-wider ${meta.badgeBg}`}>
                           {meta.badge}
                         </span>
                         <p className="text-xs text-amber-300 font-mono font-bold mt-1">
@@ -326,7 +325,7 @@ export default function ServicesPage() {
                     <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between space-y-5">
                       <div className="space-y-3">
                         <div className="flex items-center gap-2">
-                          <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400 bg-slate-100 px-2 py-0.5 rounded-md">
+                          <span className="text-[12px] font-mono font-bold uppercase tracking-wider text-slate-400 bg-slate-100 px-2 py-0.5 rounded-md">
                             Program ID: #{service.id}
                           </span>
                         </div>
@@ -376,7 +375,7 @@ export default function ServicesPage() {
                           <h4 className="font-bold text-slate-900 text-xs uppercase tracking-wider font-mono">
                             Delivery Specs
                           </h4>
-                          <span className="text-[10px] text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+                          <span className="text-[12px] text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
                             Verified Track
                           </span>
                         </div>
@@ -385,7 +384,7 @@ export default function ServicesPage() {
                           <div className="flex items-start gap-2.5 text-slate-700">
                             <Clock className="w-4 h-4 text-amber-600 flex-shrink-0 mt-0.5" />
                             <div>
-                              <span className="text-slate-400 block text-[10px] font-mono">Standard Duration:</span>
+                              <span className="text-slate-400 block text-[12px] font-mono">Standard Duration:</span>
                               <span className="font-bold text-slate-900">{service.duration}</span>
                             </div>
                           </div>
@@ -393,8 +392,8 @@ export default function ServicesPage() {
                           <div className="flex items-start gap-2.5 text-slate-700">
                             <MapPin className="w-4 h-4 text-blue-700 flex-shrink-0 mt-0.5" />
                             <div>
-                              <span className="text-slate-400 block text-[10px] font-mono">Available Venues:</span>
-                              <span className="font-semibold text-slate-800 text-[11px] block leading-tight">
+                              <span className="text-slate-400 block text-[12px] font-mono">Available Venues:</span>
+                              <span className="font-semibold text-slate-800 text-[13px] block leading-tight">
                                 {meta.locationOptions.join(' • ')}
                               </span>
                             </div>
@@ -403,7 +402,7 @@ export default function ServicesPage() {
                           <div className="flex items-start gap-2.5 text-slate-700">
                             <ShieldCheck className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
                             <div>
-                              <span className="text-slate-400 block text-[10px] font-mono">Certification:</span>
+                              <span className="text-slate-400 block text-[12px] font-mono">Certification:</span>
                               <span className="font-semibold text-slate-900">Certificate of Completion (Optional)</span>
                             </div>
                           </div>
@@ -411,7 +410,7 @@ export default function ServicesPage() {
                           <div className="flex items-start gap-2.5 text-slate-700">
                             <BookOpen className="w-4 h-4 text-indigo-700 flex-shrink-0 mt-0.5" />
                             <div>
-                              <span className="text-slate-400 block text-[10px] font-mono">Curriculum Basis:</span>
+                              <span className="text-slate-400 block text-[12px] font-mono">Curriculum Basis:</span>
                               <span className="font-semibold text-slate-900">MOE National Manual Standards</span>
                             </div>
                           </div>
@@ -474,7 +473,7 @@ export default function ServicesPage() {
                 <span className="w-7 h-7 rounded-lg bg-amber-500/20 border border-amber-500/40 text-amber-400 font-mono text-xs font-bold flex items-center justify-center">01</span>
                 <span className="text-xs font-bold tracking-wide uppercase text-amber-300">Phase 01: Diagnostic Discovery</span>
               </div>
-              <ArrowRight className="w-4 h-4 text-amber-400/60 animate-pulse" />
+              <ArrowRight className="w-4 h-4 text-amber-400/60" />
             </div>
 
             <div className="flex items-center justify-between bg-slate-900/60 border border-blue-500/20 rounded-2xl px-5 py-3">
@@ -482,7 +481,7 @@ export default function ServicesPage() {
                 <span className="w-7 h-7 rounded-lg bg-blue-500/20 border border-blue-500/40 text-blue-400 font-mono text-xs font-bold flex items-center justify-center">02</span>
                 <span className="text-xs font-bold tracking-wide uppercase text-blue-300">Phase 02: Tactical Discipline</span>
               </div>
-              <ArrowRight className="w-4 h-4 text-blue-400/60 animate-pulse" />
+              <ArrowRight className="w-4 h-4 text-blue-400/60" />
             </div>
 
             <div className="flex items-center justify-between bg-slate-900/60 border border-emerald-500/20 rounded-2xl px-5 py-3">
@@ -507,7 +506,7 @@ export default function ServicesPage() {
                     <div className="w-12 h-12 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-400 flex items-center justify-center font-bold shadow-inner">
                       <Brain className="w-6 h-6" />
                     </div>
-                    <span className="px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-[11px] font-mono font-bold uppercase tracking-wider">
+                    <span className="px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-[13px] font-mono font-bold uppercase tracking-wider">
                       Stage 01 • CBT & Psychology
                     </span>
                   </div>
@@ -541,7 +540,7 @@ export default function ServicesPage() {
                   </div>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-[11px]">
+                <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-[13px]">
                   <span className="text-slate-400 uppercase tracking-wider font-semibold">Stage Output</span>
                   <span className="px-2.5 py-1 rounded-md bg-amber-500/15 text-amber-300 font-medium border border-amber-500/30">
                     Psychological Baseline Audit
@@ -561,7 +560,7 @@ export default function ServicesPage() {
                     <div className="w-12 h-12 rounded-2xl bg-blue-500/10 border border-blue-500/30 text-blue-400 flex items-center justify-center font-bold shadow-inner">
                       <ShieldCheck className="w-6 h-6" />
                     </div>
-                    <span className="px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-[11px] font-mono font-bold uppercase tracking-wider">
+                    <span className="px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-[13px] font-mono font-bold uppercase tracking-wider">
                       Stage 02 • NCC Officer Protocol
                     </span>
                   </div>
@@ -595,7 +594,7 @@ export default function ServicesPage() {
                   </div>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-[11px]">
+                <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-[13px]">
                   <span className="text-slate-400 uppercase tracking-wider font-semibold">Stage Output</span>
                   <span className="px-2.5 py-1 rounded-md bg-blue-500/15 text-blue-300 font-medium border border-blue-500/30">
                     Decisional Composure under Stress
@@ -615,7 +614,7 @@ export default function ServicesPage() {
                     <div className="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center font-bold shadow-inner">
                       <TrendingUp className="w-6 h-6" />
                     </div>
-                    <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[11px] font-mono font-bold uppercase tracking-wider">
+                    <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[13px] font-mono font-bold uppercase tracking-wider">
                       Stage 03 • Institutional Impact
                     </span>
                   </div>
@@ -649,7 +648,7 @@ export default function ServicesPage() {
                   </div>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-[11px]">
+                <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-[13px]">
                   <span className="text-slate-400 uppercase tracking-wider font-semibold">Stage Output</span>
                   <span className="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 font-medium border border-emerald-500/30">
                     Institutionalized Cultural Shift

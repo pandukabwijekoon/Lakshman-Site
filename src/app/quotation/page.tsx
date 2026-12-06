@@ -71,12 +71,11 @@ export default function QuotationPage() {
 
                   <div className="flex items-center justify-between border-b border-white/10 pb-3">
                     <div className="flex items-center gap-2">
-                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
-                      <span className="text-[11px] font-mono uppercase tracking-widest text-amber-300 font-bold">
+                      <span className="text-[13px] font-mono uppercase tracking-widest text-amber-300 font-bold">
                         Procurement Protocol
                       </span>
                     </div>
-                    <span className="text-[10px] bg-white/10 px-2 py-0.5 rounded font-mono text-slate-300 border border-white/10">
+                    <span className="text-[12px] bg-white/10 px-2 py-0.5 rounded font-mono text-slate-300 border border-white/10">
                       Tender Ready
                     </span>
                   </div>
@@ -110,7 +109,7 @@ export default function QuotationPage() {
                     </div>
                   </div>
 
-                  <div className="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                  <div className="pt-3 border-t border-white/10 flex items-center justify-between text-[13px] text-slate-400">
                     <span>Currency: <strong>LKR (Nett Payable)</strong></span>
                     <span className="text-emerald-400 font-semibold">Zero Hidden Surcharges</span>
                   </div>

@@ -122,191 +122,278 @@ export default function GalleryPage() {
 
   const galleryEvents: GalleryEvent[] = [
     {
-      id: 'mas-shadowline',
-      title: 'Management & Team Leaders Synergy Bootcamp',
+      id: 'mas-athena-leadership',
+      title: 'MAS Athena Executive & Team Synergy Bootcamp',
       category: 'corporate',
-      organization: 'MAS Holdings (Shadow Line & Contourline)',
-      location: 'Katunayake & Biyagama',
+      organization: 'MAS Holdings — MAS Athena',
+      location: 'Thulhiriya & Western Province',
       participants: '350+ Leaders',
-      description: 'High-impact emotional intelligence and supervisory soft skills training for manufacturing supervisors and senior production managers.',
+      description: 'High-impact emotional intelligence, workplace motivation, and supervisory soft skills program conducted for MAS Athena manufacturing and management teams.',
       tag: 'Corporate Excellence',
-      impactChip: '350+ Leaders Empowered',
-      image: '/images/gallery-corporate-retreat.jpg',
-      aspect: 'aspect-[16/10]'
+      impactChip: 'MAS Athena Official Program',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.31 (2).jpeg',
+      aspect: 'aspect-[4/3]'
     },
     {
-      id: 'national-audit-2025',
-      title: 'Executive Staff Soft Skills & Performance Program',
+      id: 'executive-soft-skills-keynote',
+      title: 'Executive Soft Skills & Behavioral Mastery',
+      category: 'corporate',
+      organization: 'MAS Holdings & Corporate Partners',
+      location: 'Corporate Training Auditorium',
+      participants: 'Managers & Team Leaders',
+      description: 'Interactive auditorium coaching focused on decisive leadership, interpersonal communication, and high-trust workplace culture.',
+      tag: 'Leadership Coaching',
+      impactChip: 'High-Impact Corporate Keynote',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.26.jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'outdoor-team-synergy',
+      title: 'Outdoor Team Synergy & Collaborative Strategy',
+      category: 'corporate',
+      organization: 'Corporate Leadership Retreat',
+      location: 'Outdoor Training Grounds',
+      participants: 'Cross-Functional Teams',
+      description: 'Hands-on experiential team-building challenges designed to break silos, sharpen coordination under pressure, and strengthen collective trust.',
+      tag: 'Experiential Training',
+      impactChip: 'Action-Based Team Cohesion',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.13.jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'public-sector-auditorium',
+      title: 'Executive Staff Soft Skills & Performance Seminar',
       category: 'government',
-      organization: 'National Audit Department',
+      organization: 'National Audit Dept & Public Sector Institutions',
       year: '2025',
       location: 'Colombo & Regional Auditoriums',
-      participants: 'Auditing Officers & Executives',
-      description: 'Strengthening behavioral communication, professional ethics, and organizational stress management across national audit teams.',
+      participants: 'Officers & Executives',
+      description: 'Strengthening behavioral communication, professional ethics, and organizational stress management across public administration teams.',
       tag: 'Public Administration',
-      impactChip: 'State Governance & Behavioral Ethics',
-      image: '/images/gallery-public-admin-induction.jpg',
+      impactChip: 'State Governance & Ethics',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.24.jpeg',
       aspect: 'aspect-[4/3]'
     },
     {
-      id: 'royal-college-prefects',
-      title: 'Prefects Guild Leadership & Character Development',
+      id: 'outdoor-leadership-circle',
+      title: 'Outdoor Leadership & Character Development Circle',
       category: 'schools',
-      organization: 'Royal College, Colombo',
-      location: 'Colombo 07',
-      participants: 'Senior Prefects & Stewards',
-      description: 'Intensive protocol, crisis handling, peer mediation, and values-based leadership training for Sri Lanka’s premier student governing body.',
-      tag: 'School Leaders',
-      impactChip: 'Premier Student Governance Protocol',
-      image: '/images/gallery-prefects-camp.jpg',
+      organization: 'Premier National Schools & Youth Leaders',
+      location: 'Kandy & Islandwide Camps',
+      participants: 'Student Prefects & Youth',
+      description: 'Reflective outdoor mentoring circle cultivating self-discipline, values-based leadership, and emotional maturity among emerging leaders.',
+      tag: 'Youth Leadership',
+      impactChip: 'Values-Based Mentoring',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.14.jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'keynote-advisory-briefing',
+      title: 'Keynote Address & Psychosocial Advisory Briefing',
+      category: 'government',
+      organization: 'Ministry of Education (MOE) & National Forums',
+      location: 'National Training Centers',
+      participants: 'Principals, Advisors & Officers',
+      description: 'Structured policy and psychosocial intervention briefing grounded in 28+ years of clinical and educational advisory leadership.',
+      tag: 'National Advisory',
+      impactChip: 'MOE In-Service Advisory',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.27.jpeg',
       aspect: 'aspect-[3/4]'
     },
     {
-      id: 'ananda-college-leadership',
-      title: 'Student Leaders Personality & Public Speaking Retreat',
-      category: 'schools',
-      organization: 'Ananda College, Colombo',
-      location: 'Colombo',
-      participants: '200+ Student Leaders',
-      description: 'Empowering young leaders with decisiveness, ethical decision-making, and high emotional resilience under pressure.',
-      tag: 'School Leaders',
-      impactChip: '200+ Student Leaders Fortified',
-      image: '/images/gallery-prefects-camp.jpg',
-      aspect: 'aspect-[4/5]'
-    },
-    {
-      id: 'dharmaraja-vidyartha',
-      title: 'Leadership & Moral Resilience Camps',
-      category: 'schools',
-      organization: 'Dharmaraja College & Vidyartha College',
-      location: 'Kandy',
-      participants: 'Prefects & Cadet Officers',
-      description: 'Combining local cultural ethos with rigorous team synchronization and psychological coping mechanisms.',
-      tag: 'Central Province',
-      impactChip: 'Cadet-Prefect Synergy Integration',
-      image: '/images/gallery-prefects-camp.jpg',
-      aspect: 'aspect-square'
-    },
-    {
-      id: 'sleas-induction',
-      title: 'Sri Lanka Education Administrative Service Capacity Building',
-      category: 'government',
-      organization: 'Ministry of Education (SLEAS & Principal Service)',
-      year: '2015 & 2019',
-      location: 'Islandwide Centers',
-      participants: 'Education Administrators & Principals',
-      description: 'Master training for educational directors, developing administrative soft skills and empathetic school oversight.',
-      tag: 'National Policy',
-      impactChip: 'SLEAS Directors & Principals Mentored',
-      image: '/images/gallery-public-admin-induction.jpg',
-      aspect: 'aspect-[16/9]'
-    },
-    {
-      id: 'graduate-inductions',
-      title: 'Pre-Service Orientation & Mindset Transformation',
-      category: 'government',
-      organization: 'Government Sector Newly Inducted Graduates',
-      year: '2006, 2009, 2015, 2019, 2022, 2023',
-      location: 'National Youth Centers',
-      participants: '15,000+ Young Professionals',
-      description: 'Comprehensive psychological transition from university academic life to disciplined public service and community stewardship.',
-      tag: 'Youth Induction',
-      impactChip: '15,000+ Young Professionals Inducted',
-      image: '/images/gallery-public-admin-induction.jpg',
+      id: 'empathy-counseling-circle',
+      title: 'Emotional Intelligence & Peer Empathy Workshop',
+      category: 'humanitarian',
+      organization: 'Psychosocial Wellness & Support Initiative',
+      location: 'Regional Training Hall',
+      participants: '150+ Participants',
+      description: 'Guided emotional connection and active listening exercises promoting psychological safety, empathy, and mutual support.',
+      tag: 'Psychosocial Care',
+      impactChip: 'Deep Empathy & Trust Building',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.16.jpeg',
       aspect: 'aspect-[4/3]'
     },
     {
-      id: 'sanasa-insurance',
-      title: 'Mindset Mastery & Strategic Customer Empathy',
+      id: 'change-management-seminar',
+      title: 'Mindset Transformation & Change Management Seminar',
       category: 'corporate',
-      organization: 'Sanasa Insurance Head Office',
-      location: 'Colombo',
-      participants: 'Corporate Staff & Branch Managers',
-      description: 'Transforming organizational culture through emotional mastery, active listening, and conflict resolution.',
-      tag: 'Financial Services',
-      impactChip: 'Corporate Culture & Empathy Shift',
-      image: '/images/services-hero-masterclass.jpg',
-      aspect: 'aspect-[16/10]'
-    },
-    {
-      id: 'tea-rubber-plantation',
-      title: 'Agricultural & Plantation Officer Empowerment',
-      category: 'government',
-      organization: 'Sri Lanka Tea Board, NIPM & Rubber Development Dept',
-      location: 'Ratnapura, Monaragala, Agalawatta',
-      participants: 'Field Officers & Planters',
-      description: 'Ground-level human resource development, labor psychology, and stress reduction for plantation officers.',
-      tag: 'Plantation Sector',
-      impactChip: 'Plantation HR & Psychology Reform',
-      image: '/images/gallery-public-admin-induction.jpg',
-      aspect: 'aspect-[3/4]'
-    },
-    {
-      id: 'tsunami-crisis-support',
-      title: 'Post-Tsunami Child & Community Psychosocial Rehabilitation',
-      category: 'humanitarian',
-      organization: 'Schools in Ambalangoda Education Zone',
-      year: '2004 - 2005',
-      location: 'Galle Coastal Belt',
-      participants: 'Principals, Teachers & Students',
-      description: 'Pioneering GTZ-backed trauma counseling camp directly addressing severe grief, panic, and displacement following the disaster.',
-      tag: 'Disaster Relief',
-      impactChip: 'GTZ-Backed Coastal Trauma Relief',
-      image: '/images/gallery-military-counseling.jpg',
+      organization: 'Corporate & Institutional Staff',
+      location: 'Main Conference Auditorium',
+      participants: '200+ Staff Members',
+      description: 'Full-hall multimedia session guiding teams through adaptive change management, positive mindset shifts, and resilient performance.',
+      tag: 'Change Leadership',
+      impactChip: 'Adaptive Mindset Mastery',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.28.jpeg',
       aspect: 'aspect-[4/3]'
     },
     {
-      id: 'cancer-hospital-kandy',
-      title: 'Palliative Psychological Care & Patient Support',
-      category: 'humanitarian',
-      organization: 'Cancer Home, General Hospital Kandy',
-      location: 'Kandy',
-      participants: 'Patients & Caregivers',
-      description: 'Empathetic counseling sessions fostering emotional peace, coping fortitude, and familial resilience during critical treatments.',
-      tag: 'Clinical Care',
-      impactChip: 'Palliative Emotional Fortitude',
-      image: '/images/gallery-military-counseling.jpg',
-      aspect: 'aspect-[3/4]'
+      id: 'team-synchronization-challenge',
+      title: 'Team Synchronization & Collective Balance Drill',
+      category: 'schools',
+      organization: 'Prefects Guild & Youth Empowerment Camp',
+      location: 'Outdoor Activity Arena',
+      participants: 'Student & Youth Teams',
+      description: 'Coordinated group movement challenge demonstrating interdependence, mutual accountability, and synchronized decision-making.',
+      tag: 'Team Discipline',
+      impactChip: 'Synchronized Group Execution',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.18.jpeg',
+      aspect: 'aspect-[4/3]'
     },
     {
-      id: 'ranaviru-authority',
-      title: 'Veterans & Senior Citizens Mental Wellness Program',
+      id: 'group-counseling-huddle',
+      title: 'Group Trust & Stress Relief Counseling Session',
       category: 'humanitarian',
-      organization: 'Ranaviru Seva Authority',
-      location: 'Colombo',
-      participants: 'Armed Forces Veterans & Elders',
-      description: 'Dedicated post-service psychological grounding, PTSD alleviation, and social reintegration counseling for disabled war heroes.',
-      tag: 'Veteran Care',
-      impactChip: 'Post-Combat PTSD Reintegration',
-      image: '/images/gallery-military-counseling.jpg',
-      aspect: 'aspect-[4/5]'
+      organization: 'Workplace & Community Mental Wellness',
+      location: 'Training Hall',
+      participants: '180+ Participants',
+      description: 'Experiential group therapy and stress-decompression huddle helping teams release tension and rebuild interpersonal harmony.',
+      tag: 'Mental Wellness',
+      impactChip: 'Stress Relief & Group Support',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.20.jpeg',
+      aspect: 'aspect-[4/3]'
     },
     {
-      id: 'world-vision-roomtoread',
-      title: 'Training of Trainers (TOT) & Child Life Skills',
-      category: 'humanitarian',
-      organization: 'World Vision Sri Lanka & Room to Read',
-      location: 'Islandwide Rural Communities',
-      participants: 'Community Facilitators & Children',
-      description: 'Capacity-building for frontline humanitarian staff in non-violent communication, child protection, and self-esteem building.',
-      tag: 'Global NGOs',
-      impactChip: 'Islandwide Facilitator Capacity',
-      image: '/images/gallery-prefects-camp.jpg',
-      aspect: 'aspect-[16/10]'
+      id: 'outdoor-institutional-briefing',
+      title: 'Institutional Field Orientation & Team Alignment',
+      category: 'government',
+      organization: 'Public & Corporate Sector Inductions',
+      location: 'Training Campus Grounds',
+      participants: 'Newly Inducted Officers',
+      description: 'Structured outdoor orientation aligning newly inducted professionals with institutional discipline, teamwork, and service excellence.',
+      tag: 'Staff Induction',
+      impactChip: 'Structured Field Orientation',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.19.jpeg',
+      aspect: 'aspect-[4/3]'
     },
     {
-      id: 'ncc-police-defense',
-      title: 'Post-Conflict Trauma Counseling for Armed Forces & Police',
+      id: 'circle-unity-exercise',
+      title: 'Interactive Group Cohesion & Unity Exercise',
+      category: 'corporate',
+      organization: 'Corporate Soft Skills Bootcamp',
+      location: 'Indoor Activity Hall',
+      participants: 'Departmental Teams',
+      description: 'High-energy circle exercise fostering unity, communication clarity, and collective problem-solving across organizational levels.',
+      tag: 'Team Cohesion',
+      impactChip: 'Cross-Team Unity & Synergy',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.30 (1).jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'outdoor-reflection-gathering',
+      title: 'Outdoor Debriefing & Reflective Dialogue',
+      category: 'schools',
+      organization: 'Youth & Community Leadership Camp',
+      location: 'Open-Air Campus',
+      participants: '120+ Participants',
+      description: 'Post-activity reflective gathering where participants articulate key leadership takeaways, personal insights, and behavioral commitments.',
+      tag: 'Reflective Learning',
+      impactChip: 'Peer-to-Peer Insights',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.10.jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'experiential-problem-solving',
+      title: 'Experiential Problem-Solving & Team Dynamics',
+      category: 'corporate',
+      organization: 'Manufacturing & Operations Leadership',
+      location: 'Indoor Training Center',
+      participants: 'Operational Teams',
+      description: 'Collaborative floor simulations testing rapid communication, creative troubleshooting, and supportive leadership under time constraints.',
+      tag: 'Problem Solving',
+      impactChip: 'Agile Team Simulations',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.21.jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'field-leadership-drill',
+      title: 'Collaborative Strategy & Field Leadership Drill',
+      category: 'schools',
+      organization: 'Leadership & Resilience Camp',
+      location: 'Outdoor Training Courtyard',
+      participants: 'Team Captains & Leaders',
+      description: 'Strategic grid-navigation exercise building trust, clear verbal guidance, and resilient team leadership in dynamic environments.',
+      tag: 'Strategic Drill',
+      impactChip: 'Applied Field Leadership',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.23.jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'pre-service-team-formation',
+      title: 'Pre-Service Orientation & Outdoor Team Formation',
+      category: 'government',
+      organization: 'Graduate & Public Service Induction',
+      location: 'Regional Training Center',
+      participants: 'Young Professionals',
+      description: 'Dynamic outdoor formation exercises preparing newly recruited staff for disciplined public service and collaborative teamwork.',
+      tag: 'Orientation',
+      impactChip: 'Public Service Readiness',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.29.jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'action-based-field-coaching',
+      title: 'Action-Based Coaching & Live Field Demonstration',
+      category: 'corporate',
+      organization: 'Executive & Supervisory Development',
+      location: 'Outdoor Training Arena',
+      participants: 'Supervisors & Team Leads',
+      description: 'Direct on-ground facilitation demonstrating structured task delegation, observation, and motivational coaching techniques.',
+      tag: 'Live Facilitation',
+      impactChip: 'Hands-On Executive Coaching',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.30 (2).jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'workplace-wellness-energizer',
+      title: 'Workplace Wellness & Active Stress Release',
       category: 'humanitarian',
-      organization: 'National Cadet Corps (NCC) & Police Department',
-      year: '2009',
-      location: 'Training Bases',
-      participants: 'Military Officers & Police Cadets',
-      description: 'Specialized psychological debriefing, decompression, and family reconciliation courses tailored for uniform services.',
-      tag: 'Defense Health',
-      impactChip: 'Uniformed Services Decompression',
-      image: '/images/gallery-military-counseling.jpg',
-      aspect: 'aspect-[3/4]'
+      organization: 'Employee Wellbeing & Resilience Program',
+      location: 'Training Hall',
+      participants: 'Staff & Facilitators',
+      description: 'Energizing psycho-physical movement and mindfulness exercises crafted to reduce occupational burnout and boost morale.',
+      tag: 'Wellbeing',
+      impactChip: 'Burnout Prevention & Energy',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.30.jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'motivational-breakthrough',
+      title: 'Motivational Breakthrough & Collective Commitment',
+      category: 'corporate',
+      organization: 'National Soft Skills & Motivation Summit',
+      location: 'Main Training Hall',
+      participants: '200+ Participants',
+      description: 'High-momentum closing session uniting the entire hall in shared purpose, self-belief, and renewed commitment to excellence.',
+      tag: 'Motivation',
+      impactChip: 'Peak Team Engagement',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.31 (1).jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'psychosocial-circle-debrief',
+      title: 'Circle Dialogue & Psychosocial Debriefing',
+      category: 'humanitarian',
+      organization: 'Counseling & Group Facilitation Program',
+      location: 'Regional Workshop Center',
+      participants: 'Peer Groups & Counselors',
+      description: 'Intimate small-group dialogue fostering openness, emotional articulation, and structured psychological debriefing.',
+      tag: 'Group Counseling',
+      impactChip: 'Safe Dialogue & Healing',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.31.jpeg',
+      aspect: 'aspect-[4/3]'
+    },
+    {
+      id: 'mas-athena-partnership',
+      title: 'MAS Athena Official Training Partnership',
+      category: 'corporate',
+      organization: 'MAS Holdings — MAS Athena',
+      location: 'Thulhiriya, Sri Lanka',
+      participants: 'Corporate Leadership & HR',
+      description: 'Long-standing corporate training collaboration with MAS Athena delivering transformative soft skills and leadership development.',
+      tag: 'Corporate Partner',
+      impactChip: 'Trusted Industry Partner',
+      image: '/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.32.jpeg',
+      aspect: 'aspect-[4/3]'
     }
   ];
 
@@ -322,8 +409,8 @@ export default function GalleryPage() {
         {/* Cinematic Backdrop Image with Deep Vignette */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/images/gallery-prefects-camp.jpg" 
-            alt="National Leadership & Prefects Camp" 
+            src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.14.jpeg" 
+            alt="National Leadership & Outdoor Training Session" 
             className="w-full h-full object-cover opacity-15 filter blur-[2px] scale-105"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#060D17] via-[#060D17]/90 to-[#0A1626]/80" />
@@ -381,16 +468,16 @@ export default function GalleryPage() {
                   {/* Photo Preview Thumbnail */}
                   <div className="h-44 sm:h-52 rounded-2xl overflow-hidden relative border border-white/10">
                     <img 
-                      src="/images/gallery-corporate-retreat.jpg" 
-                      alt="Lt. Col. Lakshman conducting executive training" 
+                      src="/images/Lakshman/WhatsApp Image 2026-12-06 at 13.35.26.jpeg" 
+                      alt="M.D. Lakshman Gunathilaka conducting executive training" 
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent" />
                     <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
-                      <span className="text-[10px] font-mono font-bold bg-amber-500 text-slate-950 px-2 py-0.5 rounded shadow">
+                      <span className="text-[12px] font-mono font-bold bg-amber-500 text-slate-950 px-2 py-0.5 rounded shadow">
                         Live Field Session
                       </span>
-                      <span className="text-[11px] text-slate-300 font-medium">
+                      <span className="text-[13px] text-slate-300 font-medium">
                         Central & Western Provinces
                       </span>
                     </div>
@@ -400,11 +487,11 @@ export default function GalleryPage() {
                   <div className="grid grid-cols-2 gap-3 pt-1 text-center">
                     <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                       <p className="text-xl sm:text-2xl font-serif font-black text-amber-400">15,000+</p>
-                      <p className="text-[10px] font-bold text-slate-300 uppercase tracking-wider mt-0.5">Trainees Inducted</p>
+                      <p className="text-[12px] font-bold text-slate-300 uppercase tracking-wider mt-0.5">Trainees Inducted</p>
                     </div>
                     <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                       <p className="text-xl sm:text-2xl font-serif font-black text-blue-400">300+</p>
-                      <p className="text-[10px] font-bold text-slate-300 uppercase tracking-wider mt-0.5">Schools & Institutes</p>
+                      <p className="text-[12px] font-bold text-slate-300 uppercase tracking-wider mt-0.5">Schools & Institutes</p>
                     </div>
                   </div>
                 </div>
@@ -425,7 +512,7 @@ export default function GalleryPage() {
               </div>
               <div>
                 <p className="text-xl sm:text-2xl font-serif font-black text-slate-900 leading-none">15,000+</p>
-                <p className="text-[11px] font-bold text-slate-600 uppercase tracking-wider mt-1">Graduates Inducted</p>
+                <p className="text-[13px] font-bold text-slate-600 uppercase tracking-wider mt-1">Graduates Inducted</p>
               </div>
             </div>
 
@@ -435,7 +522,7 @@ export default function GalleryPage() {
               </div>
               <div>
                 <p className="text-xl sm:text-2xl font-serif font-black text-slate-900 leading-none">350+</p>
-                <p className="text-[11px] font-bold text-slate-600 uppercase tracking-wider mt-1">MAS & Corporate Leaders</p>
+                <p className="text-[13px] font-bold text-slate-600 uppercase tracking-wider mt-1">MAS & Corporate Leaders</p>
               </div>
             </div>
 
@@ -445,7 +532,7 @@ export default function GalleryPage() {
               </div>
               <div>
                 <p className="text-xl sm:text-2xl font-serif font-black text-slate-900 leading-none">14+</p>
-                <p className="text-[11px] font-bold text-slate-600 uppercase tracking-wider mt-1">National Interventions</p>
+                <p className="text-[13px] font-bold text-slate-600 uppercase tracking-wider mt-1">National Interventions</p>
               </div>
             </div>
 
@@ -455,7 +542,7 @@ export default function GalleryPage() {
               </div>
               <div>
                 <p className="text-xl sm:text-2xl font-serif font-black text-slate-900 leading-none">30+ Years</p>
-                <p className="text-[11px] font-bold text-slate-600 uppercase tracking-wider mt-1">Public & Military Service</p>
+                <p className="text-[13px] font-bold text-slate-600 uppercase tracking-wider mt-1">Public & Military Service</p>
               </div>
             </div>
           </div>
@@ -489,7 +576,7 @@ export default function GalleryPage() {
                 >
                   <IconComponent className={`w-3.5 h-3.5 ${isActive ? 'text-amber-400' : 'text-slate-400'}`} />
                   <span>{btn.label}</span>
-                  <span className={`text-[10px] px-2 py-0.5 rounded-full font-mono font-bold ${
+                  <span className={`text-[12px] px-2 py-0.5 rounded-full font-mono font-bold ${
                     isActive ? 'bg-amber-400 text-slate-950' : 'bg-slate-100 text-slate-500'
                   }`}>
                     {btn.count}
@@ -526,13 +613,13 @@ export default function GalleryPage() {
 
                   {/* Top Meta Badges */}
                   <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between pointer-events-none z-10">
-                    <span className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider backdrop-blur-md shadow ${theme.badgeBg} ${theme.badgeText} border ${theme.badgeBorder}`}>
+                    <span className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[12px] font-bold uppercase tracking-wider backdrop-blur-md shadow ${theme.badgeBg} ${theme.badgeText} border ${theme.badgeBorder}`}>
                       <SectorIcon className="w-3 h-3" />
                       <span>{evt.tag}</span>
                     </span>
 
                     {evt.year && (
-                      <span className="font-mono text-[10px] font-bold text-white bg-slate-950/80 backdrop-blur-md px-2 py-0.5 rounded-full border border-white/20 shadow">
+                      <span className="font-mono text-[12px] font-bold text-white bg-slate-950/80 backdrop-blur-md px-2 py-0.5 rounded-full border border-white/20 shadow">
                         {evt.year}
                       </span>
                     )}
@@ -548,7 +635,7 @@ export default function GalleryPage() {
                   {/* Bottom Information Glass Card */}
                   <div className="absolute bottom-0 inset-x-0 p-4 sm:p-5 text-white space-y-2 pointer-events-none z-10">
                     <div className="space-y-1">
-                      <p className="text-[11px] font-semibold text-amber-300 flex items-center gap-1 font-mono">
+                      <p className="text-[13px] font-semibold text-amber-300 flex items-center gap-1 font-mono">
                         <CheckCircle2 className="w-3.5 h-3.5 text-amber-400 shrink-0" />
                         <span className="truncate">{evt.organization}</span>
                       </p>
@@ -557,7 +644,7 @@ export default function GalleryPage() {
                       </h3>
                     </div>
 
-                    <div className="pt-2 border-t border-white/15 flex items-center justify-between text-[11px] text-slate-300">
+                    <div className="pt-2 border-t border-white/15 flex items-center justify-between text-[13px] text-slate-300">
                       <span className="flex items-center gap-1 truncate max-w-[150px]">
                         <MapPin className="w-3.5 h-3.5 text-amber-400 shrink-0" />
                         <span className="truncate">{evt.location}</span>
@@ -636,7 +723,7 @@ export default function GalleryPage() {
                 <div className="bg-white/5 p-3 rounded-2xl border border-white/10 flex items-center gap-2.5">
                   <MapPin className="w-4 h-4 text-amber-400 shrink-0" />
                   <div>
-                    <p className="text-[10px] uppercase font-bold text-slate-400">Location</p>
+                    <p className="text-[12px] uppercase font-bold text-slate-400">Location</p>
                     <p className="text-xs font-bold text-white truncate">{selectedEvent.location}</p>
                   </div>
                 </div>
@@ -644,7 +731,7 @@ export default function GalleryPage() {
                 <div className="bg-white/5 p-3 rounded-2xl border border-white/10 flex items-center gap-2.5">
                   <Users className="w-4 h-4 text-blue-400 shrink-0" />
                   <div>
-                    <p className="text-[10px] uppercase font-bold text-slate-400">Cohort Reach</p>
+                    <p className="text-[12px] uppercase font-bold text-slate-400">Cohort Reach</p>
                     <p className="text-xs font-bold text-white">{selectedEvent.participants}</p>
                   </div>
                 </div>
@@ -652,7 +739,7 @@ export default function GalleryPage() {
                 <div className="bg-white/5 p-3 rounded-2xl border border-white/10 flex items-center gap-2.5">
                   <Sparkles className="w-4 h-4 text-emerald-400 shrink-0" />
                   <div>
-                    <p className="text-[10px] uppercase font-bold text-slate-400">Key Milestone</p>
+                    <p className="text-[12px] uppercase font-bold text-slate-400">Key Milestone</p>
                     <p className="text-xs font-bold text-emerald-300 truncate">{selectedEvent.impactChip}</p>
                   </div>
                 </div>
@@ -662,7 +749,7 @@ export default function GalleryPage() {
               <div className="pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
                 <span className="text-xs text-slate-400 flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                  <span>Led by Lt. Col. M.D. Lakshman Gunathilaka</span>
+                  <span>Led by M.D. Lakshman Gunathilaka</span>
                 </span>
 
                 <Link
@@ -692,7 +779,7 @@ export default function GalleryPage() {
                 &ldquo;True psychological counseling and leadership training do not happen in passive lecture halls — they ignite when people are guided to confront maladaptive habits, rebuild internal resilience, and honor shared discipline.&rdquo;
               </blockquote>
               <p className="text-xs text-amber-300 font-bold uppercase tracking-wider">
-                — Lt. Col. M.D. Lakshman Gunathilaka (M.Ed)
+                — M.D. Lakshman Gunathilaka (M.Ed)
               </p>
             </div>
 
